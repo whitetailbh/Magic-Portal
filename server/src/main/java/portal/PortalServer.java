@@ -21,6 +21,7 @@ public final class PortalServer {
     private static final ObjectMapper JSON = new ObjectMapper();
 
     private final Decks decks;
+    private final Coach coach = new Coach();
     private final File gamesDir;
     private volatile GameSession session;
     private final Set<WsContext> sockets = Collections.synchronizedSet(new HashSet<>());
@@ -55,6 +56,7 @@ public final class PortalServer {
         Javalin app = Javalin.create(cfg -> {
             cfg.staticFiles.add(s -> { s.directory = webDir; s.location = Location.EXTERNAL; });
             cfg.http.maxRequestSize = 5_000_000L;
+            cfg.http.asyncTimeout = 300_000L; // coach reviews can take a minute or two
         });
 
         app.get("/api/formats", ctx -> ctx.json(Decks.FORMATS));
@@ -116,6 +118,26 @@ public final class PortalServer {
             File f = new File(gamesDir, Decks.safe(ctx.pathParam("id")) + ".json");
             if (!f.exists()) { ctx.status(404); return; }
             ctx.contentType("application/json").result(Files.readString(f.toPath()));
+        });
+
+        app.get("/api/games/{id}/coach", ctx -> {
+            File f = Coach.reviewFile(gamesDir, ctx.pathParam("id"));
+            if (!f.exists()) { ctx.status(404).json(Map.of("error", "No review yet")); return; }
+            ctx.json(Map.of("review", Files.readString(f.toPath())));
+        });
+        app.post("/api/games/{id}/coach", ctx -> {
+            String id = ctx.pathParam("id");
+            boolean regenerate = "true".equals(ctx.queryParam("regenerate"));
+            ctx.future(() -> java.util.concurrent.CompletableFuture.supplyAsync(() -> {
+                try {
+                    return Map.of("review", coach.review(gamesDir, id, regenerate));
+                } catch (Exception e) {
+                    String m = String.valueOf(e.getMessage());
+                    if (m.toLowerCase(Locale.ROOT).contains("api key") || m.toLowerCase(Locale.ROOT).contains("auth"))
+                        m = "The coach needs Anthropic API credentials: run `ant auth login` or set ANTHROPIC_API_KEY before starting the server. (" + m + ")";
+                    return Map.of("error", m);
+                }
+            }).thenAccept(r -> { if (r.containsKey("error")) ctx.status(400); ctx.json(r); }));
         });
 
         app.post("/api/game/start", ctx -> {

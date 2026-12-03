@@ -458,9 +458,51 @@ async function openGame(id) {
   const g = await api("/api/games/" + encodeURIComponent(id));
   const box = $("#gameDetail"); box.innerHTML = "";
   box.append(el("p", {}, el("b", {}, `${g.playerDeck.name} vs ${g.opponentDeck.name}`), ` — ${g.format}, ${g.difficulty}. Winner: ${g.winner}. ${g.turns} turns.`),
-    el("div", { id: "coachBox" }),
+    coachBox(id),
     el("h3", {}, "Your decisions"), el("pre", {}, (g.decisions || []).map(d => `T${d.turn} ${d.phase || ""} — ${d.action}: ${typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail)}`).join("\n")),
     el("h3", {}, "Full game log"), el("pre", {}, (g.log || []).join("\n")));
+}
+
+// ------------------------------------------------------------------ coach
+function coachBox(id) {
+  const box = el("div", { class: "coach" });
+  const body = el("div", { class: "coachbody" });
+  const btn = el("button", { class: "primary" }, "Coach me on this game");
+  const run = async (regenerate) => {
+    btn.disabled = true;
+    body.innerHTML = ""; body.append(el("p", { class: "muted" }, "The coach is reviewing your game… this can take a minute or two."));
+    try {
+      const r = await api(`/api/games/${encodeURIComponent(id)}/coach${regenerate ? "?regenerate=true" : ""}`, { method: "POST" });
+      show(r.review);
+    } catch (e) { body.innerHTML = ""; body.append(el("p", { class: "msg err" }, e.message)); }
+    btn.disabled = false;
+  };
+  const show = md => {
+    body.innerHTML = markdown(md);
+    btn.textContent = "Regenerate review"; btn.onclick = () => run(true);
+  };
+  btn.onclick = () => run(false);
+  box.append(el("div", { class: "mbtns", style: "justify-content:flex-start" }, btn), body);
+  api(`/api/games/${encodeURIComponent(id)}/coach`).then(r => show(r.review)).catch(() => {});
+  return box;
+}
+
+// small, safe Markdown renderer for coach output (headings, lists, bold/italic, code, paragraphs)
+function markdown(md) {
+  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const inline = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*]+)\*/g, "$1<i>$2</i>").replace(/_([^_]+)_/g, "<i>$1</i>");
+  let html = "", list = null;
+  const close = () => { if (list) { html += `</${list}>`; list = null; } };
+  for (const line of md.split(/\r?\n/)) {
+    let m;
+    if ((m = line.match(/^(#{1,4})\s+(.*)/))) { close(); const n = Math.min(4, m[1].length + 1); html += `<h${n}>${inline(m[2])}</h${n}>`; }
+    else if ((m = line.match(/^\s*[-*]\s+(.*)/))) { if (list !== "ul") { close(); html += "<ul>"; list = "ul"; } html += `<li>${inline(m[1])}</li>`; }
+    else if ((m = line.match(/^\s*\d+[.)]\s+(.*)/))) { if (list !== "ol") { close(); html += "<ol>"; list = "ol"; } html += `<li>${inline(m[1])}</li>`; }
+    else if (!line.trim()) close();
+    else { close(); html += `<p>${inline(line)}</p>`; }
+  }
+  close();
+  return html;
 }
 
 showTab("decks");

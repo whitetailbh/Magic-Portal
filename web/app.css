@@ -124,3 +124,7 @@ main { padding: 12px 16px; }
   .phasebar, .promptbar { width: 100%; }
   :root { --card-w: 70px; --card-h: 98px; }
 }
+.coach { background: var(--panel2); border: 1px solid var(--accent); border-radius: 10px; padding: 12px; margin: 8px 0 14px; }
+.coachbody h2, .coachbody h3, .coachbody h4 { margin: 14px 0 6px; color: var(--accent); }
+.coachbody p, .coachbody li { line-height: 1.55; }
+.coachbody code { background: var(--bg); padding: 0 4px; border-radius: 4px; }
