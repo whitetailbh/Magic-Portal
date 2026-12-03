@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTG Portal</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">MTG Portal</div>
+  <nav>
+    <button data-tab="decks" class="tab active">Decks</button>
+    <button data-tab="play" class="tab">Play</button>
+    <button data-tab="history" class="tab">History &amp; Coach</button>
+  </nav>
+  <label class="imgtoggle"><input type="checkbox" id="useImages" checked> Card images</label>
+</header>
+
+<main>
+  <!-- DECKS -->
+  <section id="tab-decks" class="tabpane active">
+    <div class="cols">
+      <div class="panel">
+        <h2>Import a deck</h2>
+        <label>Deck name <input id="impName" placeholder="e.g. Mono-Red Aggro"></label>
+        <label>Paste a decklist (Arena, MTGO or "4 Card Name" per line)
+          <textarea id="impText" rows="14" placeholder="Deck&#10;4 Lightning Bolt&#10;4 Monastery Swiftspeed&#10;20 Mountain&#10;&#10;Sideboard&#10;2 Smash to Smithereens"></textarea>
+        </label>
+        <div class="or">or</div>
+        <label>Deck URL (Moxfield, Archidekt, MTGGoldfish) <input id="impUrl" placeholder="https://www.moxfield.com/decks/..."></label>
+        <button id="impBtn" class="primary">Import</button>
+        <div id="impMsg" class="msg"></div>
+      </div>
+      <div class="panel grow">
+        <h2>Your decks</h2>
+        <div id="deckList" class="decklist"></div>
+        <div id="deckDetail" class="deckdetail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAY -->
+  <section id="tab-play" class="tabpane">
+    <div id="setup" class="panel setup">
+      <h2>New game</h2>
+      <div class="setupgrid">
+        <label>Format <select id="selFormat"></select></label>
+        <label>Your deck <select id="selDeck"></select></label>
+        <label>Opponent deck <select id="selOpp"></select></label>
+        <label>Difficulty
+          <select id="selDiff">
+            <option value="easy">Easy — cautious, no lookahead</option>
+            <option value="medium" selected>Medium — Forge default AI</option>
+            <option value="hard">Hard — simulates its options</option>
+            <option value="expert">Expert — deepest search</option>
+          </select>
+        </label>
+      </div>
+      <button id="startBtn" class="primary">Start game</button>
+      <div id="startMsg" class="msg"></div>
+    </div>
+
+    <div id="table" class="table hidden">
+      <div class="board">
+        <div id="oppArea" class="playerarea opp"></div>
+        <div class="middle">
+          <div class="phasebar" id="phaseBar"></div>
+          <div class="stack" id="stack"></div>
+          <div class="promptbar">
+            <div id="promptText" class="prompttext"></div>
+            <div class="buttons">
+              <button id="btnOk" class="primary"></button>
+              <button id="btnCancel"></button>
+            </div>
+          </div>
+        </div>
+        <div id="meArea" class="playerarea me"></div>
+        <div id="hand" class="hand"></div>
+      </div>
+      <aside class="side">
+        <div id="preview" class="preview"><div class="ph">Hover a card to see it here</div></div>
+        <div class="sidebtns">
+          <button id="btnAlpha" title="Declare all possible attackers">Attack with all</button>
+          <button id="btnStops">Phase stops</button>
+          <button id="btnConcede" class="danger">Concede</button>
+        </div>
+        <h3>Game log</h3>
+        <div id="log" class="log"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="tab-history" class="tabpane">
+    <div class="cols">
+      <div class="panel">
+        <h2>Past games</h2>
+        <div id="gameList" class="decklist"></div>
+      </div>
+      <div class="panel grow">
+        <h2>Game review</h2>
+        <div id="gameDetail" class="gamedetail"><p class="muted">Pick a game to review. The AI coach arrives in the next build step; for now you can read the full recorded log and your decisions.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="modal" class="modal hidden"><div class="modalbox" id="modalBox"></div></div>
+<div id="toasts" class="toasts"></div>
+<script src="app.js"></script>
+</body>
+</html>

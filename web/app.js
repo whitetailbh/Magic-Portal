@@ -1,0 +1,466 @@
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v !== undefined && v !== null && v !== false) e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k !== null && k !== undefined && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
+  return e;
+};
+const api = async (path, opts = {}) => {
+  const r = await fetch(path, { headers: { "Content-Type": "application/json" }, ...opts });
+  const ct = r.headers.get("content-type") || "";
+  const body = ct.includes("json") ? await r.json() : await r.text();
+  if (!r.ok) throw Object.assign(new Error(body.error || r.statusText), { body });
+  return body;
+};
+function toast(message, level = "info") {
+  const t = el("div", { class: "toast " + level }, message);
+  $("#toasts").append(t);
+  setTimeout(() => t.remove(), 4000);
+}
+
+// ------------------------------------------------------------------ tabs
+$$(".tab").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+function showTab(name) {
+  $$(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+  $$(".tabpane").forEach(p => p.classList.toggle("active", p.id === "tab-" + name));
+  if (name === "decks") loadDecks();
+  if (name === "play") loadSetup();
+  if (name === "history") loadGames();
+}
+
+// ------------------------------------------------------------------ card images (Scryfall, fetched by your browser)
+const useImages = () => $("#useImages").checked;
+const imgOk = new Map();
+const imgUrl = (name, version = "small") =>
+  `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}&format=image&version=${version}`;
+function applyImage(div, name) {
+  if (!useImages() || !name) return;
+  const url = imgUrl(name);
+  const set = () => { div.style.backgroundImage = `url("${url}")`; div.classList.add("img"); };
+  const known = imgOk.get(name);
+  if (known === true) return set();
+  if (known === false) return;
+  const im = new Image();
+  im.onload = () => { imgOk.set(name, true); set(); };
+  im.onerror = () => imgOk.set(name, false);
+  im.src = url;
+}
+$("#useImages").addEventListener("change", () => { if (lastState) render(lastState); });
+
+function preview(card) {
+  const p = $("#preview");
+  if (!card || card.hidden) return;
+  p.innerHTML = "";
+  const txt = el("div", { class: "txt" },
+    el("h4", {}, card.name, card.manaCost ? "  " + card.manaCost : ""),
+    el("div", { class: "t" }, card.type || ""),
+    el("p", {}, card.text || ""),
+    card.power !== undefined ? el("p", {}, `${card.power}/${card.toughness}`) : null);
+  if (useImages() && imgOk.get(card.imageName || card.name) !== false) {
+    const im = el("img", { src: imgUrl(card.imageName || card.name, "normal"), alt: card.name });
+    im.onerror = () => { p.innerHTML = ""; p.append(txt); };
+    p.append(im);
+  } else p.append(txt);
+}
+
+// ------------------------------------------------------------------ decks
+let decksCache = [];
+async function loadDecks() {
+  decksCache = await api("/api/decks");
+  const list = $("#deckList");
+  list.innerHTML = "";
+  if (!decksCache.length) list.append(el("p", { class: "muted" }, "No decks yet — import one on the left."));
+  for (const d of decksCache) {
+    const legal = Object.entries(d.legal).filter(([, v]) => v).map(([k]) => k);
+    list.append(el("div", { class: "deckrow", onclick: e => showDeck(d.name, e.currentTarget) },
+      el("span", { class: "nm" }, d.name),
+      el("span", { class: "pill" }, d.colors),
+      el("span", { class: "pill" }, `${d.mainCount} + ${d.sideCount}`),
+      el("span", { class: "pill yes" }, legal.filter(f => f !== "Casual").slice(0, 3).join(", ") || "casual only")));
+  }
+}
+async function showDeck(name, row) {
+  $$(".deckrow").forEach(r => r.classList.remove("sel"));
+  row && row.classList.add("sel");
+  const d = await api("/api/decks/" + encodeURIComponent(name));
+  const box = $("#deckDetail");
+  box.innerHTML = "";
+  box.append(el("div", { class: "sec" },
+    el("h3", {}, d.name),
+    el("div", {}, ...Object.entries(d.legal).map(([f, ok]) => el("span", { class: "pill " + (ok ? "yes" : "no"), title: d.problems[f] || "Legal" }, f, " "))),
+    el("div", { style: "margin-top:8px" }, el("button", { class: "danger", onclick: async () => {
+      if (!confirm(`Delete ${d.name}?`)) return;
+      await api("/api/decks/" + encodeURIComponent(d.name), { method: "DELETE" });
+      box.innerHTML = ""; loadDecks();
+    } }, "Delete deck"))));
+  for (const [sec, cards] of Object.entries(d.sections)) {
+    const total = cards.reduce((a, c) => a + c.count, 0);
+    box.append(el("div", { class: "sec" }, el("h3", {}, `${sec} (${total})`),
+      ...cards.map(c => el("div", { class: "cardline", onmouseenter: () => preview({ name: c.name }) }, `${c.count} ${c.name}`))));
+  }
+}
+$("#impBtn").addEventListener("click", async () => {
+  const msg = $("#impMsg");
+  msg.className = "msg"; msg.textContent = "Importing…";
+  try {
+    const r = await api("/api/decks/import", { method: "POST", body: JSON.stringify({
+      name: $("#impName").value, text: $("#impText").value, url: $("#impUrl").value }) });
+    msg.className = "msg good";
+    msg.textContent = `Saved "${r.name}" (${r.mainCount} main / ${r.sideCount} side).` +
+      (r.unknown && r.unknown.length ? `\nNot recognised: ${r.unknown.join(", ")}` : "");
+    loadDecks();
+  } catch (e) {
+    msg.className = "msg err";
+    msg.textContent = e.message + (e.body && e.body.unknown ? "\nNot recognised: " + e.body.unknown.join(", ") : "");
+  }
+});
+
+// ------------------------------------------------------------------ setup
+async function loadSetup() {
+  const [formats, decks] = await Promise.all([api("/api/formats"), api("/api/decks")]);
+  decksCache = decks;
+  const sf = $("#selFormat"), sd = $("#selDeck"), so = $("#selOpp");
+  const keepF = sf.value || "Casual";
+  sf.innerHTML = ""; formats.forEach(f => sf.append(el("option", { value: f, selected: f === keepF }, f)));
+  const fill = () => {
+    const f = sf.value;
+    const keepD = sd.value, keepO = so.value;
+    sd.innerHTML = ""; so.innerHTML = "";
+    decks.forEach(d => sd.append(el("option", { value: d.name, selected: d.name === keepD }, d.name + (d.legal[f] ? "" : "  (not legal in " + f + ")"))));
+    so.append(el("option", { value: "generated" }, "AI builds a deck for this format"));
+    decks.forEach(d => so.append(el("option", { value: "deck:" + d.name, selected: "deck:" + d.name === keepO }, "Your deck: " + d.name)));
+  };
+  sf.onchange = fill; fill();
+}
+$("#startBtn").addEventListener("click", async () => {
+  const msg = $("#startMsg");
+  msg.className = "msg"; msg.textContent = "Starting…";
+  try {
+    const r = await api("/api/game/start", { method: "POST", body: JSON.stringify({
+      format: $("#selFormat").value, deck: $("#selDeck").value, opponent: $("#selOpp").value, difficulty: $("#selDiff").value }) });
+    msg.textContent = `Opponent is playing: ${r.opponentDeck} (${r.difficulty})`;
+    $("#table").classList.remove("hidden");
+    $("#setup").classList.add("hidden");
+    $("#gameOverBanner")?.remove();
+  } catch (e) { msg.className = "msg err"; msg.textContent = e.message; }
+});
+
+// ------------------------------------------------------------------ websocket
+let ws, lastState = null;
+function connect() {
+  ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws");
+  ws.onmessage = ev => {
+    const m = JSON.parse(ev.data);
+    if (m.type === "state") { lastState = m.state; render(m.state); }
+    else if (m.type === "prompt") showPrompt(m);
+    else if (m.type === "toast") toast(m.message, m.level);
+    else if (m.type === "started") { $("#table").classList.remove("hidden"); $("#setup").classList.add("hidden"); showTab("play"); }
+    else if (m.type === "gameOver") gameOver(m.result);
+  };
+  ws.onclose = () => setTimeout(connect, 1500);
+}
+const send = obj => ws && ws.readyState === 1 && ws.send(JSON.stringify(obj));
+connect();
+
+$("#btnOk").onclick = () => send({ type: "ok" });
+$("#btnCancel").onclick = () => send({ type: "cancel" });
+$("#btnAlpha").onclick = () => send({ type: "alphaStrike" });
+$("#btnConcede").onclick = () => { if (confirm("Concede this game?")) send({ type: "concede" }); };
+$("#btnStops").onclick = () => stopsDialog();
+document.addEventListener("keydown", e => {
+  if (!$("#modal").classList.contains("hidden") || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+  if (e.key === " " || e.key === "Enter") { e.preventDefault(); if (!$("#btnOk").disabled) send({ type: "ok" }); }
+  if (e.key === "Escape") { if (!$("#btnCancel").disabled) send({ type: "cancel" }); }
+});
+
+function gameOver(result) {
+  $("#gameOverBanner")?.remove();
+  const b = el("div", { class: "banner", id: "gameOverBanner" },
+    el("b", {}, `Game over — ${result.winner ? result.winner + " won" : "draw"} after ${result.turns} turns.`),
+    el("button", { class: "primary", onclick: () => { showTab("history"); openGame(result.id); } }, "Review this game"),
+    el("button", { onclick: () => { $("#table").classList.add("hidden"); $("#setup").classList.remove("hidden"); b.remove(); } }, "New game"));
+  $("#tab-play").prepend(b);
+}
+
+// ------------------------------------------------------------------ rendering
+function cardEl(c, st, opts = {}) {
+  if (c.hidden) return el("div", { class: "card hiddencard" + (opts.small ? " small" : "") });
+  const p = st.prompt;
+  const cls = ["card"];
+  if (opts.small) cls.push("small");
+  if (c.tapped) cls.push("tapped");
+  if (c.sick && c.isCreature && opts.battlefield) cls.push("sick");
+  if (p.selectable.includes(c.id)) cls.push("selectable");
+  if (p.actionable.includes(c.id)) cls.push("actionable");
+  if (p.chosen.includes(c.id)) cls.push("chosen");
+  if (c.attacking) cls.push("attacking");
+  if (c.blocking) cls.push("blocking");
+  const d = el("div", { class: cls.join(" "), title: c.name, onclick: () => send({ type: "card", id: c.id }), onmouseenter: () => preview(c) },
+    el("div", { class: "cn" }, c.name),
+    el("div", { class: "cc" }, c.manaCost || ""),
+    el("div", { class: "ct" }, c.type || ""),
+    c.power !== undefined ? el("div", { class: "pt" }, `${c.power}/${c.toughness}`) : c.loyalty ? el("div", { class: "pt" }, c.loyalty) : null,
+    c.damage ? el("div", { class: "dmg" }, c.damage) : null,
+    c.counters ? el("div", { class: "ctr" }, Object.entries(c.counters).map(([k, v]) => `${v}×${k}`).join(" ")) : null);
+  applyImage(d, c.imageName || c.name);
+  return d;
+}
+
+function zoneDialog(title, cards, st) {
+  const box = openModal();
+  box.append(el("div", { class: "mtitle" }, title),
+    el("div", { class: "opts" }, cards.length ? cards.map(c => cardEl(c, st, { small: false })) : el("span", { class: "muted" }, "Empty")),
+    el("div", { class: "mbtns" }, el("button", { onclick: closeModal }, "Close")));
+}
+
+function playerArea(pl, st) {
+  const area = el("div", {});
+  const targetable = st.prompt.playerTargets.includes(pl.id);
+  const pool = Object.entries(pl.manaPool).map(([k, v]) => `${v}${k}`).join(" ");
+  area.append(el("div", { class: "pinfo" },
+    el("span", { class: "life", title: "Life — click to target this player", onclick: () => send({ type: "player", id: pl.id }) }, pl.life),
+    el("span", { class: "pname" }, pl.name),
+    pl.hasPriority ? el("span", { class: "prio" }, "● priority") : null,
+    pool ? el("span", { class: "pool" }, "Mana: " + pool) : null,
+    el("span", { class: "zones" },
+      el("span", {}, `Library ${pl.libraryCount}`),
+      pl.isMe ? null : el("span", {}, `Hand ${pl.handCount}`),
+      el("span", { class: "zl", onclick: () => zoneDialog(pl.name + " — graveyard", pl.graveyard, st) }, `Graveyard ${pl.graveyard.length}`),
+      el("span", { class: "zl", onclick: () => zoneDialog(pl.name + " — exile", pl.exile, st) }, `Exile ${pl.exile.length}`),
+      pl.command.length ? el("span", { class: "zl", onclick: () => zoneDialog(pl.name + " — command zone", pl.command, st) }, `Command ${pl.command.length}`) : null,
+      pl.poison ? el("span", {}, `Poison ${pl.poison}`) : null)));
+  const bf = pl.battlefield.filter(c => !c.attachedTo);
+  const attachments = pl.battlefield.filter(c => c.attachedTo);
+  const lands = bf.filter(c => c.isLand && !c.isCreature);
+  const others = bf.filter(c => !(c.isLand && !c.isCreature));
+  const creatures = others.filter(c => c.isCreature), noncreatures = others.filter(c => !c.isCreature);
+  const withAtt = c => {
+    const atts = attachments.filter(a => a.attachedTo === c.id);
+    if (!atts.length) return cardEl(c, st, { battlefield: true });
+    return el("div", { style: "display:flex;gap:2px" }, cardEl(c, st, { battlefield: true }), ...atts.map(a => cardEl(a, st, { small: true, battlefield: true })));
+  };
+  // orphan attachments (attached to a player or another player's permanent)
+  const orphans = attachments.filter(a => !bf.some(c => c.id === a.attachedTo));
+  const rows = pl.isMe
+    ? [el("div", { class: "row" }, creatures.map(withAtt)), el("div", { class: "row" }, [...noncreatures, ...orphans].map(withAtt)), el("div", { class: "row lands" }, lands.map(withAtt))]
+    : [el("div", { class: "row lands" }, lands.map(withAtt)), el("div", { class: "row" }, [...noncreatures, ...orphans].map(withAtt)), el("div", { class: "row" }, creatures.map(withAtt))];
+  area.append(...rows);
+  return { area, targetable };
+}
+
+function render(st) {
+  if (!st.players) return;
+  const me = st.players.find(p => p.isMe) || st.players[0];
+  const opp = st.players.find(p => p !== me);
+  for (const [box, pl] of [[$("#oppArea"), opp], [$("#meArea"), me]]) {
+    box.innerHTML = "";
+    if (!pl) continue;
+    const { area, targetable } = playerArea(pl, st);
+    box.classList.toggle("targetable", targetable);
+    box.append(area);
+  }
+  const hand = $("#hand"); hand.innerHTML = "";
+  me.hand.forEach(c => hand.append(cardEl(c, st)));
+
+  const active = st.players.find(p => p.id === st.activePlayerId);
+  $("#phaseBar").innerHTML = "";
+  $("#phaseBar").append(el("div", {}, "Turn " + st.turn), el("b", {}, st.phaseName || ""), el("div", {}, active ? (active.isMe ? "Your turn" : active.name + "'s turn") : ""));
+
+  const stack = $("#stack"); stack.innerHTML = "";
+  st.stack.forEach(si => stack.append(el("div", {
+    class: "stackitem" + (st.prompt.playerTargets.includes(si.id) ? " targetable" : ""),
+    onclick: () => send({ type: "stack", id: si.id }), onmouseenter: () => si.card && preview(si.card) }, si.text)));
+
+  $("#promptText").textContent = st.prompt.text || "";
+  const ok = $("#btnOk"), cancel = $("#btnCancel");
+  ok.textContent = st.prompt.ok.label || "OK"; ok.disabled = !st.prompt.ok.enabled;
+  cancel.textContent = st.prompt.cancel.label || "Cancel"; cancel.disabled = !st.prompt.cancel.enabled;
+
+  const log = $("#log"); log.innerHTML = "";
+  st.log.forEach(l => log.append(el("div", {}, l)));
+}
+
+// ------------------------------------------------------------------ prompts (blocking questions from the engine)
+const promptQueue = [];
+let promptOpen = false;
+function openModal() { const b = $("#modalBox"); b.innerHTML = ""; $("#modal").classList.remove("hidden"); return b; }
+function closeModal() { $("#modal").classList.add("hidden"); $("#modalBox").innerHTML = ""; }
+function answer(id, payload) {
+  send({ type: "answer", id, ...payload });
+  closeModal(); promptOpen = false;
+  if (promptQueue.length) showPrompt(promptQueue.shift());
+}
+function optEl(o, onclick) {
+  const card = o.cardId && lastState ? findCardInState(o.cardId) : null;
+  const d = el("div", { class: "opt" + (card ? " withcard" : ""), onclick, onmouseenter: () => card && preview(card) });
+  if (card) { const c = cardEl(card, lastState, { small: true }); c.onclick = null; d.append(c); }
+  d.append(el("div", {}, o.label));
+  return d;
+}
+function findCardInState(id) {
+  for (const p of lastState.players) for (const z of ["hand", "battlefield", "graveyard", "exile", "command"]) {
+    const c = p[z].find(c => c.id === id); if (c && !c.hidden) return c;
+  }
+  const si = lastState.stack.find(s => s.card && s.card.id === id);
+  return si ? si.card : null;
+}
+
+function showPrompt(m) {
+  if (promptOpen) { promptQueue.push(m); return; }
+  promptOpen = true;
+  const box = openModal();
+  if (m.title) box.append(el("div", { class: "muted" }, m.title));
+  box.append(el("div", { class: "mtitle" }, m.message || ""));
+  const btns = el("div", { class: "mbtns" });
+
+  switch (m.kind) {
+    case "message":
+    case "reveal": {
+      if (m.options) box.append(el("div", { class: "opts" }, m.options.map(o => optEl(o))));
+      btns.append(el("button", { class: "primary", onclick: () => answer(m.id, {}) }, "OK"));
+      break;
+    }
+    case "option": {
+      if (m.cardId && lastState) { const c = findCardInState(m.cardId); if (c) { preview(c); } }
+      m.buttons.forEach((b, i) => btns.append(el("button", { class: i === 0 ? "primary" : "", onclick: () => answer(m.id, { index: i }) }, b)));
+      break;
+    }
+    case "choose": {
+      const sel = new Set();
+      const single = m.max === 1;
+      const opts = el("div", { class: "opts" });
+      const confirmBtn = el("button", { class: "primary" }, "Confirm");
+      const update = () => { confirmBtn.disabled = sel.size < Math.max(m.min, 0) || sel.size > m.max; confirmBtn.textContent = `Confirm (${sel.size})`; };
+      m.options.forEach((o, i) => {
+        const d = optEl(o, () => {
+          if (single && m.min >= 1) return answer(m.id, { indices: [i] });
+          if (sel.has(i)) sel.delete(i); else { if (single) { sel.clear(); $$(".opt", opts).forEach(x => x.classList.remove("sel")); } sel.add(i); }
+          d.classList.toggle("sel", sel.has(i)); update();
+        });
+        opts.append(d);
+      });
+      box.append(el("div", { class: "muted" }, m.min === m.max ? `Choose ${m.min}` : `Choose ${m.min}–${m.max}`), opts);
+      if (!(single && m.min >= 1)) { confirmBtn.onclick = () => answer(m.id, { indices: [...sel] }); btns.append(confirmBtn); update(); }
+      if (m.min === 0) btns.prepend(el("button", { onclick: () => answer(m.id, { indices: [] }) }, "None / cancel"));
+      break;
+    }
+    case "number": {
+      const inp = el("input", { type: "number", min: m.min, max: m.max, value: m.min });
+      box.append(inp);
+      btns.append(el("button", { class: "primary", onclick: () => answer(m.id, { value: Number(inp.value) }) }, "OK"));
+      break;
+    }
+    case "input": {
+      const inp = el("input", { type: m.numeric ? "number" : "text", value: m.initial || "" });
+      box.append(inp);
+      btns.append(el("button", { onclick: () => answer(m.id, { value: null }) }, "Cancel"),
+        el("button", { class: "primary", onclick: () => answer(m.id, { value: inp.value }) }, "OK"));
+      break;
+    }
+    case "order": {
+      const order = m.options.map((_, i) => i);
+      const list = el("div", {});
+      const draw = () => {
+        list.innerHTML = "";
+        order.forEach((idx, pos) => list.append(el("div", { class: "dist", style: "grid-template-columns:1fr auto auto;margin:4px 0" },
+          optEl(m.options[idx]),
+          el("button", { disabled: pos === 0, onclick: () => { [order[pos - 1], order[pos]] = [order[pos], order[pos - 1]]; draw(); } }, "↑"),
+          el("button", { disabled: pos === order.length - 1, onclick: () => { [order[pos + 1], order[pos]] = [order[pos], order[pos + 1]]; draw(); } }, "↓"))));
+      };
+      draw();
+      box.append(el("div", { class: "muted" }, "First item = first / top"), list);
+      btns.append(el("button", { class: "primary", onclick: () => answer(m.id, { indices: order }) }, "Confirm order"));
+      break;
+    }
+    case "distribute": {
+      const inputs = m.options.map((o, i) => el("input", { type: "number", min: 0, value: 0 }));
+      // sensible default: lethal damage in order, remainder on the last target
+      let left = m.amount;
+      m.options.forEach((o, i) => {
+        const want = m.lethal && m.lethal[i] != null ? Math.min(left, Math.max(m.lethal[i], 1)) : (i === m.options.length - 1 ? left : 0);
+        inputs[i].value = want; left -= want;
+      });
+      if (left > 0) inputs[inputs.length - 1].value = Number(inputs[inputs.length - 1].value) + left;
+      const sumEl = el("div", { class: "muted" });
+      const upd = () => { const s = inputs.reduce((a, x) => a + Number(x.value || 0), 0); sumEl.textContent = `Assigned ${s} of ${m.amount}`; return s; };
+      inputs.forEach(x => x.oninput = upd);
+      box.append(el("div", { class: "dist" }, ...m.options.flatMap((o, i) => [el("div", {}, o.label + (m.lethal && m.lethal[i] != null ? ` (lethal: ${m.lethal[i]})` : "")), inputs[i]])), sumEl);
+      upd();
+      btns.append(el("button", { class: "primary", onclick: () => {
+        if (upd() !== m.amount) return toast(`You must assign exactly ${m.amount}.`, "warn");
+        answer(m.id, { amounts: inputs.map(x => Number(x.value || 0)) });
+      } }, "Assign"));
+      break;
+    }
+    case "piles": {
+      const place = m.options.map(() => "top");
+      const topRow = el("div", { class: "pile" }), secRow = el("div", { class: "pile" });
+      const draw = () => {
+        topRow.innerHTML = ""; secRow.innerHTML = "";
+        place.forEach((p, i) => (p === "top" ? topRow : secRow).append(optEl(m.options[i], () => { place[i] = p === "top" ? "second" : "top"; draw(); })));
+      };
+      draw();
+      box.append(el("div", { class: "muted" }, "Click a card to move it between piles. Left-to-right = top-to-bottom."),
+        el("h3", {}, "Top"), topRow, el("h3", {}, m.pileName), secRow);
+      btns.append(el("button", { class: "primary", onclick: () => answer(m.id, {
+        top: place.map((p, i) => p === "top" ? i : -1).filter(i => i >= 0),
+        second: place.map((p, i) => p === "second" ? i : -1).filter(i => i >= 0) }) }, "Done"));
+      break;
+    }
+    default:
+      box.append(el("pre", {}, JSON.stringify(m, null, 2)));
+      btns.append(el("button", { onclick: () => answer(m.id, {}) }, "OK"));
+  }
+  box.append(btns);
+}
+
+// ------------------------------------------------------------------ phase stops
+const PHASES = [["UPKEEP", "Upkeep"], ["DRAW", "Draw"], ["MAIN1", "Main 1"], ["COMBAT_BEGIN", "Beginning of combat"],
+  ["COMBAT_DECLARE_ATTACKERS", "Declare attackers"], ["COMBAT_DECLARE_BLOCKERS", "Declare blockers"], ["COMBAT_DAMAGE", "Combat damage"],
+  ["COMBAT_END", "End of combat"], ["MAIN2", "Main 2"], ["END_OF_TURN", "End step"]];
+let stops = JSON.parse(localStorageGet("stops") || "null") || {
+  mine: ["MAIN1", "COMBAT_DECLARE_BLOCKERS", "MAIN2"], theirs: ["COMBAT_DECLARE_ATTACKERS", "COMBAT_DECLARE_BLOCKERS", "END_OF_TURN"] };
+function localStorageGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
+function localStorageSet(k, v) { try { localStorage.setItem(k, v); } catch { } }
+function stopsDialog() {
+  const box = openModal();
+  const grid = el("div", { class: "dist", style: "grid-template-columns:1fr 90px 90px" }, el("b", {}, "Stop at…"), el("b", {}, "My turn"), el("b", {}, "Their turn"));
+  const boxes = {};
+  for (const [k, label] of PHASES) {
+    boxes[k] = [el("input", { type: "checkbox", checked: stops.mine.includes(k) }), el("input", { type: "checkbox", checked: stops.theirs.includes(k) })];
+    grid.append(el("div", {}, label), boxes[k][0], boxes[k][1]);
+  }
+  box.append(el("div", { class: "mtitle" }, "Phase stops"),
+    el("p", { class: "muted" }, "You always get priority when something is on the stack. With an empty stack, the game only stops at the checked steps."), grid,
+    el("div", { class: "mbtns" }, el("button", { onclick: closeModal }, "Cancel"), el("button", { class: "primary", onclick: () => {
+      stops = { mine: PHASES.map(p => p[0]).filter(k => boxes[k][0].checked), theirs: PHASES.map(p => p[0]).filter(k => boxes[k][1].checked) };
+      localStorageSet("stops", JSON.stringify(stops)); send({ type: "stops", ...stops }); closeModal();
+    } }, "Save")));
+}
+
+// ------------------------------------------------------------------ history
+async function loadGames() {
+  const games = await api("/api/games");
+  const list = $("#gameList"); list.innerHTML = "";
+  if (!games.length) list.append(el("p", { class: "muted" }, "No finished games yet."));
+  games.forEach(g => list.append(el("div", { class: "deckrow", onclick: () => openGame(g.id) },
+    el("span", { class: "nm" }, `${g.playerDeck} vs ${g.opponentDeck}`),
+    el("span", { class: "pill " + (g.winner === "You" ? "yes" : "no") }, g.winner === "You" ? "Won" : "Lost"),
+    el("span", { class: "pill" }, g.difficulty), el("span", { class: "pill" }, `${g.turns} turns`))));
+}
+async function openGame(id) {
+  const g = await api("/api/games/" + encodeURIComponent(id));
+  const box = $("#gameDetail"); box.innerHTML = "";
+  box.append(el("p", {}, el("b", {}, `${g.playerDeck.name} vs ${g.opponentDeck.name}`), ` — ${g.format}, ${g.difficulty}. Winner: ${g.winner}. ${g.turns} turns.`),
+    el("div", { id: "coachBox" }),
+    el("h3", {}, "Your decisions"), el("pre", {}, (g.decisions || []).map(d => `T${d.turn} ${d.phase || ""} — ${d.action}: ${typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail)}`).join("\n")),
+    el("h3", {}, "Full game log"), el("pre", {}, (g.log || []).join("\n")));
+}
+
+showTab("decks");
