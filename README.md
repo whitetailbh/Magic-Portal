@@ -76,6 +76,12 @@ Forge may warn "AI can't play these cards well" when a deck has cards its AI has
   - "Phase stops" sets where the game pauses to give you priority. It always stops when something is on the stack.
 - **History & Coach tab:** shows every finished game. Click "Coach me on this game" for a review.
 
+## Running it in the cloud
+
+To play without your home computer, run the portal on a small cloud server, about €4–5 a month at Hetzner or free on Oracle Cloud.
+`deploy/install.sh` sets up everything on a fresh Ubuntu server: Java, the Forge build, a service that starts on boot, a password, and HTTPS.
+**See [DEPLOY.md](DEPLOY.md) for step-by-step instructions.**
+
 ## Playing on your iPhone
 
 The server runs on your computer and the phone uses Safari, so there's nothing to install from the App Store. Your computer has to be on (and awake) while you play.

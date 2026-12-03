@@ -93,7 +93,8 @@ public final class PortalServer {
             if (token == null) { ctx.json(Map.of("ok", true)); return; }
             String given = JSON.readTree(ctx.body()).path("password").asText("");
             if (!token.equals(sha256("mtg-portal:" + given))) { Thread.sleep(800); ctx.status(401).json(Map.of("error", "Wrong password")); return; }
-            ctx.res().addHeader("Set-Cookie", "portal_auth=" + token + "; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax");
+            boolean https = "https".equalsIgnoreCase(ctx.header("X-Forwarded-Proto")) || "https".equalsIgnoreCase(ctx.scheme());
+            ctx.res().addHeader("Set-Cookie", "portal_auth=" + token + "; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax" + (https ? "; Secure" : ""));
             ctx.json(Map.of("ok", true));
         });
 
@@ -285,10 +286,11 @@ public final class PortalServer {
             });
         });
 
-        app.start(port);
+        String host = System.getenv("PORTAL_HOST"); // 127.0.0.1 when a reverse proxy (Caddy) handles the outside world
+        if (host == null || host.isBlank()) app.start(port); else app.start(host, port);
         System.out.println("MTG Portal running at http://localhost:" + port);
         // Addresses a phone or tablet on the same Wi-Fi can use.
-        try {
+        if (host == null || host.isBlank() || host.equals("0.0.0.0")) try {
             for (var ni : Collections.list(java.net.NetworkInterface.getNetworkInterfaces())) {
                 if (!ni.isUp() || ni.isLoopback() || ni.isVirtual()) continue;
                 for (var a : Collections.list(ni.getInetAddresses()))
@@ -296,6 +298,7 @@ public final class PortalServer {
                         System.out.println("  on your phone (same Wi-Fi / Tailscale): http://" + a.getHostAddress() + ":" + port + "   [" + ni.getDisplayName() + "]");
             }
         } catch (Exception ignored) { }
+        if (System.getenv("PORTAL_PUBLIC_URL") != null) System.out.println("  Public address: " + System.getenv("PORTAL_PUBLIC_URL"));
         System.out.println(token == null ? "  No PORTAL_PASSWORD set: anyone on your network can open the portal."
                                          : "  Password protection is on (PORTAL_PASSWORD).");
     }
