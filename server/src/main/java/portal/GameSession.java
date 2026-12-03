@@ -51,7 +51,11 @@ public class GameSession {
     private int lastSnapshotTurn = -1;
     private volatile Map<String, Object> result;
 
-    public GameSession(Deck myDeck, Deck aiDeck, String format, Difficulty difficulty, File gamesDir) {
+    private final Learning learning;
+    private Learning.Assignment assignment = new Learning.Assignment("Default", 0);
+
+    public GameSession(Deck myDeck, Deck aiDeck, String format, Difficulty difficulty, File gamesDir, Learning learning) {
+        this.learning = learning;
         this.id = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneId.systemDefault()).format(Instant.now());
         this.myDeck = myDeck; this.aiDeck = aiDeck; this.format = format; this.difficulty = difficulty; this.gamesDir = gamesDir;
     }
@@ -73,7 +77,10 @@ public class GameSession {
         RegisteredPlayer human = commander ? RegisteredPlayer.forCommander(myDeck) : new RegisteredPlayer(myDeck);
         human.setPlayer(GamePlayerUtil.getGuiPlayer("You", 0, 0, false));
         RegisteredPlayer ai = commander ? RegisteredPlayer.forCommander(aiDeck) : new RegisteredPlayer(aiDeck);
-        ai.setPlayer(GamePlayerUtil.createAiPlayer("Opponent (" + difficulty + ")", 1, difficulty.profile));
+        // the difficulty's stock profile, plus whatever the AI has learned about piloting this deck (not on Easy)
+        assignment = learning == null ? new Learning.Assignment(difficulty.profile, 0)
+                : learning.profileFor(aiDeck, difficulty.profile, difficulty != Difficulty.easy);
+        ai.setPlayer(GamePlayerUtil.createAiPlayer("Opponent (" + difficulty + ")", 1, assignment.profile()));
 
         match = new HostedMatch();
         match.startMatch(rules, null, List.of(human, ai), human, gui);
@@ -124,8 +131,10 @@ public class GameSession {
     private CardView findCard(int id) {
         GameView g = view();
         if (g == null) return null;
+        var sel = gui.getSelection();
+        if (sel != null) for (CardView c : sel.cards()) if (c.getId() == id) return c;
         for (PlayerView p : g.getPlayers()) {
-            for (var zone : List.of(p.getHand(), p.getBattlefield(), p.getGraveyard(), p.getExile(), p.getCommand(), p.getFlashback())) {
+            for (var zone : List.of(p.getHand(), p.getBattlefield(), p.getGraveyard(), p.getExile(), p.getCommand(), p.getFlashback(), p.getLibrary(), p.getSideboard())) {
                 if (zone == null) continue;
                 for (CardView c : zone) if (c.getId() == id) return c;
             }
@@ -240,6 +249,7 @@ public class GameSession {
             rec.put("id", id);
             rec.put("format", format);
             rec.put("difficulty", difficulty.name());
+            rec.put("aiProfile", assignment.profile());
             rec.put("playerDeck", deckList(myDeck));
             rec.put("opponentDeck", deckList(aiDeck));
             if (g != null) {
@@ -259,6 +269,10 @@ public class GameSession {
             JSON.writeValue(new File(gamesDir, id + ".json"), rec);
             result = Map.of("id", id, "winner", String.valueOf(rec.get("winner")), "turns", rec.getOrDefault("turns", 0));
             gui.send(Map.of("type", "gameOver", "result", result));
+            if (learning != null && g != null && g.getWinningPlayerName() != null) {
+                boolean aiWon = !"You".equals(g.getWinningPlayerName());
+                learning.afterGame(aiDeck, myDeck, aiWon, id, difficulty.name(), assignment.version(), new File(gamesDir, id + ".json"));
+            }
         } catch (Exception e) {
             e.printStackTrace();
         }
@@ -284,6 +298,8 @@ public class GameSession {
             } catch (Exception ignored) { }
         }
     }
+
+    public Learning.Assignment assignment() { return assignment; }
 
     public Game game() { return match == null ? null : match.getGame(); }
 }

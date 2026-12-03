@@ -1,7 +1,6 @@
 package portal;
 
 import com.anthropic.client.AnthropicClient;
-import com.anthropic.client.okhttp.AnthropicOkHttpClient;
 import com.anthropic.core.JsonValue;
 import com.anthropic.models.beta.messages.BetaMessage;
 import com.anthropic.models.beta.messages.MessageCreateParams;
@@ -19,7 +18,7 @@ import java.nio.file.Files;
  * decisions) to Claude and stores the review next to the game record as Markdown.
  */
 public final class Coach {
-    static final String MODEL = "claude-opus-5-5";
+    static final String MODEL = ClaudeClient.MODEL;
 
     private static final String SYSTEM = """
             You are an expert Magic: The Gathering coach reviewing a game the student just played against an AI opponent \
@@ -52,22 +51,12 @@ public final class Coach {
             the record is ambiguous, say so instead of guessing. Keep it under about 900 words.""";
 
     private final ObjectMapper json = new ObjectMapper();
-    private volatile AnthropicClient client;
-
-    private AnthropicClient client() {
-        if (client == null) {
-            synchronized (this) {
-                // reads ANTHROPIC_API_KEY (or another configured Anthropic credential) from the environment
-                if (client == null) client = AnthropicOkHttpClient.fromEnv();
-            }
-        }
-        return client;
-    }
+    private AnthropicClient client() { return ClaudeClient.get(); }
 
     public static File reviewFile(File gamesDir, String id) { return new File(gamesDir, Decks.safe(id) + ".coach.md"); }
 
     /** Returns the stored review, generating it first if needed (or if {@code regenerate}). */
-    public String review(File gamesDir, String id, boolean regenerate) throws Exception {
+    public String review(File gamesDir, String id, boolean regenerate, String playerPlaybook) throws Exception {
         File out = reviewFile(gamesDir, id);
         if (out.exists() && !regenerate) return Files.readString(out.toPath());
         File rec = new File(gamesDir, Decks.safe(id) + ".json");
@@ -83,7 +72,8 @@ public final class Coach {
                 // if a safety classifier declines, let the API retry on a fallback model instead of failing
                 .addBeta("server-side-fallback-2026-07-01")
                 .putAdditionalBodyProperty("fallbacks", JsonValue.from("default"))
-                .addUserMessage("Here is the game record as JSON. Review my play.\n\n<game_record>\n" + gameText + "\n</game_record>")
+                .addUserMessage((playerPlaybook == null ? "" : "A playbook for my deck, written from earlier games (use it for the deck notes, but trust the game record over it):\n<deck_playbook>\n" + playerPlaybook + "\n</deck_playbook>\n\n")
+                        + "Here is the game record as JSON. Review my play.\n\n<game_record>\n" + gameText + "\n</game_record>")
                 .build();
 
         BetaMessage msg = client().beta().messages().create(params);

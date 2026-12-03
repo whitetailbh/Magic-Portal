@@ -6,6 +6,7 @@ const el = (tag, attrs = {}, ...kids) => {
   for (const [k, v] of Object.entries(attrs)) {
     if (k === "class") e.className = v;
     else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (k === "html") continue;
     else if (v !== undefined && v !== null && v !== false) e.setAttribute(k, v === true ? "" : v);
   }
   for (const k of kids.flat()) if (k !== null && k !== undefined && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
@@ -29,7 +30,7 @@ $$(".tab").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)
 function showTab(name) {
   $$(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
   $$(".tabpane").forEach(p => p.classList.toggle("active", p.id === "tab-" + name));
-  if (name === "decks") loadDecks();
+  if (name === "decks") { loadDecks(); if (!$("#metaList").childElementCount) loadMeta(); }
   if (name === "play") loadSetup();
   if (name === "history") loadGames();
 }
@@ -37,18 +38,20 @@ function showTab(name) {
 // ------------------------------------------------------------------ card images (Scryfall, fetched by your browser)
 const useImages = () => $("#useImages").checked;
 const imgOk = new Map();
-const imgUrl = (name, version = "small") =>
-  `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}&format=image&version=${version}`;
-function applyImage(div, name) {
-  if (!useImages() || !name) return;
-  const url = imgUrl(name);
+// images come from the portal server, which downloads each one from Scryfall once and caches it
+const imgUrl = (card, version = "small") =>
+  `/img?v=${version}&name=${encodeURIComponent(card.imageName || card.name)}` +
+  (card.set ? `&set=${encodeURIComponent(card.set)}` : "") + (card.back ? "&back=1" : "");
+function applyImage(div, card) {
+  if (!useImages() || !card || !card.name || card.faceDown) return;
+  const url = imgUrl(card);
   const set = () => { div.style.backgroundImage = `url("${url}")`; div.classList.add("img"); };
-  const known = imgOk.get(name);
+  const known = imgOk.get(url);
   if (known === true) return set();
   if (known === false) return;
   const im = new Image();
-  im.onload = () => { imgOk.set(name, true); set(); };
-  im.onerror = () => imgOk.set(name, false);
+  im.onload = () => { imgOk.set(url, true); set(); };
+  im.onerror = () => imgOk.set(url, false);
   im.src = url;
 }
 $("#useImages").addEventListener("change", () => { if (lastState) render(lastState); });
@@ -62,8 +65,8 @@ function preview(card) {
     el("div", { class: "t" }, card.type || ""),
     el("p", {}, card.text || ""),
     card.power !== undefined ? el("p", {}, `${card.power}/${card.toughness}`) : null);
-  if (useImages() && imgOk.get(card.imageName || card.name) !== false) {
-    const im = el("img", { src: imgUrl(card.imageName || card.name, "normal"), alt: card.name });
+  if (useImages() && !card.faceDown) {
+    const im = el("img", { src: imgUrl(card, "normal"), alt: card.name });
     im.onerror = () => { p.innerHTML = ""; p.append(txt); };
     p.append(im);
   } else p.append(txt);
@@ -86,25 +89,90 @@ async function loadDecks() {
   }
 }
 async function showDeck(name, row) {
-  $$(".deckrow").forEach(r => r.classList.remove("sel"));
+  $$("#deckList .deckrow").forEach(r => r.classList.remove("sel"));
   row && row.classList.add("sel");
   const d = await api("/api/decks/" + encodeURIComponent(name));
   const box = $("#deckDetail");
   box.innerHTML = "";
-  box.append(el("div", { class: "sec" },
-    el("h3", {}, d.name),
+  box.append(el("h3", {}, d.name),
     el("div", {}, ...Object.entries(d.legal).map(([f, ok]) => el("span", { class: "pill " + (ok ? "yes" : "no"), title: d.problems[f] || "Legal" }, f, " "))),
     el("div", { style: "margin-top:8px" }, el("button", { class: "danger", onclick: async () => {
       if (!confirm(`Delete ${d.name}?`)) return;
       await api("/api/decks/" + encodeURIComponent(d.name), { method: "DELETE" });
       box.innerHTML = ""; loadDecks();
-    } }, "Delete deck"))));
+    } }, "Delete deck")),
+    knowledgeBox(d.name, null),
+    deckCards(d));
+}
+function deckCards(d) {
+  const wrap = el("div", { class: "deckcols" });
   for (const [sec, cards] of Object.entries(d.sections)) {
     const total = cards.reduce((a, c) => a + c.count, 0);
-    box.append(el("div", { class: "sec" }, el("h3", {}, `${sec} (${total})`),
-      ...cards.map(c => el("div", { class: "cardline", onmouseenter: () => preview({ name: c.name }) }, `${c.count} ${c.name}`))));
+    wrap.append(el("div", { class: "sec" }, el("h3", {}, `${sec} (${total})`),
+      ...cards.map(c => el("div", { class: "cardline", onmouseenter: () => preview({ name: c.name, set: c.set }) }, `${c.count} ${c.name}`))));
+  }
+  return wrap;
+}
+
+// what the AI has learned about piloting a deck
+function knowledgeBox(deck, format) {
+  const box = el("div", { class: "knowledge" }, el("p", { class: "muted" }, "Loading what the AI knows about this deck…"));
+  const q = `deck=${encodeURIComponent(deck)}` + (format ? `&format=${encodeURIComponent(format)}` : "");
+  const draw = k => {
+    box.innerHTML = "";
+    const tuning = Object.entries(k.tuning || {});
+    box.append(...[el("h4", {}, "AI knowledge" + (k.archetype ? ` — ${k.archetype}` : "")),
+      el("div", { class: "muted" }, `AI has piloted this deck in ${k.aiGames} game(s), winning ${k.aiWins}. Tuning version ${k.tuningVersion}.` +
+        (k.status ? ` Status: ${k.status.startsWith("updated") ? "updated" : k.status}` : "")),
+      tuning.length ? el("table", {}, ...tuning.map(([n, v]) => el("tr", {}, el("td", {}, n), el("td", {}, v)))) : el("p", { class: "muted" }, "No deck-specific AI tuning yet (stock Forge settings)."),
+      k.rationale && tuning.length ? el("p", { class: "muted" }, k.rationale) : null,
+      k.playbook ? el("details", {}, el("summary", {}, "Playbook"), el("div", { class: "coachbody", html: true })) : null,
+      el("div", { class: "mbtns", style: "justify-content:flex-start" },
+        el("button", { onclick: async (e) => {
+          e.target.disabled = true; e.target.textContent = "Studying… (about a minute)";
+          await api("/api/learning/study", { method: "POST", body: JSON.stringify({ deck, format }) });
+          const poll = setInterval(async () => {
+            const k2 = await api("/api/learning?" + q);
+            if (k2.status && k2.status !== "studying") { clearInterval(poll); draw(k2); if (k2.status.startsWith("error")) toast(k2.status, "error"); }
+          }, 4000);
+        } }, k.playbook ? "Re-study this deck" : "Study this deck"))].filter(Boolean));
+    const pb = $(".coachbody", box);
+    if (pb) pb.innerHTML = markdown(k.playbook);
+  };
+  api("/api/learning?" + q).then(draw).catch(e => { box.innerHTML = ""; box.append(el("p", { class: "msg err" }, e.message)); });
+  return box;
+}
+
+// ------------------------------------------------------------------ tournament decks
+async function loadMeta(refresh = false) {
+  const f = $("#metaFormat").value;
+  const list = $("#metaList");
+  list.innerHTML = ""; list.append(el("p", { class: "muted" }, "Loading recent events (the first load downloads them)…"));
+  const r = await api(`/api/meta/${f}${refresh ? "?refresh=true" : ""}`);
+  list.innerHTML = "";
+  if (r.error) list.append(el("p", { class: "msg err" }, r.error));
+  if (!r.decks.length) { list.append(el("p", { class: "muted" }, "No decks available.")); return; }
+  let lastEvent = null;
+  for (const m of r.decks) {
+    if (m.event !== lastEvent) { list.append(el("h3", {}, `${m.date} — ${m.event}`)); lastEvent = m.event; }
+    list.append(el("div", { class: "deckrow", onclick: e => showMeta(f, m.id, e.currentTarget) },
+      el("span", { class: "pill" }, m.place < 99 ? "#" + m.place : "—"),
+      el("span", { class: "nm" }, m.label), el("span", { class: "pill" }, m.colors || "C")));
   }
 }
+async function showMeta(format, id, row) {
+  $$("#metaList .deckrow").forEach(r => r.classList.remove("sel"));
+  row && row.classList.add("sel");
+  const d = await api(`/api/meta/${format}/${id}`);
+  const box = $("#metaDetail"); box.innerHTML = "";
+  box.append(el("h3", {}, d.name), el("div", { class: "muted" }, `${d.event} — ${d.date}`),
+    el("div", { class: "mbtns", style: "justify-content:flex-start" },
+      el("button", { class: "primary", onclick: async () => { const r = await api(`/api/meta/${format}/${id}/save`, { method: "POST" }); toast(`Saved "${r.saved}" to your decks`); loadDecks(); } }, "Save to my decks")),
+    knowledgeBox("meta:" + id, format), deckCards(d));
+}
+$("#metaFormat").addEventListener("change", () => loadMeta());
+$("#metaRefresh").addEventListener("click", () => loadMeta(true));
+
 $("#impBtn").addEventListener("click", async () => {
   const msg = $("#impMsg");
   msg.className = "msg"; msg.textContent = "Importing…";
@@ -123,28 +191,40 @@ $("#impBtn").addEventListener("click", async () => {
 
 // ------------------------------------------------------------------ setup
 async function loadSetup() {
-  const [formats, decks] = await Promise.all([api("/api/formats"), api("/api/decks")]);
+  const [formats, decks, settings] = await Promise.all([api("/api/formats"), api("/api/decks"), api("/api/settings")]);
   decksCache = decks;
+  $("#learnToggle").checked = settings.learning;
   const sf = $("#selFormat"), sd = $("#selDeck"), so = $("#selOpp");
-  const keepF = sf.value || "Casual";
+  const keepF = sf.value || "Modern";
   sf.innerHTML = ""; formats.forEach(f => sf.append(el("option", { value: f, selected: f === keepF }, f)));
-  const fill = () => {
+  const fill = async () => {
     const f = sf.value;
     const keepD = sd.value, keepO = so.value;
     sd.innerHTML = ""; so.innerHTML = "";
     decks.forEach(d => sd.append(el("option", { value: d.name, selected: d.name === keepD }, d.name + (d.legal[f] ? "" : "  (not legal in " + f + ")"))));
-    so.append(el("option", { value: "generated" }, "AI builds a deck for this format"));
-    decks.forEach(d => so.append(el("option", { value: "deck:" + d.name, selected: "deck:" + d.name === keepO }, "Your deck: " + d.name)));
+    const meta = await api(`/api/meta/${f}`).catch(() => ({ supported: false, decks: [] }));
+    if (meta.supported && meta.decks.length) so.append(el("option", { value: "meta:random", selected: keepO === "meta:random" || !keepO }, "Online meta deck — AI picks a recent top-8 list"));
+    so.append(el("option", { value: "generated", selected: keepO === "generated" }, "AI builds a deck for this format"));
+    if (meta.supported && meta.decks.length) {
+      const g = el("optgroup", { label: "Recent tournament decks" });
+      meta.decks.forEach(m => g.append(el("option", { value: "meta:" + m.id, selected: keepO === "meta:" + m.id }, m.name)));
+      so.append(g);
+    }
+    const g2 = el("optgroup", { label: "Your decks" });
+    decks.forEach(d => g2.append(el("option", { value: "deck:" + d.name, selected: "deck:" + d.name === keepO }, d.name)));
+    so.append(g2);
   };
-  sf.onchange = fill; fill();
+  sf.onchange = fill; await fill();
 }
+$("#learnToggle").addEventListener("change", e => api("/api/settings", { method: "POST", body: JSON.stringify({ learning: e.target.checked }) }));
 $("#startBtn").addEventListener("click", async () => {
   const msg = $("#startMsg");
   msg.className = "msg"; msg.textContent = "Starting…";
   try {
     const r = await api("/api/game/start", { method: "POST", body: JSON.stringify({
       format: $("#selFormat").value, deck: $("#selDeck").value, opponent: $("#selOpp").value, difficulty: $("#selDiff").value }) });
-    msg.textContent = `Opponent is playing: ${r.opponentDeck} (${r.difficulty})`;
+    msg.textContent = `Opponent is playing: ${r.opponentDeck} (${r.difficulty})` +
+      (r.aiGamesWithDeck ? ` — the AI has ${r.aiGamesWithDeck} game(s) of experience with it (tuning v${r.tuningVersion}).` : "");
     $("#table").classList.remove("hidden");
     $("#setup").classList.add("hidden");
     $("#gameOverBanner")?.remove();
@@ -208,7 +288,7 @@ function cardEl(c, st, opts = {}) {
     c.power !== undefined ? el("div", { class: "pt" }, `${c.power}/${c.toughness}`) : c.loyalty ? el("div", { class: "pt" }, c.loyalty) : null,
     c.damage ? el("div", { class: "dmg" }, c.damage) : null,
     c.counters ? el("div", { class: "ctr" }, Object.entries(c.counters).map(([k, v]) => `${v}×${k}`).join(" ")) : null);
-  applyImage(d, c.imageName || c.name);
+  applyImage(d, c);
   return d;
 }
 
@@ -264,6 +344,24 @@ function render(st) {
     const { area, targetable } = playerArea(pl, st);
     box.classList.toggle("targetable", targetable);
     box.append(area);
+  }
+  const off = st.prompt.offscreen || [];
+  $("#tray").classList.toggle("hidden", !off.length);
+  if (off.length) {
+    const zones = [...new Set(off.map(c => c.zone).filter(Boolean))].join(", ");
+    $("#trayTitle").textContent = `Choose from ${zones || "these cards"} — click a card, then the gold button to confirm`;
+    const tc = $("#trayCards"); tc.innerHTML = "";
+    // identical cards (e.g. 20 Forests) are shown once with a count; clicking picks the next unchosen copy
+    const groups = new Map();
+    off.forEach(c => { const k = c.name + "|" + (c.tapped ? 1 : 0); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); });
+    for (const copies of groups.values()) {
+      const unchosen = copies.filter(c => !st.prompt.chosen.includes(c.id));
+      const shown = unchosen[0] || copies[0];
+      const d = cardEl(shown, st);
+      if (copies.length > 1) d.append(el("div", { class: "ctr" }, `×${copies.length}` + (copies.length !== unchosen.length ? ` (${copies.length - unchosen.length} chosen)` : "")));
+      if (copies.some(c => st.prompt.chosen.includes(c.id))) d.classList.add("chosen");
+      tc.append(d);
+    }
   }
   const hand = $("#hand"); hand.innerHTML = "";
   me.hand.forEach(c => hand.append(cardEl(c, st)));

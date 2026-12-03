@@ -35,7 +35,19 @@
       <div class="panel grow">
         <h2>Your decks</h2>
         <div id="deckList" class="decklist"></div>
-        <div id="deckDetail" class="deckdetail"></div>
+        <div id="deckDetail"></div>
+      </div>
+    </div>
+    <div class="panel wide" style="margin-top:16px">
+      <h2>Tournament decks</h2>
+      <p class="muted">Top finishers from the most recent MTGO Challenges and other events, from Forge's deck archive. Click one to see it, save it to your decks, or see what the AI has learned about it.</p>
+      <div class="metabar">
+        <label>Format <select id="metaFormat"><option>Standard</option><option>Pioneer</option><option selected>Modern</option><option>Pauper</option><option>Legacy</option><option>Vintage</option></select></label>
+        <button id="metaRefresh">Check for newer events</button>
+      </div>
+      <div class="cols">
+        <div id="metaList" class="decklist metalist"></div>
+        <div id="metaDetail" class="grow"></div>
       </div>
     </div>
   </section>
@@ -57,6 +69,7 @@
           </select>
         </label>
       </div>
+      <label class="check"><input type="checkbox" id="learnToggle"> AI learns from each game (Claude updates the deck's playbook and AI tuning after every game)</label>
       <button id="startBtn" class="primary">Start game</button>
       <div id="startMsg" class="msg"></div>
     </div>
@@ -75,6 +88,7 @@
             </div>
           </div>
         </div>
+        <div id="tray" class="tray hidden"><div class="muted" id="trayTitle"></div><div class="row" id="trayCards"></div></div>
         <div id="meArea" class="playerarea me"></div>
         <div id="hand" class="hand"></div>
       </div>

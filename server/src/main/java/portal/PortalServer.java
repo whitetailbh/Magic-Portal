@@ -22,14 +22,23 @@ public final class PortalServer {
 
     private final Decks decks;
     private final Coach coach = new Coach();
+    private final ImageCache images;
+    private final MetaDecks meta;
+    private final Learning learning;
+    private final File dataDir;
     private final File gamesDir;
     private volatile GameSession session;
     private final Set<WsContext> sockets = Collections.synchronizedSet(new HashSet<>());
 
-    PortalServer(File dataDir) {
+    PortalServer(File dataDir, File forgeGuiDir) throws Exception {
+        this.dataDir = dataDir;
         decks = new Decks(new File(dataDir, "decks"));
         gamesDir = new File(dataDir, "games");
         gamesDir.mkdirs();
+        images = new ImageCache(new File(dataDir, "images"));
+        meta = new MetaDecks(new File(dataDir, "meta"), forgeGuiDir, decks);
+        learning = new Learning(dataDir, forgeGuiDir);
+        learning.installProfiles();
     }
 
     public static void main(String[] args) throws Exception {
@@ -47,7 +56,7 @@ public final class PortalServer {
         FModel.getPreferences().setPref(forge.localinstance.properties.ForgePreferences.FPref.UI_SHOW_AUTOTAP_PREVIEW, true);
         System.out.printf("Loaded %d cards in %.1fs%n", FModel.getMagicDb().getCommonCards().getUniqueCards().size(), (System.currentTimeMillis() - t0) / 1000.0);
 
-        new PortalServer(dataDir).run(port, new File(webDir).getAbsolutePath());
+        new PortalServer(dataDir, new File(forgeDir)).run(port, new File(webDir).getAbsolutePath());
     }
 
     private static String env(String k, String def) { String v = System.getenv(k); return v == null || v.isBlank() ? def : v; }
@@ -59,6 +68,11 @@ public final class PortalServer {
             cfg.http.asyncTimeout = 300_000L; // coach reviews can take a minute or two
         });
 
+        app.get("/img", ctx -> {
+            File f = images.get(ctx.queryParam("name"), ctx.queryParam("set"), ctx.queryParam("v"), "1".equals(ctx.queryParam("back")));
+            if (f == null) { ctx.status(404); return; }
+            ctx.header("Cache-Control", "max-age=604800").contentType("image/jpeg").result(Files.readAllBytes(f.toPath()));
+        });
         app.get("/api/formats", ctx -> ctx.json(Decks.FORMATS));
         app.get("/api/decks", ctx -> ctx.json(decks.list()));
         app.get("/api/decks/{name}", ctx -> {
@@ -85,6 +99,7 @@ public final class PortalServer {
             }
             if (deck.getMain().isEmpty()) { ctx.status(400).json(Map.of("error", "No recognisable cards found", "unknown", unknown)); return; }
             decks.save(deck);
+            images.prefetch(deck);
             Map<String, Object> out = new LinkedHashMap<>(decks.detail(deck));
             out.put("unknown", unknown);
             ctx.json(out);
@@ -130,14 +145,65 @@ public final class PortalServer {
             boolean regenerate = "true".equals(ctx.queryParam("regenerate"));
             ctx.future(() -> java.util.concurrent.CompletableFuture.supplyAsync(() -> {
                 try {
-                    return Map.of("review", coach.review(gamesDir, id, regenerate));
+                    return Map.of("review", coach.review(gamesDir, id, regenerate, playerPlaybook(id)));
                 } catch (Exception e) {
-                    String m = String.valueOf(e.getMessage());
-                    if (m.toLowerCase(Locale.ROOT).contains("api key") || m.toLowerCase(Locale.ROOT).contains("auth"))
-                        m = "The coach needs Anthropic API credentials: run `ant auth login` or set ANTHROPIC_API_KEY before starting the server. (" + m + ")";
-                    return Map.of("error", m);
+                    return Map.of("error", ClaudeClient.friendlyError(e));
                 }
             }).thenAccept(r -> { if (r.containsKey("error")) ctx.status(400); ctx.json(r); }));
+        });
+
+        // ---- online meta decks
+        app.get("/api/meta/{format}", ctx -> {
+            String f = ctx.pathParam("format");
+            if (!MetaDecks.supports(f)) { ctx.json(Map.of("supported", false, "decks", List.of())); return; }
+            boolean refresh = "true".equals(ctx.queryParam("refresh"));
+            ctx.future(() -> java.util.concurrent.CompletableFuture.supplyAsync(() -> {
+                try {
+                    List<Map<String, Object>> out = new ArrayList<>();
+                    for (MetaDecks.MetaDeck m : meta.list(f, refresh)) {
+                        Map<String, Object> row = new LinkedHashMap<>();
+                        row.put("id", m.id()); row.put("label", m.label()); row.put("event", m.event()); row.put("date", m.date());
+                        row.put("place", m.place()); row.put("colors", m.colors()); row.put("name", m.deck().getName());
+                        out.add(row);
+                    }
+                    return Map.<String, Object>of("supported", true, "decks", out);
+                } catch (Exception e) { return Map.<String, Object>of("supported", true, "decks", List.of(), "error", String.valueOf(e.getMessage())); }
+            }).thenAccept(ctx::json));
+        });
+        app.get("/api/meta/{format}/{id}", ctx -> {
+            MetaDecks.MetaDeck m = meta.find(ctx.pathParam("format"), ctx.pathParam("id"));
+            if (m == null) { ctx.status(404).json(Map.of("error", "Not found")); return; }
+            Map<String, Object> out = new LinkedHashMap<>(decks.detail(m.deck()));
+            out.put("event", m.event()); out.put("date", m.date()); out.put("place", m.place());
+            out.put("learning", learning.summary(m.deck()));
+            ctx.json(out);
+        });
+        app.post("/api/meta/{format}/{id}/save", ctx -> {
+            MetaDecks.MetaDeck m = meta.find(ctx.pathParam("format"), ctx.pathParam("id"));
+            if (m == null) { ctx.status(404).json(Map.of("error", "Not found")); return; }
+            decks.save(m.deck());
+            images.prefetch(m.deck());
+            ctx.json(Map.of("saved", m.deck().getName()));
+        });
+
+        // ---- what the AI has learned about a deck
+        app.get("/api/learning", ctx -> {
+            Deck d = deckFromSpec(ctx.queryParam("deck"), ctx.queryParam("format"));
+            if (d == null) { ctx.status(404).json(Map.of("error", "No such deck")); return; }
+            ctx.json(learning.summary(d));
+        });
+        app.post("/api/learning/study", ctx -> {
+            JsonNode body = JSON.readTree(ctx.body());
+            Deck d = deckFromSpec(body.path("deck").asText(), body.path("format").asText());
+            if (d == null) { ctx.status(404).json(Map.of("error", "No such deck")); return; }
+            learning.studyAsync(d);
+            ctx.json(Map.of("started", true));
+        });
+        app.get("/api/settings", ctx -> ctx.json(Map.of("learning", learning.isEnabled())));
+        app.post("/api/settings", ctx -> {
+            JsonNode body = JSON.readTree(ctx.body());
+            if (body.has("learning")) learning.setEnabled(body.get("learning").asBoolean(), dataDir);
+            ctx.json(Map.of("learning", learning.isEnabled()));
         });
 
         app.post("/api/game/start", ctx -> {
@@ -152,11 +218,14 @@ public final class PortalServer {
 
             GameSession old = session;
             if (old != null) old.close();
-            GameSession s = new GameSession(mine, theirs, format, diff, gamesDir);
+            GameSession s = new GameSession(mine, theirs, format, diff, gamesDir, learning);
+            images.prefetch(mine); images.prefetch(theirs);
             s.gui().setOutbox(this::broadcast);
             session = s;
             GuiBase.getInterface().invokeInEdtLater(s::start);
-            ctx.json(Map.of("id", s.id, "opponentDeck", theirs.getName(), "difficulty", diff.name()));
+            var learned = learning.summary(theirs);
+            ctx.json(Map.of("id", s.id, "opponentDeck", theirs.getName(), "difficulty", diff.name(),
+                    "aiGamesWithDeck", learned.get("aiGames"), "tuningVersion", learned.get("tuningVersion")));
         });
 
         app.ws("/ws", ws -> {
@@ -180,6 +249,22 @@ public final class PortalServer {
         System.out.println("MTG Portal running at http://localhost:" + port);
     }
 
+    /** "My Deck Name" or "meta:{id}" (with a format). */
+    private Deck deckFromSpec(String spec, String format) throws Exception {
+        if (spec == null || spec.isEmpty()) return null;
+        if (spec.startsWith("meta:")) { var m = meta.find(format, spec.substring(5)); return m == null ? null : m.deck(); }
+        return decks.load(spec.startsWith("deck:") ? spec.substring(5) : spec);
+    }
+
+    /** The playbook for the deck the human used in a game, if the AI has ever studied that deck. */
+    private String playerPlaybook(String gameId) {
+        try {
+            JsonNode rec = JSON.readTree(new File(gamesDir, Decks.safe(gameId) + ".json"));
+            Deck d = decks.load(rec.path("playerDeck").path("name").asText());
+            return d == null ? null : learning.playbook(d);
+        } catch (Exception e) { return null; }
+    }
+
     private void broadcast(Map<String, Object> msg) {
         String text;
         try { text = JSON.writeValueAsString(msg); } catch (Exception e) { e.printStackTrace(); return; }
@@ -189,7 +274,13 @@ public final class PortalServer {
     }
 
     /** "deck:Name" = one of your saved decks; "generated" = a deck Forge builds for the format. */
-    private Deck opponentDeck(String spec, String format) {
+    private Deck opponentDeck(String spec, String format) throws Exception {
+        if (spec.equals("meta:random")) return meta.random(format).deck();
+        if (spec.startsWith("meta:")) {
+            MetaDecks.MetaDeck m = meta.find(format, spec.substring(5));
+            if (m == null) throw new IllegalArgumentException("That meta deck is no longer in the recent list");
+            return m.deck();
+        }
         if (spec.startsWith("deck:")) {
             Deck d = decks.load(spec.substring(5));
             if (d == null) throw new IllegalArgumentException("No saved deck named " + spec.substring(5));

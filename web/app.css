@@ -128,3 +128,17 @@ main { padding: 12px 16px; }
 .coachbody h2, .coachbody h3, .coachbody h4 { margin: 14px 0 6px; color: var(--accent); }
 .coachbody p, .coachbody li { line-height: 1.55; }
 .coachbody code { background: var(--bg); padding: 0 4px; border-radius: 4px; }
+.panel.wide { width: auto; }
+.metabar { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.metabar label { width: 200px; }
+.metalist { width: 380px; max-width: 100%; max-height: 60vh; }
+.grow { flex: 1; min-width: 300px; }
+.check { display: flex; gap: 8px; align-items: center; color: var(--text); }
+.check input { width: auto; margin: 0; }
+.knowledge { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin: 10px 0; }
+.knowledge h4 { margin: 0 0 6px; color: var(--accent); }
+.knowledge table { border-collapse: collapse; font-size: 12px; margin: 6px 0; }
+.knowledge td { padding: 1px 8px 1px 0; }
+.deckcols { columns: 2 220px; margin-top: 8px; }
+.deckcols .sec { break-inside: avoid; margin-bottom: 10px; }
+.tray { background: var(--panel2); border: 1px solid var(--accent2); border-radius: 10px; padding: 8px; max-height: 40vh; overflow: auto; }

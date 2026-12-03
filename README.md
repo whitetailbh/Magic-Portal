@@ -14,11 +14,12 @@ project adds a web front end, deck management, game recording and an AI coach on
 | Import decks from a Moxfield, Archidekt or MTGGoldfish link (Forge's importers; needs internet) | ✅ (untested in the build sandbox, which had no access to those sites) |
 | Format legality: Standard, Pioneer, Modern, Legacy, Vintage, Pauper, Premodern, Commander | ✅ |
 | AI difficulty: Easy / Medium / Hard / Expert | ✅ (Forge AI profiles; Hard and Expert add Monte Carlo lookahead) |
-| Opponent deck: one of your decks, or a deck Forge builds for the format from its archetype data | ✅ |
+| Opponent deck: one of your decks, a deck Forge builds for the format, or a **recent tournament deck** | ✅ |
+| Tournament decks: top finishers of the latest MTGO Challenges/events (Standard, Pioneer, Modern, Pauper, Legacy, Vintage) from Forge's deck archive, re-checked daily; browse, save, or let the AI pick a random top-8 list | ✅ |
+| Card images: downloaded once from Scryfall by the server and cached in `data/images` | ✅ |
+| AI learns each deck: after every game Claude updates the deck's playbook and tunes its Forge AI profile; tunings are versioned with their own records and a clearly worse one is rolled back | ✅ needs Anthropic credentials |
 | Game records: rules log, a board snapshot every turn, every decision you made | ✅ |
 | Post-game coach (Claude reviews your last game) | ✅ needs Anthropic credentials (see below) |
-| Opponent fetches a current meta deck online | ⏳ next step |
-| Opponent learns how decks play over many games (deck playbooks) | ⏳ next step |
 | Best-of-three with sideboarding | ⏳ planned |
 
 ## Setup (your computer)
@@ -40,7 +41,27 @@ game unless you click "Regenerate".
 > Claude Code can switch to the `ant` sign-in without asking, which sends the conversation so far to that Console
 > organization and bills it.
 
-**Card images:** your browser loads them from Scryfall. Untick "Card images" to use text-only cards.
+**Card images:** the server fetches each image from Scryfall the first time it is needed (politely, one request at a
+time) and serves it from `data/images` after that. Images for a deck are pre-fetched when you import or play it.
+Untick "Card images" for text-only cards.
+
+## How the AI learns
+
+For every deck the AI pilots, `data/learning/<deck>/` holds its results, a playbook and a tuning history. After each
+game (if "AI learns from each game" is ticked), Claude reads the game record and:
+
+1. updates the deck's **playbook** (game plan, mulligans, key cards and sequencing, matchup notes), which you can read
+   under "AI knowledge" and which the coach uses when you play that deck yourself;
+2. picks values for about 30 whitelisted **Forge AI profile settings** (attack into trades, hold combat tricks,
+   what and when to counter, which named threats to always counter, burn chaining, mulligan threshold…). They are
+   applied on top of the difficulty's stock profile from the next game on (not on Easy).
+
+Each tuning is a numbered version with its own win/loss record. If the current version has done 15+ points worse
+than an earlier one over at least 4 games each, it is rolled back before Claude proposes the next change. You can also
+click "Study this deck" to have Claude set a deck up before its first game. Each study is one Claude request
+(medium effort).
+
+Forge may warn "AI can't play these cards well" when a deck has cards its AI has no logic for; the game still runs.
 
 ## How to play
 
@@ -64,9 +85,12 @@ mtg-portal/
     GameSession.java      match setup, AI difficulty, browser actions, game recording
     Decks.java            .dck storage, list parsing, URL import, legality
     Coach.java            post-game review with Claude
+    Learning.java         per-deck playbooks and AI profile tuning
+    MetaDecks.java        recent tournament decks from Forge's archive
+    ImageCache.java       Scryfall image download + cache
     PortalServer.java     HTTP + WebSocket API
   web/         single-page UI (no build step)
-  data/        your decks (Forge .dck) and game records (JSON + coach reviews)
+  data/        your decks, game records, coach reviews, image cache, tournament decks, AI learning
 ```
 
 Licensing: Forge is GPL-3.0. That's fine for a personal project, but anything distributed that includes Forge

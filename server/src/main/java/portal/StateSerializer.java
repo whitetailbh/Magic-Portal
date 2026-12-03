@@ -80,6 +80,18 @@ public final class StateSerializer {
             for (TrackableObject t : sel.targets()) if (t instanceof PlayerView || t instanceof StackItemView) targets.add(t.getId());
         }
         prompt.put("selectable", selectable);
+        // cards offered from zones the table doesn't show (library, sideboard...): send them so the browser can list them
+        List<Map<String, Object>> offscreen = new ArrayList<>();
+        if (sel != null) for (CardView c : sel.cards()) {
+            ZoneType z = c.getZone();
+            if (z == null || !(z == ZoneType.Hand || z == ZoneType.Battlefield || z == ZoneType.Graveyard || z == ZoneType.Exile || z == ZoneType.Command || z == ZoneType.Stack)
+                    || (z == ZoneType.Hand && me != null && c.getController() != null && c.getController().getId() != me.getId())) {
+                Map<String, Object> cm = card(gui, c);
+                cm.put("zone", z == null ? "" : z.getTranslatedName());
+                offscreen.add(cm);
+            }
+        }
+        prompt.put("offscreen", offscreen);
         prompt.put("chosen", chosen);
         prompt.put("actionable", actionable);
         prompt.put("playerTargets", targets);
@@ -148,6 +160,7 @@ public final class StateSerializer {
         m.put("name", c.getName());
         m.put("imageName", st.getName());
         m.put("set", st.getSetCode());
+        if (st.getState() == forge.card.CardStateName.Backside) m.put("back", true);
         m.put("manaCost", st.getManaCost() == null ? "" : st.getManaCost().toString());
         m.put("type", st.getType() == null ? "" : st.getType().toString());
         m.put("text", c.getText());
