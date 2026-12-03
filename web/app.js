@@ -84,9 +84,28 @@ async function loadDecks() {
     list.append(el("div", { class: "deckrow", onclick: e => showDeck(d.name, e.currentTarget) },
       el("span", { class: "nm" }, d.name),
       el("span", { class: "pill" }, d.colors),
+      recordPill(d.record),
       el("span", { class: "pill" }, `${d.mainCount} + ${d.sideCount}`),
       el("span", { class: "pill yes" }, legal.filter(f => f !== "Casual").slice(0, 3).join(", ") || "casual only")));
   }
+}
+function recordPill(r) {
+  if (!r || !r.games) return el("span", { class: "pill", title: "No games played yet" }, "0-0");
+  const cls = r.winRate >= 55 ? "yes" : r.winRate <= 45 ? "no" : "";
+  return el("span", { class: "pill " + cls, title: `${r.games} games, ${r.winRate}% won` }, `${r.wins}-${r.losses}`);
+}
+function statsBox(deck) {
+  const box = el("div", { class: "knowledge" }, el("p", { class: "muted" }, "Loading record…"));
+  api("/api/stats/" + encodeURIComponent(deck)).then(st => {
+    box.innerHTML = "";
+    if (!st.games) { box.append(el("h4", {}, "Your record"), el("p", { class: "muted" }, "No finished games with this deck yet.")); return; }
+    const table = (title, rows) => rows.length ? el("div", {}, el("b", {}, title),
+      el("table", {}, ...rows.map(r => el("tr", {}, el("td", {}, r.name || "—"), el("td", {}, `${r.wins}-${r.losses}`), el("td", { class: "muted" }, `${r.winRate}%`))))) : null;
+    box.append(...[el("h4", {}, `Your record: ${st.wins}-${st.losses} (${st.winRate}%)`),
+      el("div", { class: "form" }, "Last games (newest first): ", ...st.recent.map(x => el("span", { class: "res " + x }, x))),
+      el("div", { class: "statgrid" }, ...[table("By difficulty", st.byDifficulty), table("By opponent deck", st.byOpponent), table("By format", st.byFormat)].filter(Boolean))].filter(Boolean));
+  });
+  return box;
 }
 async function showDeck(name, row) {
   $$("#deckList .deckrow").forEach(r => r.classList.remove("sel"));
@@ -101,6 +120,7 @@ async function showDeck(name, row) {
       await api("/api/decks/" + encodeURIComponent(d.name), { method: "DELETE" });
       box.innerHTML = ""; loadDecks();
     } }, "Delete deck")),
+    statsBox(d.name),
     knowledgeBox(d.name, null),
     deckCards(d));
 }
@@ -201,7 +221,8 @@ async function loadSetup() {
     const f = sf.value;
     const keepD = sd.value, keepO = so.value;
     sd.innerHTML = ""; so.innerHTML = "";
-    decks.forEach(d => sd.append(el("option", { value: d.name, selected: d.name === keepD }, d.name + (d.legal[f] ? "" : "  (not legal in " + f + ")"))));
+    decks.forEach(d => sd.append(el("option", { value: d.name, selected: d.name === keepD },
+      d.name + (d.record && d.record.games ? `  [${d.record.wins}-${d.record.losses}]` : "") + (d.legal[f] ? "" : "  (not legal in " + f + ")"))));
     const meta = await api(`/api/meta/${f}`).catch(() => ({ supported: false, decks: [] }));
     if (meta.supported && meta.decks.length) so.append(el("option", { value: "meta:random", selected: keepO === "meta:random" || !keepO }, "Online meta deck — AI picks a recent top-8 list"));
     so.append(el("option", { value: "generated", selected: keepO === "generated" }, "AI builds a deck for this format"));
@@ -232,12 +253,22 @@ $("#startBtn").addEventListener("click", async () => {
 });
 
 // ------------------------------------------------------------------ websocket
-let ws, lastState = null;
+let ws, lastState = null, firstConnect = true;
 function connect() {
+  let firstState = true;
   ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws");
   ws.onmessage = ev => {
     const m = JSON.parse(ev.data);
-    if (m.type === "state") { lastState = m.state; render(m.state); }
+    if (m.type === "state") {
+      lastState = m.state;
+      // After a reload (iPhones often reload a tab you switched away from) jump straight back into the running game.
+      if (firstState && !m.state.gameOver && $("#table").classList.contains("hidden")) {
+        $("#table").classList.remove("hidden"); $("#setup").classList.add("hidden");
+        if (firstConnect) showTab("play");
+      }
+      firstState = false; firstConnect = false;
+      render(m.state);
+    }
     else if (m.type === "prompt") showPrompt(m);
     else if (m.type === "toast") toast(m.message, m.level);
     else if (m.type === "started") { $("#table").classList.remove("hidden"); $("#setup").classList.add("hidden"); showTab("play"); }
@@ -289,7 +320,38 @@ function cardEl(c, st, opts = {}) {
     c.damage ? el("div", { class: "dmg" }, c.damage) : null,
     c.counters ? el("div", { class: "ctr" }, Object.entries(c.counters).map(([k, v]) => `${v}×${k}`).join(" ")) : null);
   applyImage(d, c);
+  addLongPress(d, c);
   return d;
+}
+
+// Touch screens have no hover: touch and hold a card to see it large (a normal tap still plays/selects it).
+let suppressClick = false;
+function addLongPress(div, card) {
+  let timer = null, startX = 0, startY = 0;
+  div.addEventListener("touchstart", e => {
+    const t = e.touches[0]; startX = t.clientX; startY = t.clientY;
+    timer = setTimeout(() => { timer = null; suppressClick = true; setTimeout(() => suppressClick = false, 600); showCardLarge(card); }, 450);
+  }, { passive: true });
+  const cancel = () => { if (timer) { clearTimeout(timer); timer = null; } };
+  div.addEventListener("touchmove", e => { const t = e.touches[0]; if (Math.abs(t.clientX - startX) > 10 || Math.abs(t.clientY - startY) > 10) cancel(); }, { passive: true });
+  div.addEventListener("touchend", cancel);
+  div.addEventListener("contextmenu", e => e.preventDefault());
+  div.addEventListener("click", e => { if (suppressClick) { suppressClick = false; e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+}
+function showCardLarge(card) {
+  if (!card || card.hidden) return;
+  const opened = Date.now();  // ignore the click the browser may fire when the finger lifts
+  const ov = el("div", { class: "modal", style: "z-index:60", onclick: () => { if (Date.now() - opened > 500) ov.remove(); } });
+  const box = el("div", { class: "modalbox bigcard" });
+  if (useImages() && !card.faceDown) {
+    const im = el("img", { src: imgUrl(card, "normal"), alt: card.name });
+    im.onerror = () => im.replaceWith(el("div", {}, el("h3", {}, card.name, " ", card.manaCost || ""), el("div", { class: "muted" }, card.type || ""), el("p", {}, card.text || "")));
+    box.append(im);
+  } else box.append(el("h3", {}, card.name, " ", card.manaCost || ""), el("div", { class: "muted" }, card.type || ""), el("p", { style: "white-space:pre-wrap" }, card.text || ""));
+  if (card.power !== undefined) box.append(el("div", {}, `${card.power}/${card.toughness}` + (card.damage ? ` (${card.damage} damage)` : "")));
+  box.append(el("div", { class: "muted" }, "Tap anywhere to close"));
+  ov.append(box);
+  document.body.append(ov);
 }
 
 function zoneDialog(title, cards, st) {

@@ -20,6 +20,8 @@ project adds a web front end, deck management, game recording and an AI coach on
 | AI learns each deck: after every game Claude updates the deck's playbook and tunes its Forge AI profile; tunings are versioned with their own records and a clearly worse one is rolled back | ✅ needs Anthropic credentials |
 | Game records: rules log, a board snapshot every turn, every decision you made | ✅ |
 | Post-game coach (Claude reviews your last game) | ✅ needs Anthropic credentials (see below) |
+| Win/loss record per deck: on every deck row, plus a breakdown by difficulty, opponent deck and format, and your last games | ✅ |
+| Play from an iPhone/iPad/Android phone: touch layout, long-press to read a card, Home Screen icon, optional password | ✅ |
 | Best-of-three with sideboarding | ⏳ planned |
 
 ## Setup (your computer)
@@ -66,12 +68,42 @@ Forge may warn "AI can't play these cards well" when a deck has cards its AI has
 ## How to play
 
 - **Decks tab:** paste a list or a deck link, then import. Legality for each format is shown as coloured pills.
+  Each deck shows your win-loss record. Open a deck for a breakdown by difficulty, opponent deck and format.
 - **Play tab:** choose a format, your deck, the opponent's deck and a difficulty.
   - Click cards to play them. Green cards are playable right now.
   - The gold button passes priority or confirms (Space/Enter). The other button cancels (Esc).
   - To target a player, click their life total.
   - "Phase stops" sets where the game pauses to give you priority. It always stops when something is on the stack.
 - **History & Coach tab:** shows every finished game. Click "Coach me on this game" for a review.
+
+## Playing on your iPhone
+
+The server runs on your computer and the phone uses Safari, so there's nothing to install from the App Store. Your computer has to be on (and awake) while you play.
+
+1. **Set a password first.** Start the server with one so nobody else on the network can get in:
+   ```bash
+   PORTAL_PASSWORD='pick-something' ./run.sh
+   ```
+   (Windows PowerShell: `$env:PORTAL_PASSWORD='pick-something'; ./run.sh` from Git Bash or WSL.)
+2. **Find the address.** On startup the server prints lines like
+   `on your phone (same Wi-Fi / Tailscale): http://192.168.1.23:7070`.
+3. **Open it on the phone** (same Wi-Fi as the computer) in Safari and log in. You stay logged in for a year.
+4. **Add it to your Home Screen:** Share button → *Add to Home Screen*. It opens full-screen like an app, with its own icon.
+   A Home Screen app keeps its own cookies, so you log in once more the first time you open it from there.
+
+**Away from home:** install [Tailscale](https://tailscale.com) (free for personal use) on the computer and the iPhone and sign in to both with the same account.
+Then use the `100.x.y.z` address the server prints, from anywhere. That's the simplest safe option.
+Cloudflare Tunnel also works if you want a public web address, but only do that with `PORTAL_PASSWORD` set.
+Don't port-forward 7070 on your router.
+
+**If it won't load:** your computer's firewall may be blocking port 7070. On macOS, allow incoming connections for Java when asked. On Windows, allow Java on private networks.
+
+**Playing on the phone:**
+- Tap a card to play or select it, the same as clicking.
+- **Touch and hold** any card to see it full size; tap anywhere to close.
+- The prompt and the OK / Cancel buttons are pinned to the bottom of the screen. Your hand scrolls sideways.
+- If iOS reloads the page after you switch apps, it drops straight back into the running game. Nothing is lost, because the game lives on the server.
+- Turn off "Card images" (top right) to save mobile data when you're not on Wi-Fi.
 
 ## Layout
 

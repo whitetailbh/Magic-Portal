@@ -26,6 +26,7 @@ public final class PortalServer {
     private final MetaDecks meta;
     private final Learning learning;
     private final File dataDir;
+    private final Stats stats;
     private final File gamesDir;
     private volatile GameSession session;
     private final Set<WsContext> sockets = Collections.synchronizedSet(new HashSet<>());
@@ -39,6 +40,7 @@ public final class PortalServer {
         meta = new MetaDecks(new File(dataDir, "meta"), forgeGuiDir, decks);
         learning = new Learning(dataDir, forgeGuiDir);
         learning.installProfiles();
+        stats = new Stats(gamesDir);
     }
 
     public static void main(String[] args) throws Exception {
@@ -59,6 +61,13 @@ public final class PortalServer {
         new PortalServer(dataDir, new File(forgeDir)).run(port, new File(webDir).getAbsolutePath());
     }
 
+    private static String sha256(String s) {
+        try {
+            byte[] h = java.security.MessageDigest.getInstance("SHA-256").digest(s.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            return java.util.HexFormat.of().formatHex(h);
+        } catch (Exception e) { throw new RuntimeException(e); }
+    }
+
     private static String env(String k, String def) { String v = System.getenv(k); return v == null || v.isBlank() ? def : v; }
 
     void run(int port, String webDir) {
@@ -68,13 +77,43 @@ public final class PortalServer {
             cfg.http.asyncTimeout = 300_000L; // coach reviews can take a minute or two
         });
 
+        // Optional password (PORTAL_PASSWORD) so the portal can be opened from a phone without letting the whole network in.
+        final String password = System.getenv("PORTAL_PASSWORD");
+        final String token = password == null || password.isBlank() ? null : sha256("mtg-portal:" + password);
+        final Set<String> open = Set.of("/login.html", "/api/login", "/manifest.json", "/app.css", "/icon-180.png", "/icon-192.png", "/icon-512.png", "/favicon.ico");
+        if (token != null) {
+            app.before(ctx -> {
+                if (open.contains(ctx.path()) || token.equals(ctx.cookie("portal_auth"))) return;
+                if (ctx.path().startsWith("/api") || ctx.path().startsWith("/img") || ctx.path().startsWith("/ws")) throw new io.javalin.http.UnauthorizedResponse("Log in first");
+                ctx.redirect("/login.html");
+                ctx.skipRemainingHandlers();
+            });
+        }
+        app.post("/api/login", ctx -> {
+            if (token == null) { ctx.json(Map.of("ok", true)); return; }
+            String given = JSON.readTree(ctx.body()).path("password").asText("");
+            if (!token.equals(sha256("mtg-portal:" + given))) { Thread.sleep(800); ctx.status(401).json(Map.of("error", "Wrong password")); return; }
+            ctx.res().addHeader("Set-Cookie", "portal_auth=" + token + "; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax");
+            ctx.json(Map.of("ok", true));
+        });
+
         app.get("/img", ctx -> {
             File f = images.get(ctx.queryParam("name"), ctx.queryParam("set"), ctx.queryParam("v"), "1".equals(ctx.queryParam("back")));
             if (f == null) { ctx.status(404); return; }
             ctx.header("Cache-Control", "max-age=604800").contentType("image/jpeg").result(Files.readAllBytes(f.toPath()));
         });
         app.get("/api/formats", ctx -> ctx.json(Decks.FORMATS));
-        app.get("/api/decks", ctx -> ctx.json(decks.list()));
+        app.get("/api/decks", ctx -> {
+            var records = stats.summaryByDeck();
+            List<Map<String, Object>> out = new ArrayList<>();
+            for (var d : decks.list()) {
+                Map<String, Object> m = new LinkedHashMap<>(d);
+                m.put("record", records.getOrDefault((String) d.get("name"), Map.of("wins", 0, "losses", 0, "games", 0)));
+                out.add(m);
+            }
+            ctx.json(out);
+        });
+        app.get("/api/stats/{deck}", ctx -> ctx.json(stats.forDeck(ctx.pathParam("deck"))));
         app.get("/api/decks/{name}", ctx -> {
             Deck d = decks.load(ctx.pathParam("name"));
             if (d == null) { ctx.status(404).json(Map.of("error", "No such deck")); return; }
@@ -230,6 +269,7 @@ public final class PortalServer {
 
         app.ws("/ws", ws -> {
             ws.onConnect(ctx -> {
+                if (token != null && !token.equals(ctx.cookie("portal_auth"))) { ctx.closeSession(4401, "Log in first"); return; }
                 ctx.session.setIdleTimeout(java.time.Duration.ofHours(4));
                 sockets.add(ctx);
                 GameSession s = session;
@@ -247,6 +287,17 @@ public final class PortalServer {
 
         app.start(port);
         System.out.println("MTG Portal running at http://localhost:" + port);
+        // Addresses a phone or tablet on the same Wi-Fi can use.
+        try {
+            for (var ni : Collections.list(java.net.NetworkInterface.getNetworkInterfaces())) {
+                if (!ni.isUp() || ni.isLoopback() || ni.isVirtual()) continue;
+                for (var a : Collections.list(ni.getInetAddresses()))
+                    if (a instanceof java.net.Inet4Address && !a.isLoopbackAddress())
+                        System.out.println("  on your phone (same Wi-Fi / Tailscale): http://" + a.getHostAddress() + ":" + port + "   [" + ni.getDisplayName() + "]");
+            }
+        } catch (Exception ignored) { }
+        System.out.println(token == null ? "  No PORTAL_PASSWORD set: anyone on your network can open the portal."
+                                         : "  Password protection is on (PORTAL_PASSWORD).");
     }
 
     /** "My Deck Name" or "meta:{id}" (with a format). */
