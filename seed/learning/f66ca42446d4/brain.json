@@ -1,0 +1,368 @@
+{
+ "key": "f66ca42446d4",
+ "name": "Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "1 Beza, the Bounding Spring",
+  "2 Spell Snare",
+  "4 Starting Town",
+  "4 Aang, Swift Savior",
+  "4 Voice of Victory",
+  "4 Skycoach Conductor",
+  "2 Avatar's Wrath",
+  "1 Airbender Ascension",
+  "2 Abandoned Air Temple",
+  "4 Aven Interrupter",
+  "1 Restless Anchorage",
+  "3 Quantum Riddler",
+  "4 Floodfarm Verge",
+  "2 Multiversal Passage",
+  "4 Floodpits Drowner",
+  "2 Get Lost",
+  "4 High Noon",
+  "4 Island",
+  "4 Hallowed Fountain",
+  "4 Plains",
+  "sideboard: 1 Beza, the Bounding Spring",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 1 Pyrrhic Strike",
+  "sideboard: 1 Spectacular Tactics",
+  "sideboard: 1 Petrified Hamlet",
+  "sideboard: 1 Quantum Riddler",
+  "sideboard: 2 Disdainful Stroke",
+  "sideboard: 2 Flashfreeze",
+  "sideboard: 2 Seam Rip",
+  "sideboard: 2 Annul"
+ ],
+ "games": [
+  {
+   "id": "train-3-4875060180093",
+   "date": "2026-12-05T03:22:15.855037081Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4878764279840",
+   "date": "2026-12-05T03:22:19.559013084Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4885835238681",
+   "date": "2026-12-05T03:22:26.629979015Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4888388351295",
+   "date": "2026-12-05T03:22:29.182999460Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4890444241228",
+   "date": "2026-12-05T03:22:31.238918762Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4892895244006",
+   "date": "2026-12-05T03:22:33.690177277Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4895073561126",
+   "date": "2026-12-05T03:22:35.868230936Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4897143191302",
+   "date": "2026-12-05T03:22:37.937903749Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4899660076468",
+   "date": "2026-12-05T03:22:40.454763776Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4901268604464",
+   "date": "2026-12-05T03:22:42.063272404Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4905139516037",
+   "date": "2026-12-05T03:22:45.934256116Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4907476255500",
+   "date": "2026-12-05T03:22:48.270953898Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4912927770270",
+   "date": "2026-12-05T03:22:53.722590673Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4915343342051",
+   "date": "2026-12-05T03:22:56.138115737Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4917672263169",
+   "date": "2026-12-05T03:22:58.466964279Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4919848881822",
+   "date": "2026-12-05T03:23:00.643609465Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4923164201573",
+   "date": "2026-12-05T03:23:03.958906589Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4925180488069",
+   "date": "2026-12-05T03:23:05.975206874Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4926445936337",
+   "date": "2026-12-05T03:23:07.240575020Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4928236297585",
+   "date": "2026-12-05T03:23:09.031287810Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Duelist of the Mind;Otter Token"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 24 creatures, 6 removal, 2 counterspells, average mana value 2.7).",
+   "created": "2026-12-05T03:22:15.858493276Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "The Unagi of Kyoshi Island;Monk Token;Otter Token;Duelist of the Mind",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "42"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 42. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:31.241742420Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "The Unagi of Kyoshi Island;Monk Token;Duelist of the Mind;Otter Token",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "42",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "57"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: TOKEN_GENERATION_ABILITY_CHANCE 80 → 57, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:40.460460108Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Otter Token;Superior Spider-Man;The Unagi of Kyoshi Island;Monk Token",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "42"
+   },
+   "rationale": "Tuning v3 won 1 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:22:53.734730714Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Mossborn Hydra;Otter Token;Superior Spider-Man;Monk Token",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "42"
+   },
+   "rationale": "Tuning v4 won 2 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:23:03.962186288Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "High Noon": [
+   13,
+   9
+  ],
+  "Beza, the Bounding Spring": [
+   5,
+   4
+  ],
+  "Voice of Victory": [
+   13,
+   9
+  ],
+  "Spell Snare": [
+   3,
+   2
+  ],
+  "Quantum Riddler": [
+   14,
+   9
+  ],
+  "Floodpits Drowner": [
+   13,
+   6
+  ],
+  "Get Lost": [
+   7,
+   5
+  ],
+  "Skycoach Conductor": [
+   7,
+   5
+  ],
+  "Aven Interrupter": [
+   7,
+   1
+  ],
+  "Avatar's Wrath": [
+   7,
+   5
+  ],
+  "Aang, Swift Savior": [
+   14,
+   11
+  ]
+ },
+ "threats": {
+  "Duelist of the Mind": 12,
+  "Otter Token": 63,
+  "The Unagi of Kyoshi Island": 26,
+  "Vivi Ornitier": 2,
+  "Monk Token": 34,
+  "Monastery Swiftspear": 15,
+  "Manifold Mouse": 7,
+  "Soulstone Sanctuary": 3,
+  "Drake Hatcher": 1,
+  "Forest": 5,
+  "Umbral Collar Zealot": 9,
+  "Fear of Missing Out": 2,
+  "Emberheart Challenger": 12,
+  "Screaming Nemesis": 24,
+  "Gran-Gran": 16,
+  "Superior Spider-Man": 40,
+  "Broodspinner": 10,
+  "Llanowar Elves": 12,
+  "Icetill Explorer": 4,
+  "Mightform Harmonizer": 16,
+  "Mossborn Hydra": 178,
+  "Badgermole Cub": 3
+ },
+ "builtinStarted": true
+}

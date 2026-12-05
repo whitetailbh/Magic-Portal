@@ -1,0 +1,348 @@
+{
+ "key": "9cde78d9b475",
+ "name": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+ "archetype": "Aggro",
+ "decklist": [
+  "4 Ossification",
+  "4 Recruitment Officer",
+  "2 Dauntless Bodyguard",
+  "4 Thalia, Guardian of Thraben",
+  "3 Skrelv, Defector Mite",
+  "4 Thalia's Lieutenant",
+  "2 Castle Ardenvale",
+  "4 Brutal Cathar",
+  "4 Luminarch Aspirant",
+  "2 Eiganjo, Seat of the Empire",
+  "4 Adeline, Resplendent Cathar",
+  "1 Kytheon, Hero of Akros",
+  "4 Hopeful Initiate",
+  "4 Mutavault",
+  "14 Plains",
+  "sideboard: 2 Sword of Forge and Frontier",
+  "sideboard: 2 Guardian of Faith",
+  "sideboard: 3 Reidane, God of the Worthy",
+  "sideboard: 4 Wedding Announcement",
+  "sideboard: 4 Portable Hole"
+ ],
+ "games": [
+  {
+   "id": "train-3-3138772490991",
+   "date": "2026-12-05T02:53:19.591630449Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3144592047655",
+   "date": "2026-12-05T02:53:25.387162177Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3150320530759",
+   "date": "2026-12-05T02:53:31.115587310Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3155608339372",
+   "date": "2026-12-05T02:53:36.403556686Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3159745331348",
+   "date": "2026-12-05T02:53:40.540490965Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3163560297103",
+   "date": "2026-12-05T02:53:44.355946602Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3170775168826",
+   "date": "2026-12-05T02:53:51.583627763Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3174304346092",
+   "date": "2026-12-05T02:53:55.100502558Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3181268357558",
+   "date": "2026-12-05T02:54:02.063426175Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3185304408945",
+   "date": "2026-12-05T02:54:06.099934491Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3188240288110",
+   "date": "2026-12-05T02:54:09.035269953Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3190816414190",
+   "date": "2026-12-05T02:54:11.611777119Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3194224342432",
+   "date": "2026-12-05T02:54:15.019346270Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3197576304020",
+   "date": "2026-12-05T02:54:18.371667211Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3201515617770",
+   "date": "2026-12-05T02:54:22.311746588Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3204908445178",
+   "date": "2026-12-05T02:54:25.703793862Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3206880315807",
+   "date": "2026-12-05T02:54:27.676467249Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3210024764297",
+   "date": "2026-12-05T02:54:30.820048684Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3213429823044",
+   "date": "2026-12-05T02:54:34.225202706Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3216719968726",
+   "date": "2026-12-05T02:54:37.516866313Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 34 creatures, 12 removal, 0 counterspells, average mana value 1.8).",
+   "created": "2026-12-05T02:53:19.659830839Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "55",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 55, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:53:40.582217113Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "55",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "25"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 0 → 25. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:54:02.076600087Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "55",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "12"
+   },
+   "rationale": "v3 went 4-0. Building on v3 (best so far, 100% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 25 → 12. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:54:15.038159346Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "32",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "12"
+   },
+   "rationale": "v4 went 4-0. Building on v4 (best so far, 100% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 55 → 32. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:54:27.690155418Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Recruitment Officer": [
+   11,
+   10
+  ],
+  "Luminarch Aspirant": [
+   11,
+   11
+  ],
+  "Adeline, Resplendent Cathar": [
+   8,
+   8
+  ],
+  "Thalia, Guardian of Thraben": [
+   12,
+   11
+  ],
+  "Thalia's Lieutenant": [
+   12,
+   11
+  ],
+  "Ossification": [
+   7,
+   7
+  ],
+  "Dauntless Bodyguard": [
+   9,
+   9
+  ],
+  "Skrelv, Defector Mite": [
+   7,
+   6
+  ],
+  "Brutal Cathar": [
+   8,
+   7
+  ],
+  "Hopeful Initiate": [
+   10,
+   9
+  ],
+  "Kytheon, Hero of Akros": [
+   3,
+   2
+  ]
+ },
+ "threats": {
+  "Dragonlord Dromoka": 5,
+  "Cenote Scout": 2,
+  "Amalia Benavides Aguirre": 4,
+  "Lair of the Hydra": 1,
+  "Preacher of the Schism": 20,
+  "Hive of the Eye Tyrant": 18
+ },
+ "builtinStarted": true
+}

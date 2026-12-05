@@ -1,0 +1,419 @@
+{
+ "key": "e37154fd08ea",
+ "name": "Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Go for the Throat",
+  "2 Ertai Resurrected",
+  "1 Lord Skitter, Sewer King",
+  "4 Faerie Mastermind",
+  "3 Cut Down",
+  "1 Otawara, Soaring City",
+  "4 Shattered Sanctum",
+  "1 Takenuma, Abandoned Mire",
+  "1 Eiganjo, Seat of the Empire",
+  "2 Underground River",
+  "3 The Wandering Emperor",
+  "2 Caves of Koilos",
+  "1 Island",
+  "1 Sheoldred, the Apocalypse",
+  "3 Make Disappear",
+  "2 Restless Fortress",
+  "4 Darkslick Shores",
+  "4 Dennick, Pious Apprentice",
+  "1 Virtue of Loyalty",
+  "3 Raffine's Tower",
+  "4 Raffine, Scheming Seer",
+  "4 Wedding Announcement",
+  "2 Adarkar Wastes",
+  "3 Seachrome Coast",
+  "sideboard: 2 Razorlash Transmogrant",
+  "sideboard: 1 Anoint with Affliction",
+  "sideboard: 2 Disdainful Stroke",
+  "sideboard: 2 Destroy Evil",
+  "sideboard: 2 Duress",
+  "sideboard: 1 Cut Down",
+  "sideboard: 1 Gix's Command",
+  "sideboard: 1 Kaito Shizuki",
+  "sideboard: 1 Knockout Blow",
+  "sideboard: 1 Sheoldred, the Apocalypse",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-3-4000004553404",
+   "date": "2026-12-05T03:07:40.799235780Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4014256359886",
+   "date": "2026-12-05T03:07:55.051319923Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4020552276388",
+   "date": "2026-12-05T03:08:01.347095866Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4022656410829",
+   "date": "2026-12-05T03:08:03.451122798Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4025741626195",
+   "date": "2026-12-05T03:08:06.536419199Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4031156437021",
+   "date": "2026-12-05T03:08:11.951264364Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4033364638120",
+   "date": "2026-12-05T03:08:14.159608721Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4035130548545",
+   "date": "2026-12-05T03:08:15.925328019Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4038860202087",
+   "date": "2026-12-05T03:08:19.655085657Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4040970600236",
+   "date": "2026-12-05T03:08:21.765354531Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4042964700477",
+   "date": "2026-12-05T03:08:23.759636040Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4045876294930",
+   "date": "2026-12-05T03:08:26.671059117Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4049826514616",
+   "date": "2026-12-05T03:08:30.621327167Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4058436275275",
+   "date": "2026-12-05T03:08:39.230870010Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4060543311131",
+   "date": "2026-12-05T03:08:41.338052426Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4062488497080",
+   "date": "2026-12-05T03:08:43.283273306Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4064447868910",
+   "date": "2026-12-05T03:08:45.242634425Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4066730675050",
+   "date": "2026-12-05T03:08:47.525490516Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4070000415889",
+   "date": "2026-12-05T03:08:50.795221909Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4073732201143",
+   "date": "2026-12-05T03:08:54.526987350Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Kaito, Bane of Nightmares;Spyglass Siren"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 16 creatures, 3 removal, 5 counterspells, average mana value 2.6).",
+   "created": "2026-12-05T03:07:40.803213079Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Deep-Cavern Bat;Demon Token;Restless Anchorage;Dennick, Pious Apparition",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "91"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 91, ALWAYS_COUNTER_OTHER_COUNTERSPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:08:06.541519888Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "1",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Dennick, Pious Apparition;Deep-Cavern Bat;Demon Token;Samurai Token",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "81"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: MIN_SPELL_CMC_TO_COUNTER 2 → 1, MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 91 → 81. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:08:19.670786971Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Emberheart Challenger;Dennick, Pious Apparition;Deep-Cavern Bat",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "91"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v2 (75%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:08:30.656783883Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "1",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Emberheart Challenger;Dennick, Pious Apparition;Deep-Cavern Bat",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "91"
+   },
+   "rationale": "v4 went 4-0. Building on v4 (best so far, 100% wins), trying: MIN_SPELL_CMC_TO_COUNTER 2 → 1. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:08:45.253569454Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Go for the Throat": [
+   13,
+   6
+  ],
+  "Dennick, Pious Apprentice": [
+   14,
+   7
+  ],
+  "Wedding Announcement": [
+   10,
+   5
+  ],
+  "Faerie Mastermind": [
+   12,
+   7
+  ],
+  "Ertai Resurrected": [
+   12,
+   6
+  ],
+  "The Wandering Emperor": [
+   10,
+   5
+  ],
+  "Raffine, Scheming Seer": [
+   11,
+   6
+  ],
+  "Sheoldred, the Apocalypse": [
+   5,
+   3
+  ],
+  "Lord Skitter, Sewer King": [
+   4,
+   3
+  ],
+  "Cut Down": [
+   10,
+   5
+  ],
+  "Make Disappear": [
+   4,
+   0
+  ],
+  "Virtue of Loyalty": [
+   1,
+   0
+  ]
+ },
+ "threats": {
+  "Kaito, Bane of Nightmares": 21,
+  "Spyglass Siren": 21,
+  "Deep-Cavern Bat": 63,
+  "Dennick, Pious Apparition": 34,
+  "Restless Anchorage": 12,
+  "Bat Token": 6,
+  "Phyrexian Mite Token": 9,
+  "Samurai Token": 22,
+  "Demon Token": 24,
+  "Human Token": 8,
+  "Slickshot Show-Off": 12,
+  "Manifold Mouse": 14,
+  "Rona, Herald of Invasion": 5,
+  "Emberheart Challenger": 40,
+  "Heartfire Hero": 6,
+  "Monastery Swiftspear": 8,
+  "Caustic Bronco": 8,
+  "Archfiend of the Dross": 12,
+  "Beast Token": 60,
+  "Awakened Skyclave": 8,
+  "Slogurk, the Overslime": 5,
+  "Aclazotz, Deepest Betrayal": 2,
+  "Rona, Tolarian Obliterator": 1,
+  "Enduring Curiosity": 16,
+  "Preacher of the Schism": 4
+ },
+ "builtinStarted": true
+}

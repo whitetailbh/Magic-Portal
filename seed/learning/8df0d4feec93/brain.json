@@ -1,0 +1,391 @@
+{
+ "key": "8df0d4feec93",
+ "name": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+ "archetype": "Aggro",
+ "decklist": [
+  "3 Go for the Throat",
+  "2 Ertai Resurrected",
+  "4 Relic of Legends",
+  "3 Honest Rutstein",
+  "1 Tinybones, the Pickpocket",
+  "4 Ziatora's Proving Ground",
+  "2 Cut Down",
+  "4 Otawara, Soaring City",
+  "4 Slogurk, the Overslime",
+  "1 Swamp",
+  "4 Takenuma, Abandoned Mire",
+  "2 Xander's Lounge",
+  "4 Rona, Herald of Invasion",
+  "2 Titania, Voice of Gaea",
+  "4 Inti, Seneschal of the Sun",
+  "1 Aclazotz, Deepest Betrayal",
+  "2 Cavern of Souls",
+  "2 Darkslick Shores",
+  "4 Plaza of Heroes",
+  "1 Vial Smasher, Gleeful Grenadier",
+  "1 Blooming Marsh",
+  "1 Deathcap Glade",
+  "3 Boseiju, Who Endures",
+  "1 Blackcleave Cliffs",
+  "sideboard: 1 Ertai Resurrected",
+  "sideboard: 1 Path of Peril",
+  "sideboard: 1 Turn the Earth",
+  "sideboard: 3 Glistening Deluge",
+  "sideboard: 1 Liliana of the Veil",
+  "sideboard: 1 Jace, the Perfected Mind",
+  "sideboard: 1 Long Goodbye",
+  "sideboard: 1 Vorinclex",
+  "sideboard: 3 Duress",
+  "sideboard: 1 Cut Down",
+  "sideboard: 1 Sheoldred, the Apocalypse"
+ ],
+ "games": [
+  {
+   "id": "train-2-4326652187480",
+   "date": "2026-12-05T03:13:07.446772138Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4328444219931",
+   "date": "2026-12-05T03:13:09.238848441Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4333203582012",
+   "date": "2026-12-05T03:13:13.998619922Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4335580378261",
+   "date": "2026-12-05T03:13:16.375102701Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4337996323269",
+   "date": "2026-12-05T03:13:18.791138495Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4341497268135",
+   "date": "2026-12-05T03:13:22.292072200Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4343556295939",
+   "date": "2026-12-05T03:13:24.351273076Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4345638925111",
+   "date": "2026-12-05T03:13:26.434710464Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4347397521975",
+   "date": "2026-12-05T03:13:28.192179020Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4349712261195",
+   "date": "2026-12-05T03:13:30.507052634Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4351023015713",
+   "date": "2026-12-05T03:13:31.817709235Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4352720276670",
+   "date": "2026-12-05T03:13:33.514835330Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4357158660252",
+   "date": "2026-12-05T03:13:37.953451349Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4358462295492",
+   "date": "2026-12-05T03:13:39.257229775Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4360172284992",
+   "date": "2026-12-05T03:13:40.966963017Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4362404746597",
+   "date": "2026-12-05T03:13:43.199410333Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4364598830775",
+   "date": "2026-12-05T03:13:45.393923921Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4366796659504",
+   "date": "2026-12-05T03:13:47.601372337Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4369408229373",
+   "date": "2026-12-05T03:13:50.202845219Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4374756174762",
+   "date": "2026-12-05T03:13:55.554795433Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Atraxa, Grand Unifier;Phyrexian Token;Citizen Token"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 22 creatures, 3 removal, 2 counterspells, average mana value 2.5).",
+   "created": "2026-12-05T03:13:07.452673006Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Atraxa, Grand Unifier;Insect Token;Overlord of the Mistmoors",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "87"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 87, CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 75. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:13:18.797179636Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Atraxa, Grand Unifier;Insect Token;Overlord of the Mistmoors",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "87",
+    "ALWAYS_COUNTER_DAMAGE_SPELLS": "false"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: ALWAYS_COUNTER_DAMAGE_SPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:13:28.195991893Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Atraxa, Grand Unifier;Insect Token;The Goose Mother"
+   },
+   "rationale": "Tuning v3 won 1 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:13:37.969478928Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "The Goose Mother;Beast Token;Rona, Tolarian Obliterator;Atraxa, Grand Unifier"
+   },
+   "rationale": "Tuning v4 won 2 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:13:45.398097141Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Slogurk, the Overslime": [
+   15,
+   9
+  ],
+  "Go for the Throat": [
+   13,
+   7
+  ],
+  "Titania, Voice of Gaea": [
+   8,
+   3
+  ],
+  "Relic of Legends": [
+   12,
+   7
+  ],
+  "Rona, Herald of Invasion": [
+   14,
+   10
+  ],
+  "Inti, Seneschal of the Sun": [
+   15,
+   10
+  ],
+  "Cut Down": [
+   9,
+   5
+  ],
+  "Ertai Resurrected": [
+   10,
+   8
+  ],
+  "Honest Rutstein": [
+   7,
+   4
+  ],
+  "Aclazotz, Deepest Betrayal": [
+   3,
+   1
+  ],
+  "Vial Smasher, Gleeful Grenadier": [
+   4,
+   2
+  ],
+  "Tinybones, the Pickpocket": [
+   1,
+   1
+  ]
+ },
+ "threats": {
+  "Atraxa, Grand Unifier": 28,
+  "Beast Token": 30,
+  "Phyrexian Token": 12,
+  "Citizen Token": 2,
+  "Faerie Mastermind": 14,
+  "Restless Reef": 12,
+  "Spyglass Siren": 10,
+  "Restless Anchorage": 7,
+  "Insect Token": 28,
+  "Overlord of the Mistmoors": 24,
+  "Zur, Eternal Schemer": 4,
+  "Dennick, Pious Apprentice": 4,
+  "Glissa Sunslayer": 18,
+  "Restless Cottage": 20,
+  "Restless Fortress": 1,
+  "Caustic Bronco": 24,
+  "Archfiend of the Dross": 24,
+  "Bloodletter of Aclazotz": 4,
+  "Soldier Token": 14,
+  "Knight-Errant of Eos": 24,
+  "Rona, Tolarian Obliterator": 30,
+  "The Goose Mother": 48,
+  "Monastery Swiftspear": 1,
+  "Slickshot Show-Off": 2,
+  "Demon Token": 12,
+  "Mosswood Dreadknight": 6,
+  "Fish Token": 1,
+  "Overlord of the Hauntwoods": 30
+ },
+ "builtinStarted": true
+}

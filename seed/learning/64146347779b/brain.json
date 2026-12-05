@@ -1,0 +1,407 @@
+{
+ "key": "64146347779b",
+ "name": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Go for the Throat",
+  "4 Make Disappear",
+  "2 Restless Fortress",
+  "2 Lord Skitter, Sewer King",
+  "4 Darkslick Shores",
+  "4 Dennick, Pious Apprentice",
+  "1 Plaza of Heroes",
+  "2 Cut Down",
+  "1 Otawara, Soaring City",
+  "4 Virtue of Loyalty",
+  "4 Shattered Sanctum",
+  "2 Raffine's Tower",
+  "1 Takenuma, Abandoned Mire",
+  "1 Eiganjo, Seat of the Empire",
+  "4 Raffine, Scheming Seer",
+  "3 Underground River",
+  "2 Deserted Beach",
+  "3 The Wandering Emperor",
+  "4 Wedding Announcement",
+  "2 Adarkar Wastes",
+  "1 Plains",
+  "2 Seachrome Coast",
+  "3 Sheoldred, the Apocalypse",
+  "sideboard: 1 Anoint with Affliction",
+  "sideboard: 2 Elspeth's Smite",
+  "sideboard: 2 Destroy Evil",
+  "sideboard: 3 Disdainful Stroke",
+  "sideboard: 2 Cut Down",
+  "sideboard: 1 Farewell",
+  "sideboard: 2 Kaito Shizuki",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-1-4140885348557",
+   "date": "2026-12-05T03:10:01.679998710Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4146626058794",
+   "date": "2026-12-05T03:10:07.420846375Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4153160427852",
+   "date": "2026-12-05T03:10:13.955279870Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4155669356990",
+   "date": "2026-12-05T03:10:16.469488749Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4158476299369",
+   "date": "2026-12-05T03:10:19.270997162Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4161723799617",
+   "date": "2026-12-05T03:10:22.522618695Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4164692251311",
+   "date": "2026-12-05T03:10:25.487123697Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4166780149833",
+   "date": "2026-12-05T03:10:27.575070119Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4168942434220",
+   "date": "2026-12-05T03:10:29.739575309Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4170892216927",
+   "date": "2026-12-05T03:10:31.686844619Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4174799270397",
+   "date": "2026-12-05T03:10:35.594038806Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4176473258466",
+   "date": "2026-12-05T03:10:37.267950944Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4183222655413",
+   "date": "2026-12-05T03:10:44.017673639Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4187260299683",
+   "date": "2026-12-05T03:10:48.055108969Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4190029919724",
+   "date": "2026-12-05T03:10:50.824656695Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4192164331996",
+   "date": "2026-12-05T03:10:52.958994695Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4193708404881",
+   "date": "2026-12-05T03:10:54.503404671Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4196096232230",
+   "date": "2026-12-05T03:10:56.891236045Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4201112308683",
+   "date": "2026-12-05T03:11:01.907272679Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4202476268276",
+   "date": "2026-12-05T03:11:03.270985542Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Ertai Resurrected;Dennick, Pious Apparition"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 13 creatures, 2 removal, 4 counterspells, average mana value 2.9).",
+   "created": "2026-12-05T03:10:01.685070637Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Restless Cottage;Ertai Resurrected;Human Token;Dennick, Pious Apparition",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "50"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 50. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:19.274522136Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Horned Loch-Whale;Warden of the Inner Sky;Restless Cottage;Faerie Mastermind"
+   },
+   "rationale": "Tuning v2 won 1 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:10:29.744253060Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Samurai Token;Horned Loch-Whale;Warden of the Inner Sky;Restless Cottage"
+   },
+   "rationale": "Tuning v3 won 2 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:10:44.023836873Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Samurai Token;Horned Loch-Whale;Warden of the Inner Sky;Beast Token"
+   },
+   "rationale": "Tuning v4 won 2 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:10:54.511394488Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Dennick, Pious Apprentice": [
+   13,
+   8
+  ],
+  "Go for the Throat": [
+   15,
+   9
+  ],
+  "Raffine, Scheming Seer": [
+   14,
+   8
+  ],
+  "Sheoldred, the Apocalypse": [
+   9,
+   4
+  ],
+  "Cut Down": [
+   10,
+   8
+  ],
+  "Make Disappear": [
+   9,
+   4
+  ],
+  "Lord Skitter, Sewer King": [
+   9,
+   5
+  ],
+  "The Wandering Emperor": [
+   10,
+   6
+  ],
+  "Virtue of Loyalty": [
+   8,
+   5
+  ],
+  "Wedding Announcement": [
+   7,
+   2
+  ]
+ },
+ "threats": {
+  "Ertai Resurrected": 9,
+  "Dennick, Pious Apparition": 12,
+  "Restless Cottage": 34,
+  "Human Token": 8,
+  "Manifold Mouse": 5,
+  "Monastery Swiftspear": 4,
+  "Faerie Mastermind": 32,
+  "Deep-Cavern Bat": 22,
+  "Spyglass Siren": 8,
+  "Horned Loch-Whale": 52,
+  "Phyrexian Mite Token": 2,
+  "Warden of the Inner Sky": 96,
+  "Novice Inspector": 2,
+  "Recruitment Officer": 4,
+  "Knight-Errant of Eos": 8,
+  "Hired Claw": 14,
+  "Screaming Nemesis": 12,
+  "Samurai Token": 56,
+  "Topiary Stomper": 16,
+  "Atraxa, Grand Unifier": 28,
+  "Beast Token": 36,
+  "Bloodletter of Aclazotz": 12,
+  "Unstoppable Slasher": 4,
+  "Resolute Reinforcements": 2,
+  "Soldier Token": 2,
+  "Rat Token": 2,
+  "Duelist of the Mind": 20,
+  "Restless Anchorage": 4
+ },
+ "builtinStarted": true
+}

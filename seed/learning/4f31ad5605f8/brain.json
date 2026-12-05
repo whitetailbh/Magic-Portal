@@ -1,0 +1,365 @@
+{
+ "key": "4f31ad5605f8",
+ "name": "UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Chromatic Star",
+  "4 Chromatic Sphere",
+  "2 Ulamog, the Ceaseless Hunger",
+  "4 Urza's Tower",
+  "2 Wurmcoil Engine",
+  "4 Karn, the Great Creator",
+  "4 Urza's Power Plant",
+  "4 Urza's Mine",
+  "1 Gemstone Caverns",
+  "3 The One Ring",
+  "4 Expedition Map",
+  "2 Karn Liberated",
+  "3 Relic of Progenitus",
+  "4 Sylvan Scrying",
+  "4 Ancient Stirrings",
+  "2 Warping Wail",
+  "1 Ugin, the Spirit Dragon",
+  "2 Boseiju, Who Endures",
+  "3 Oblivion Stone",
+  "3 Forest",
+  "sideboard: 1 The Stone Brain",
+  "sideboard: 1 Sundering Titan",
+  "sideboard: 1 Chalice of the Void",
+  "sideboard: 1 Jegantha, the Wellspring",
+  "sideboard: 1 Liquimetal Coating",
+  "sideboard: 2 Haywire Mite",
+  "sideboard: 1 Pyrite Spellbomb",
+  "sideboard: 1 The One Ring",
+  "sideboard: 1 Cityscape Leveler",
+  "sideboard: 1 Tormod's Crypt",
+  "sideboard: 1 Engineered Explosives",
+  "sideboard: 1 Ensnaring Bridge",
+  "sideboard: 1 Walking Ballista",
+  "sideboard: 1 Oblivion Stone"
+ ],
+ "games": [
+  {
+   "id": "train-1-3433784228300",
+   "date": "2026-12-05T02:58:14.579079901Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3436692452149",
+   "date": "2026-12-05T02:58:17.487804458Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3440364801316",
+   "date": "2026-12-05T02:58:21.159768951Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3442912291234",
+   "date": "2026-12-05T02:58:23.707248722Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3444848381762",
+   "date": "2026-12-05T02:58:25.643478522Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3446888347399",
+   "date": "2026-12-05T02:58:27.683763170Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3448839401389",
+   "date": "2026-12-05T02:58:29.635141688Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3454602898004",
+   "date": "2026-12-05T02:58:35.398150130Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3465332423776",
+   "date": "2026-12-05T02:58:46.129729534Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3467736474260",
+   "date": "2026-12-05T02:58:48.531443155Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3470304238144",
+   "date": "2026-12-05T02:58:51.099268508Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3472802850698",
+   "date": "2026-12-05T02:58:53.598020076Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3476962424394",
+   "date": "2026-12-05T02:58:57.757424836Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3480384887160",
+   "date": "2026-12-05T02:59:01.180017954Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3483227238345",
+   "date": "2026-12-05T02:59:04.022252353Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3485987823587",
+   "date": "2026-12-05T02:59:06.782929552Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3488456994335",
+   "date": "2026-12-05T02:59:09.252062160Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3490268279101",
+   "date": "2026-12-05T02:59:11.065166236Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3493288417918",
+   "date": "2026-12-05T02:59:14.083430713Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3496056248107",
+   "date": "2026-12-05T02:59:16.851294611Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Nadu, Winged Wisdom;Dryad Arbor;Construct Token;Delighted Halfling"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 4 creatures, 5 removal, 2 counterspells, average mana value 2.9).",
+   "created": "2026-12-05T02:58:14.584898739Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Nadu, Winged Wisdom;Dryad Arbor;Delighted Halfling;Construct Token",
+    "CHANCE_TO_COUNTER_CMC_1": "69",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 69, AI_IN_DANGER_THRESHOLD 4 → 5. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:25.655656201Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Nadu, Winged Wisdom;Insect Token;Delighted Halfling;Orcish Bowmasters"
+   },
+   "rationale": "Tuning v2 won 2 of 4 games, clearly worse than v1 (100%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:58:46.138307137Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Nadu, Winged Wisdom;Rhino Token;Insect Token;Delighted Halfling"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v1 (100%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:58:57.764655125Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Nadu, Winged Wisdom;Rhino Token;Insect Token;Delighted Halfling"
+   },
+   "rationale": "Tuning v4 won 3 of 4 games, clearly worse than v1 (100%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:59:09.256651974Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Warping Wail": [
+   8,
+   5
+  ],
+  "Relic of Progenitus": [
+   14,
+   6
+  ],
+  "Chromatic Star": [
+   11,
+   5
+  ],
+  "Expedition Map": [
+   17,
+   10
+  ],
+  "Ugin, the Spirit Dragon": [
+   5,
+   5
+  ],
+  "Wurmcoil Engine": [
+   8,
+   6
+  ],
+  "Ulamog, the Ceaseless Hunger": [
+   6,
+   5
+  ],
+  "Ancient Stirrings": [
+   14,
+   8
+  ],
+  "Karn Liberated": [
+   9,
+   6
+  ],
+  "Sylvan Scrying": [
+   14,
+   9
+  ],
+  "Karn, the Great Creator": [
+   1,
+   1
+  ]
+ },
+ "threats": {
+  "Dryad Arbor": 13,
+  "Nadu, Winged Wisdom": 222,
+  "Delighted Halfling": 36,
+  "Construct Token": 20,
+  "Springheart Nantuko": 15,
+  "Insect Token": 39,
+  "Orcish Bowmasters": 20,
+  "Orc Army Token": 34,
+  "Subtlety": 3,
+  "Bristly Bill, Spine Sower": 4,
+  "Sheoldred, the Apocalypse": 16,
+  "Rhino Token": 58,
+  "Noble Hierarch": 18,
+  "Shardless Agent": 4,
+  "Dryad of the Ilysian Grove": 40,
+  "Azusa, Lost but Seeking": 6,
+  "Dauthi Voidwalker": 24
+ },
+ "builtinStarted": true
+}

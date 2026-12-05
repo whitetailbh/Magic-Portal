@@ -1,0 +1,365 @@
+{
+ "key": "f89c22b2382f",
+ "name": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+ "archetype": "Midrange",
+ "decklist": [
+  "3 Harvester of Misery",
+  "3 Bitter Triumph",
+  "3 Stock Up",
+  "1 Undercity Sewers",
+  "1 Archenemy's Charm",
+  "4 Restless Reef",
+  "2 Winternight Stories",
+  "4 Watery Grave",
+  "4 Gloomlake Verge",
+  "4 Deceit",
+  "3 Doomsday Excruciator",
+  "4 Requiting Hex",
+  "11 Swamp",
+  "3 Insatiable Avarice",
+  "2 Intimidation Tactics",
+  "2 Multiversal Passage",
+  "4 Superior Spider-Man",
+  "2 Deadly Cover-Up",
+  "sideboard: 2 Soul-Guide Lantern",
+  "sideboard: 2 Shoot the Sheriff",
+  "sideboard: 2 Torpor Orb",
+  "sideboard: 3 Quantum Riddler",
+  "sideboard: 4 Duress",
+  "sideboard: 1 Cruelclaw's Heist",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-0-4720415586947",
+   "date": "2026-12-05T03:19:41.210255033Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4723785025580",
+   "date": "2026-12-05T03:19:44.579734837Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4726408416485",
+   "date": "2026-12-05T03:19:47.203004876Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4732032237616",
+   "date": "2026-12-05T03:19:52.826911260Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4735642551355",
+   "date": "2026-12-05T03:19:56.437400322Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4746220199430",
+   "date": "2026-12-05T03:20:07.014925744Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4749044341403",
+   "date": "2026-12-05T03:20:09.839086175Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4752847424247",
+   "date": "2026-12-05T03:20:13.642273810Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4768004243805",
+   "date": "2026-12-05T03:20:28.798945538Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4770614113867",
+   "date": "2026-12-05T03:20:31.408900240Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4772001231442",
+   "date": "2026-12-05T03:20:32.795776359Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4774013361836",
+   "date": "2026-12-05T03:20:34.808025490Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4793730386545",
+   "date": "2026-12-05T03:20:54.525121392Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4795244894075",
+   "date": "2026-12-05T03:20:56.039579674Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4797837012606",
+   "date": "2026-12-05T03:20:58.634449665Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4800552235339",
+   "date": "2026-12-05T03:21:01.347061016Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4804912298281",
+   "date": "2026-12-05T03:21:05.707241926Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4808032600884",
+   "date": "2026-12-05T03:21:08.827317680Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4810887527841",
+   "date": "2026-12-05T03:21:11.682369727Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4817352180112",
+   "date": "2026-12-05T03:21:18.146835787Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 14 creatures, 13 removal, 0 counterspells, average mana value 3.4).",
+   "created": "2026-12-05T03:19:41.212949069Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "12"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 12, ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:19:56.443154445Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 4-1. Building on v1 (best so far, 80% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:31.419729113Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "22"
+   },
+   "rationale": "v1 went 4-2. Building on v1 (best so far, 67% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 22. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:58.637514068Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "16",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v1 went 4-3. Building on v1 (best so far, 57% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false, RESERVE_MANA_FOR_MAIN2_CHANCE 30 → 16. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:21:18.157289230Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Requiting Hex": [
+   11,
+   5
+  ],
+  "Intimidation Tactics": [
+   10,
+   3
+  ],
+  "Deadly Cover-Up": [
+   7,
+   3
+  ],
+  "Superior Spider-Man": [
+   13,
+   6
+  ],
+  "Archenemy's Charm": [
+   5,
+   3
+  ],
+  "Insatiable Avarice": [
+   10,
+   4
+  ],
+  "Stock Up": [
+   10,
+   4
+  ],
+  "Bitter Triumph": [
+   13,
+   6
+  ],
+  "Deceit": [
+   17,
+   7
+  ],
+  "Winternight Stories": [
+   8,
+   4
+  ],
+  "Doomsday Excruciator": [
+   10,
+   3
+  ],
+  "Harvester of Misery": [
+   2,
+   1
+  ]
+ },
+ "threats": {
+  "Llanowar Elves": 8,
+  "Sazh's Chocobo": 56,
+  "Forest": 12,
+  "Plains": 6,
+  "Ashling, Rimebound": 3,
+  "Roaming Throne": 4,
+  "Ashling, Rekindled": 2,
+  "Broodspinner": 8,
+  "Overlord of the Balemurk": 10,
+  "Mountain": 12,
+  "Island": 20,
+  "Overlord of the Mistmoors": 6,
+  "Zur, Eternal Schemer": 1,
+  "Otter Token": 44,
+  "Monk Token": 18,
+  "Overlord of the Hauntwoods": 12,
+  "Beast Token": 30,
+  "Badgermole Cub": 2,
+  "Bramble Familiar": 4,
+  "Doc Aurlock, Grizzled Genius": 12,
+  "Aang, Swift Savior": 8,
+  "Hushwood Verge": 8,
+  "Ba Sing Se": 4,
+  "Oblivious Bookworm": 4,
+  "Monastery Swiftspear": 21,
+  "The Unagi of Kyoshi Island": 20,
+  "Keen-Eyed Curator": 6,
+  "Treefolk Token": 12
+ },
+ "builtinStarted": true
+}

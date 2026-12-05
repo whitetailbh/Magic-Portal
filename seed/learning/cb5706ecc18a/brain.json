@@ -1,0 +1,723 @@
+{
+ "key": "cb5706ecc18a",
+ "name": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+ "archetype": "Control",
+ "decklist": [
+  "3 Spirebluff Canal",
+  "1 Hall of Storm Giants",
+  "1 Worldspine Wurm",
+  "2 Mountain",
+  "1 Otawara, Soaring City",
+  "4 Fable of the Mirror-Breaker",
+  "1 Spell Pierce",
+  "4 Steam Vents",
+  "4 Big Score",
+  "4 Fire Prophecy",
+  "4 Fiery Impulse",
+  "3 Stormcarved Coast",
+  "1 Shark Typhoon",
+  "2 Shivan Reef",
+  "3 Make Disappear",
+  "4 Impulse",
+  "1 Valakut Awakening",
+  "2 Spikefield Hazard",
+  "4 Indomitable Creativity",
+  "1 Dig Through Time",
+  "1 Xenagos, God of Revels",
+  "1 Secrets of the Key",
+  "2 Sokenzan, Crucible of Defiance",
+  "2 Mutavault",
+  "4 Riverglide Pathway",
+  "sideboard: 1 Mystical Dispute",
+  "sideboard: 3 Shark Typhoon",
+  "sideboard: 3 Rending Volley",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 2 Narset's Reversal",
+  "sideboard: 1 Aether Gust",
+  "sideboard: 2 Hullbreaker Horror",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-0-3133716409489",
+   "date": "2026-12-05T02:53:14.571432214Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3142128689071",
+   "date": "2026-12-05T02:53:22.925221909Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3150964387337",
+   "date": "2026-12-05T02:53:31.762327098Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3157304267316",
+   "date": "2026-12-05T02:53:38.100010342Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3173352410586",
+   "date": "2026-12-05T02:53:54.339539876Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3177696631951",
+   "date": "2026-12-05T02:53:58.494875661Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3188464255171",
+   "date": "2026-12-05T02:54:09.266057389Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3195001381456",
+   "date": "2026-12-05T02:54:15.796631205Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3197722171916",
+   "date": "2026-12-05T02:54:18.517481139Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3202112427108",
+   "date": "2026-12-05T02:54:22.909266778Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3205076284462",
+   "date": "2026-12-05T02:54:25.871409436Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3211896259475",
+   "date": "2026-12-05T02:54:32.691448651Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3213923365631",
+   "date": "2026-12-05T02:54:34.718616209Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3216664353812",
+   "date": "2026-12-05T02:54:37.459570752Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3221437798893",
+   "date": "2026-12-05T02:54:42.236047445Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3223346146849",
+   "date": "2026-12-05T02:54:44.141221732Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3241687389396",
+   "date": "2026-12-05T02:55:02.492789815Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3243848453322",
+   "date": "2026-12-05T02:55:04.643987748Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3250168344253",
+   "date": "2026-12-05T02:55:10.963978906Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3257936341775",
+   "date": "2026-12-05T02:55:18.731848195Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3261598614846",
+   "date": "2026-12-05T02:55:22.393976392Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3263661501339",
+   "date": "2026-12-05T02:55:24.459496017Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 6,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3265529047097",
+   "date": "2026-12-05T02:55:26.324529879Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 6,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3269723535008",
+   "date": "2026-12-05T02:55:30.518984748Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 6,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3271323343709",
+   "date": "2026-12-05T02:55:32.125207596Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 6,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3274462150228",
+   "date": "2026-12-05T02:55:35.259871537Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 7,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3276370093810",
+   "date": "2026-12-05T02:55:37.167133863Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 7,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3287496343643",
+   "date": "2026-12-05T02:55:48.291632365Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 7,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3290692349277",
+   "date": "2026-12-05T02:55:51.488892943Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+   "tuningVersion": 7,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3294547098831",
+   "date": "2026-12-05T02:55:55.342230589Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 8,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3297962006035",
+   "date": "2026-12-05T02:55:58.757083819Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 8,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3300420882728",
+   "date": "2026-12-05T02:56:01.219421042Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 8,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3304316381184",
+   "date": "2026-12-05T02:56:05.111748965Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 8,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3309632551170",
+   "date": "2026-12-05T02:56:10.428581664Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 9,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3311075643961",
+   "date": "2026-12-05T02:56:11.874852421Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 9,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3317714487552",
+   "date": "2026-12-05T02:56:18.512077224Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 9,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3320308479643",
+   "date": "2026-12-05T02:56:21.104029072Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 9,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3322614603283",
+   "date": "2026-12-05T02:56:23.409691297Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 10,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3325594716989",
+   "date": "2026-12-05T02:56:26.390656664Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 10,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3329157486201",
+   "date": "2026-12-05T02:56:29.952981094Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 10,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Preacher of the Schism;Goblin Shaman Token;Vampire Token"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 2 creatures, 10 removal, 4 counterspells, average mana value 2.9).",
+   "created": "2026-12-05T02:53:14.671111589Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Preacher of the Schism;Picklock Prankster;Lier, Disciple of the Drowned",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 6. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:53:54.387523774Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Lair of the Hydra;Yorion, Sky Nomad;Preacher of the Schism"
+   },
+   "rationale": "Tuning v2 won 0 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:54:18.530013796Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Lair of the Hydra;Light-Paws, Emperor's Voice;Preacher of the Schism"
+   },
+   "rationale": "Tuning v3 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:54:34.734419804Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Lair of the Hydra;Favored Hoplite;Gladecover Scout"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:55:02.510629701Z"
+  },
+  {
+   "version": 6,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Lair of the Hydra;Favored Hoplite;Gladecover Scout",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "17",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75"
+   },
+   "rationale": "v5 went 2-2. Building on v5 (best so far, 50% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 17, CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 75. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:55:22.404266972Z"
+  },
+  {
+   "version": 7,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Arclight Phoenix;Lair of the Hydra;Picklock Prankster"
+   },
+   "rationale": "Tuning v6 won 0 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:55:32.141756241Z"
+  },
+  {
+   "version": 8,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Arclight Phoenix;Yorion, Sky Nomad;Lair of the Hydra"
+   },
+   "rationale": "Tuning v7 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:55:51.500589055Z"
+  },
+  {
+   "version": 9,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Ledger Shredder;Arclight Phoenix;Picklock Prankster"
+   },
+   "rationale": "Tuning v8 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T02:56:05.118163603Z"
+  },
+  {
+   "version": 10,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Vein Ripper;Ledger Shredder;Arclight Phoenix;Picklock Prankster"
+   },
+   "rationale": "v9 went 2-2. Building on v9 (best so far, 50% wins), trying: ALWAYS_COUNTER_OTHER_COUNTERSPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:56:21.113934284Z"
+  }
+ ],
+ "current": 10,
+ "cardStats": {
+  "Spell Pierce": [
+   6,
+   2
+  ],
+  "Fire Prophecy": [
+   29,
+   10
+  ],
+  "Fiery Impulse": [
+   25,
+   5
+  ],
+  "Impulse": [
+   28,
+   9
+  ],
+  "Big Score": [
+   24,
+   10
+  ],
+  "Shark Typhoon": [
+   9,
+   4
+  ],
+  "Secrets of the Key": [
+   16,
+   7
+  ],
+  "Fable of the Mirror-Breaker": [
+   27,
+   9
+  ],
+  "Dig Through Time": [
+   9,
+   4
+  ],
+  "Make Disappear": [
+   14,
+   4
+  ],
+  "Indomitable Creativity": [
+   17,
+   0
+  ],
+  "Spikefield Hazard": [
+   8,
+   5
+  ],
+  "Xenagos, God of Revels": [
+   5,
+   2
+  ],
+  "Valakut Awakening": [
+   7,
+   4
+  ]
+ },
+ "threats": {
+  "Preacher of the Schism": 32,
+  "Vein Ripper": 156,
+  "Goblin Shaman Token": 8,
+  "Vampire Token": 2,
+  "Lier, Disciple of the Drowned": 30,
+  "Graveyard Trespasser": 12,
+  "Sheoldred, the Apocalypse": 8,
+  "Bonecrusher Giant": 12,
+  "Picklock Prankster": 86,
+  "Arclight Phoenix": 96,
+  "Ledger Shredder": 116,
+  "Dusk Legion Zealot": 16,
+  "Archon of Sun's Grace": 6,
+  "Knight of Autumn": 4,
+  "Cavalier of Dawn": 16,
+  "Yorion, Sky Nomad": 50,
+  "Lair of the Hydra": 49,
+  "Vizier of Tumbling Sands": 2,
+  "Smuggler's Copter": 42,
+  "Skrelv, Defector Mite": 6,
+  "Light-Paws, Emperor's Voice": 30,
+  "Warrior Token": 4,
+  "Fauna Shaman": 12,
+  "Wildgrowth Walker": 2,
+  "Amalia Benavides Aguirre": 8,
+  "Cenote Scout": 8,
+  "Sentinel of the Nameless City": 8,
+  "Monastery Swiftspear": 2,
+  "Favored Hoplite": 46,
+  "Gladecover Scout": 40,
+  "Generous Visitor": 2,
+  "Bloodtithe Harvester": 54,
+  "Tenth District Legionnaire": 4,
+  "Illuminator Virtuoso": 4,
+  "Jegantha, the Wellspring": 30,
+  "Kenrith, the Returned King": 22,
+  "Wolf Token": 2,
+  "Moon-Blessed Cleric": 24,
+  "Brazen Borrower": 6
+ },
+ "builtinStarted": true
+}

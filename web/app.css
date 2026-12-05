@@ -226,3 +226,15 @@ main { padding: 12px 16px; }
 
 /* rows keep their height (the area scrolls) instead of squashing the land row out of view */
 .playerarea > *, .oppbox > * { flex-shrink: 0; }
+
+/* best-of-3 sideboarding */
+.sbadvice { background: var(--panel2, rgba(127,127,127,.08)); border-radius: 8px; padding: 8px 10px; margin: 8px 0; }
+.sbadvice ul { margin: 6px 0 6px 18px; padding: 0; }
+.sbadvice button { margin-top: 4px; }
+.sblist { max-height: 50vh; overflow-y: auto; margin: 6px 0; }
+.sbrow { display: flex; align-items: center; gap: 6px; padding: 2px 0; }
+.sbrow button { min-width: 32px; padding: 2px 8px; }
+.sbrow .sbn { width: 22px; text-align: center; font-weight: 600; }
+.sbrow .sbname { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sbrow.changed .sbname { font-weight: 600; color: var(--accent, #4a8); }
+.sbrow.zero .sbname, .sbrow.zero .sbn { opacity: .55; }

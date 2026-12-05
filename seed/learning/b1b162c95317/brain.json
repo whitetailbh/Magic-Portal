@@ -1,0 +1,371 @@
+{
+ "key": "b1b162c95317",
+ "name": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+ "archetype": "Midrange",
+ "decklist": [
+  "2 Stock Up",
+  "4 Spirebluff Canal",
+  "4 Accumulate Wisdom",
+  "2 Eddymurk Crab",
+  "4 Gran-Gran",
+  "4 Boomerang Basics",
+  "1 Roiling Dragonstorm",
+  "2 Starting Town",
+  "4 Abandon Attachments",
+  "4 Firebending Lesson",
+  "4 Combustion Technique",
+  "3 It'll Quench Ya!",
+  "4 Multiversal Passage",
+  "4 Riverpyre Verge",
+  "4 Stormchaser's Talent",
+  "2 Iroh's Demonstration",
+  "8 Island",
+  "sideboard: 1 Stock Up",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 1 Roiling Dragonstorm",
+  "sideboard: 2 Spider-Sense",
+  "sideboard: 2 Torpor Orb",
+  "sideboard: 2 Abrade",
+  "sideboard: 2 Iroh's Demonstration",
+  "sideboard: 1 Essence Scatter",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-2-4702343271815",
+   "date": "2026-12-05T03:19:23.137912180Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4707288352724",
+   "date": "2026-12-05T03:19:28.083105194Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4709648185734",
+   "date": "2026-12-05T03:19:30.442838201Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4711724875014",
+   "date": "2026-12-05T03:19:32.519557205Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4716132289216",
+   "date": "2026-12-05T03:19:36.926993981Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4721044779673",
+   "date": "2026-12-05T03:19:41.839472326Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4724408217999",
+   "date": "2026-12-05T03:19:45.202721571Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4726864208641",
+   "date": "2026-12-05T03:19:47.660903073Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4728096324228",
+   "date": "2026-12-05T03:19:48.895162408Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4730993341515",
+   "date": "2026-12-05T03:19:51.788022537Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4733737852663",
+   "date": "2026-12-05T03:19:54.532529432Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4739476782065",
+   "date": "2026-12-05T03:20:00.271358783Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4745412834774",
+   "date": "2026-12-05T03:20:06.207626161Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4748401077993",
+   "date": "2026-12-05T03:20:09.195894393Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4755170228628",
+   "date": "2026-12-05T03:20:15.966484603Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4760565034271",
+   "date": "2026-12-05T03:20:21.359760890Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4766867566428",
+   "date": "2026-12-05T03:20:27.662559688Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4774492220230",
+   "date": "2026-12-05T03:20:35.287120223Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4776360141230",
+   "date": "2026-12-05T03:20:37.154713927Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4778207599392",
+   "date": "2026-12-05T03:20:39.004290877Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Otter Token;Hero Token"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 6 creatures, 6 removal, 3 counterspells, average mana value 1.9).",
+   "created": "2026-12-05T03:19:23.141392297Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Souls of the Lost;Quantum Riddler;Sage of the Skies;Huskburster Swarm",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "CHANCE_TO_COUNTER_CMC_1": "26"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: ALWAYS_COUNTER_REMOVAL_SPELLS true → false, CHANCE_TO_COUNTER_CMC_1 50 → 26. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:19:36.930455167Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Souls of the Lost;Insect Token;Quantum Riddler;Screaming Nemesis"
+   },
+   "rationale": "Tuning v2 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:19:48.934222791Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Souls of the Lost;Insect Token;Quantum Riddler;Screaming Nemesis",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false"
+   },
+   "rationale": "v3 went 3-1. Building on v3 (best so far, 75% wins), trying: ALWAYS_COUNTER_REMOVAL_SPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:06.213149090Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Insect Token;Souls of the Lost;Beast Token;Overlord of the Mistmoors"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v3 (75%), so it was rolled back to v3.",
+   "created": "2026-12-05T03:20:27.668279717Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Abandon Attachments": [
+   18,
+   8
+  ],
+  "Accumulate Wisdom": [
+   15,
+   8
+  ],
+  "It'll Quench Ya!": [
+   10,
+   3
+  ],
+  "Iroh's Demonstration": [
+   11,
+   7
+  ],
+  "Gran-Gran": [
+   19,
+   8
+  ],
+  "Firebending Lesson": [
+   12,
+   4
+  ],
+  "Stock Up": [
+   13,
+   7
+  ],
+  "Boomerang Basics": [
+   10,
+   5
+  ],
+  "Stormchaser's Talent": [
+   16,
+   8
+  ],
+  "Combustion Technique": [
+   13,
+   7
+  ],
+  "Roiling Dragonstorm": [
+   6,
+   4
+  ],
+  "Eddymurk Crab": [
+   3,
+   3
+  ]
+ },
+ "threats": {
+  "Hero Token": 5,
+  "Otter Token": 16,
+  "Emberheart Challenger": 20,
+  "Heartfire Hero": 7,
+  "Cenote Scout": 2,
+  "Souls of the Lost": 76,
+  "Huskburster Swarm": 12,
+  "Overlord of the Balemurk": 10,
+  "Sage of the Skies": 16,
+  "Momo, Friendly Flier": 6,
+  "Quantum Riddler": 34,
+  "Badgermole Cub": 6,
+  "Aang and La, Ocean's Fury": 6,
+  "Doc Aurlock, Grizzled Genius": 3,
+  "Insect Token": 80,
+  "Overlord of the Mistmoors": 24,
+  "Zur, Eternal Schemer": 16,
+  "Hired Claw": 8,
+  "Manifold Mouse": 10,
+  "Screaming Nemesis": 30,
+  "Beast Token": 72,
+  "Superior Spider-Man": 8,
+  "Keen-Eyed Curator": 3,
+  "Overlord of the Hauntwoods": 12,
+  "Beza, the Bounding Spring": 16,
+  "Aang, Swift Savior": 16,
+  "Aven Interrupter": 4
+ },
+ "builtinStarted": true
+}

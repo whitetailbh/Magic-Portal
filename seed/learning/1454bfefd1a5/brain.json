@@ -1,0 +1,414 @@
+{
+ "key": "1454bfefd1a5",
+ "name": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Stock Up",
+  "2 Spell Snare",
+  "2 Rest in Peace",
+  "2 Elegant Parlor",
+  "4 Jeskai Revelation",
+  "3 Sunbillow Verge",
+  "1 The Unagi of Kyoshi Island",
+  "2 Mistrise Village",
+  "2 Day of Judgment",
+  "4 Steam Vents",
+  "1 Cori Mountain Monastery",
+  "1 Thundering Falls",
+  "4 No More Lies",
+  "4 Consult the Star Charts",
+  "4 Floodfarm Verge",
+  "2 Riverpyre Verge",
+  "1 Abrade",
+  "4 Get Lost",
+  "2 Meticulous Archive",
+  "4 Hallowed Fountain",
+  "1 Plains",
+  "4 Lightning Helix",
+  "2 Ultima",
+  "sideboard: 2 Beza, the Bounding Spring",
+  "sideboard: 1 Pyroclasm",
+  "sideboard: 2 Torpor Orb",
+  "sideboard: 1 Riverchurn Monument",
+  "sideboard: 1 Exorcise",
+  "sideboard: 2 Voice of Victory",
+  "sideboard: 1 The Unagi of Kyoshi Island",
+  "sideboard: 2 Annul",
+  "sideboard: 2 Tishana's Tidebinder",
+  "sideboard: 1 Day of Judgment"
+ ],
+ "games": [
+  {
+   "id": "train-2-4838360744579",
+   "date": "2026-12-05T03:21:39.155366148Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4841004457265",
+   "date": "2026-12-05T03:21:41.800310366Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4848879476173",
+   "date": "2026-12-05T03:21:49.674473271Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4857892365753",
+   "date": "2026-12-05T03:21:58.687054985Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4860117385485",
+   "date": "2026-12-05T03:22:00.911981375Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4861859468616",
+   "date": "2026-12-05T03:22:02.654429382Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4868490067781",
+   "date": "2026-12-05T03:22:09.284920735Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4871205177260",
+   "date": "2026-12-05T03:22:11.999883618Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4873572351696",
+   "date": "2026-12-05T03:22:14.367063909Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4878135391116",
+   "date": "2026-12-05T03:22:18.930143182Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4884271792664",
+   "date": "2026-12-05T03:22:25.066513369Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4885756178094",
+   "date": "2026-12-05T03:22:26.550757537Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4894680205785",
+   "date": "2026-12-05T03:22:35.475116228Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4896692670816",
+   "date": "2026-12-05T03:22:37.487547358Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4898482625068",
+   "date": "2026-12-05T03:22:39.277442030Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4901112250848",
+   "date": "2026-12-05T03:22:41.907059777Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4907434137533",
+   "date": "2026-12-05T03:22:48.229240564Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4914695006231",
+   "date": "2026-12-05T03:22:55.490048455Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4998252219260",
+   "date": "2026-12-05T03:24:19.047180996Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5001016188072",
+   "date": "2026-12-05T03:24:21.812111045Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sazh's Chocobo;Badgermole Cub;Llanowar Elves"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 1 creatures, 15 removal, 6 counterspells, average mana value 3.0).",
+   "created": "2026-12-05T03:21:39.158842624Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "100",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sage of the Skies;Sazh's Chocobo;Guiding Hydra;Steamcore Scholar"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: CHANCE_TO_COUNTER_CMC_3 90 → 100. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:00.914551874Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sage of the Skies;Lumbering Worldwagon;Monk Token;Sazh's Chocobo"
+   },
+   "rationale": "Tuning v2 won 2 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:22:14.375034988Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "51",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sage of the Skies;Lumbering Worldwagon;Monk Token;Sazh's Chocobo"
+   },
+   "rationale": "v3 went 3-1. Building on v3 (best so far, 75% wins), trying: MIN_SPELL_CMC_TO_COUNTER 2 → 3, FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1 70 → 51. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:35.486107912Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Monk Token;Otter Token;Sage of the Skies;Lumbering Worldwagon"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:22:48.238130680Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "No More Lies": [
+   17,
+   9
+  ],
+  "Consult the Star Charts": [
+   18,
+   11
+  ],
+  "Day of Judgment": [
+   13,
+   7
+  ],
+  "Get Lost": [
+   19,
+   10
+  ],
+  "The Unagi of Kyoshi Island": [
+   13,
+   9
+  ],
+  "Jeskai Revelation": [
+   11,
+   9
+  ],
+  "Abrade": [
+   12,
+   6
+  ],
+  "Rest in Peace": [
+   11,
+   8
+  ],
+  "Stock Up": [
+   17,
+   11
+  ],
+  "Lightning Helix": [
+   16,
+   10
+  ],
+  "Spell Snare": [
+   8,
+   5
+  ]
+ },
+ "threats": {
+  "Llanowar Elves": 2,
+  "Sazh's Chocobo": 36,
+  "Badgermole Cub": 4,
+  "Broodspinner": 6,
+  "Hired Claw": 9,
+  "Screaming Nemesis": 6,
+  "Manifold Mouse": 4,
+  "Guiding Hydra": 29,
+  "The Wondrous Wasp": 4,
+  "Quantum Riddler": 8,
+  "Sage of the Skies": 48,
+  "Steamcore Scholar": 12,
+  "Monk Token": 112,
+  "Otter Token": 87,
+  "Great Hall of the Biblioplex": 18,
+  "Duelist of the Mind": 4,
+  "Forest": 8,
+  "Mightform Harmonizer": 8,
+  "Lumbering Worldwagon": 44,
+  "Momo, Friendly Flier": 19,
+  "Monastery Swiftspear": 26,
+  "Heartfire Hero": 6,
+  "Gran-Gran": 22,
+  "Overlord of the Hauntwoods": 16,
+  "Atraxa, Grand Unifier": 28,
+  "Beast Token": 24,
+  "Starfield Shepherd": 24,
+  "Captain James T. Kirk": 16,
+  "Officer Token": 14,
+  "Nova Hellkite": 24
+ },
+ "builtinStarted": true
+}

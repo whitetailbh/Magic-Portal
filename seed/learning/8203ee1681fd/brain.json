@@ -1,0 +1,358 @@
+{
+ "key": "8203ee1681fd",
+ "name": "Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)",
+ "archetype": "Aggro",
+ "decklist": [
+  "1 Guiding Hydra",
+  "4 Starfield Shepherd",
+  "4 Sage of the Skies",
+  "4 Momo, Friendly Flier",
+  "4 Sacred Foundry",
+  "2 Practiced Offense",
+  "2 Starting Town",
+  "4 Sunbillow Verge",
+  "2 Springleaf Drum",
+  "3 Mountain",
+  "3 Inspiring Vantage",
+  "4 Torch the Tower",
+  "4 Nurturing Pixie",
+  "3 Captain James T. Kirk",
+  "1 Abandoned Air Temple",
+  "1 Erode",
+  "4 Nova Hellkite",
+  "4 The Naked Time",
+  "2 Multiversal Passage",
+  "4 Plains",
+  "sideboard: 3 Clarion Conqueror",
+  "sideboard: 1 Erode",
+  "sideboard: 2 Rest in Peace",
+  "sideboard: 2 Sheltered by Ghosts",
+  "sideboard: 2 Seam Rip",
+  "sideboard: 2 Authority of the Consuls",
+  "sideboard: 3 Sunspine Lynx"
+ ],
+ "games": [
+  {
+   "id": "train-2-5200388403977",
+   "date": "2026-12-05T03:27:41.182939462Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5201432195556",
+   "date": "2026-12-05T03:27:42.226749728Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5202748345795",
+   "date": "2026-12-05T03:27:43.542932400Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5204175875168",
+   "date": "2026-12-05T03:27:44.970552469Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5206214579370",
+   "date": "2026-12-05T03:27:47.009220949Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5207628833690",
+   "date": "2026-12-05T03:27:48.423393148Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5209996262857",
+   "date": "2026-12-05T03:27:50.790982279Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5211983001409",
+   "date": "2026-12-05T03:27:52.777997597Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5213656244805",
+   "date": "2026-12-05T03:27:54.450825728Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5214860255958",
+   "date": "2026-12-05T03:27:55.655087991Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5367052274642",
+   "date": "2026-12-05T03:30:27.847229966Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5371708180765",
+   "date": "2026-12-05T03:30:32.503585770Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5376100311984",
+   "date": "2026-12-05T03:30:36.895792220Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5379592425250",
+   "date": "2026-12-05T03:30:40.387175320Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5381200273232",
+   "date": "2026-12-05T03:30:41.995327180Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5382171703988",
+   "date": "2026-12-05T03:30:42.966447726Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5384488180732",
+   "date": "2026-12-05T03:30:45.282979587Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5385524559482",
+   "date": "2026-12-05T03:30:46.319287259Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5386908238471",
+   "date": "2026-12-05T03:30:47.703092049Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 24 creatures, 9 removal, 0 counterspells, average mana value 2.5).",
+   "created": "2026-12-05T03:27:41.185394621Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: PLAY_AGGRO true → false, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:27:47.019021373Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "74",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 2-2. Building on v2 (best so far, 50% wins), trying: CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 74. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:27:54.453813313Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "28",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50"
+   },
+   "rationale": "v1 went 3-2. Building on v1 (best so far, 60% wins), trying: AI_IN_DANGER_THRESHOLD 3 → 4, CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 40 → 28. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:30:40.390074927Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "53"
+   },
+   "rationale": "v1 went 4-2. Building on v1 (best so far, 67% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false, MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 53. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:30:47.711192684Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Guiding Hydra": [
+   6,
+   3
+  ],
+  "Captain James T. Kirk": [
+   8,
+   4
+  ],
+  "Starfield Shepherd": [
+   16,
+   8
+  ],
+  "Momo, Friendly Flier": [
+   13,
+   6
+  ],
+  "The Naked Time": [
+   10,
+   4
+  ],
+  "Sage of the Skies": [
+   10,
+   4
+  ],
+  "Torch the Tower": [
+   9,
+   3
+  ],
+  "Nova Hellkite": [
+   6,
+   3
+  ],
+  "Erode": [
+   4,
+   2
+  ]
+ },
+ "threats": {
+  "Gran-Gran": 28,
+  "Island": 16,
+  "Icetill Explorer": 74,
+  "Mightform Harmonizer": 12,
+  "Sazh's Chocobo": 68,
+  "Mossborn Hydra": 2,
+  "Rat Token": 8,
+  "Enduring Vitality": 3,
+  "Badgermole Cub": 24,
+  "Forest": 32,
+  "Promising Vein": 28,
+  "Treefolk Token": 24,
+  "Ashling, Rekindled": 4,
+  "Sunderflock": 10,
+  "Roaming Throne": 8,
+  "Valley Floodcaller": 7,
+  "Llanowar Elves": 8,
+  "Michelangelo, Weirdness to 11": 4,
+  "Brightglass Gearhulk": 40,
+  "Ouroboroid": 6,
+  "Summon: Esper Maduin": 12,
+  "Superior Spider-Man": 16,
+  "Doomsday Excruciator": 12,
+  "Keen-Eyed Curator": 6,
+  "Dyadrine, Synthesis Amalgam": 38,
+  "Surrak, Elusive Hunter": 16,
+  "Deceit": 72,
+  "Ba Sing Se": 2
+ },
+ "builtinStarted": true
+}

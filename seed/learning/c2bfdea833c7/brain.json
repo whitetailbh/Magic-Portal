@@ -1,0 +1,390 @@
+{
+ "key": "c2bfdea833c7",
+ "name": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+ "archetype": "Midrange",
+ "decklist": [
+  "1 Elspeth's Smite",
+  "4 Lush Portico",
+  "2 Hedge Maze",
+  "2 Day of Judgment",
+  "3 Overlord of the Mistmoors",
+  "1 Swamp",
+  "2 Floodfarm Verge",
+  "4 Up the Beanstalk",
+  "2 Wastewood Verge",
+  "3 Get Lost",
+  "2 Shadowy Backstreet",
+  "1 Island",
+  "2 Sunfall",
+  "2 Forest",
+  "1 Beza, the Bounding Spring",
+  "3 Cavern of Souls",
+  "2 Analyze the Pollen",
+  "1 Split Up",
+  "4 Overlord of the Hauntwoods",
+  "4 Leyline Binding",
+  "4 Zur, Eternal Schemer",
+  "1 Herd Migration",
+  "1 Ride's End",
+  "1 Meticulous Archive",
+  "2 Pest Control",
+  "4 Hushwood Verge",
+  "1 Plains",
+  "sideboard: 1 Beza, the Bounding Spring",
+  "sideboard: 3 Obstinate Baloth",
+  "sideboard: 1 Atraxa, Grand Unifier",
+  "sideboard: 1 Doppelgang",
+  "sideboard: 2 Rest in Peace",
+  "sideboard: 2 Jace, the Perfected Mind",
+  "sideboard: 1 Tear Asunder",
+  "sideboard: 1 Authority of the Consuls",
+  "sideboard: 1 Nissa, Ascended Animist",
+  "sideboard: 1 Pest Control",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-1-4506632301518",
+   "date": "2026-12-05T03:16:07.426998076Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4510628410937",
+   "date": "2026-12-05T03:16:11.423259423Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4517676952143",
+   "date": "2026-12-05T03:16:18.471664884Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4519842892898",
+   "date": "2026-12-05T03:16:20.637527831Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4522039180098",
+   "date": "2026-12-05T03:16:22.836340038Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4523556377005",
+   "date": "2026-12-05T03:16:24.350982289Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4526766435741",
+   "date": "2026-12-05T03:16:27.561051026Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4531024258095",
+   "date": "2026-12-05T03:16:31.819284035Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4536288176023",
+   "date": "2026-12-05T03:16:37.082960521Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4540313950929",
+   "date": "2026-12-05T03:16:41.108775836Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4543830854109",
+   "date": "2026-12-05T03:16:44.625591879Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4546521446233",
+   "date": "2026-12-05T03:16:47.316138841Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4548663198059",
+   "date": "2026-12-05T03:16:49.457912249Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4553018921890",
+   "date": "2026-12-05T03:16:53.813805060Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4555645327158",
+   "date": "2026-12-05T03:16:56.440831299Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4562344195999",
+   "date": "2026-12-05T03:17:03.139136063Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4565903841320",
+   "date": "2026-12-05T03:17:06.698683251Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4568301090974",
+   "date": "2026-12-05T03:17:09.095728226Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4571833295155",
+   "date": "2026-12-05T03:17:12.628030237Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4574937160779",
+   "date": "2026-12-05T03:17:15.731951093Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 12 creatures, 12 removal, 0 counterspells, average mana value 3.9).",
+   "created": "2026-12-05T03:16:07.430317170Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "29",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 45 → 29. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:22.841966192Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "48"
+   },
+   "rationale": "v1 went 4-1. Building on v1 (best so far, 80% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false, MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 48. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:41.112937335Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "60"
+   },
+   "rationale": "v1 went 5-1. Building on v1 (best so far, 83% wins), trying: TOKEN_GENERATION_ABILITY_CHANCE 80 → 60. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:56.450858804Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "60",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "8"
+   },
+   "rationale": "v4 went 4-0. Building on v4 (best so far, 100% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 8. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:17:12.634036831Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Split Up": [
+   2,
+   2
+  ],
+  "Leyline Binding": [
+   20,
+   14
+  ],
+  "Overlord of the Mistmoors": [
+   16,
+   13
+  ],
+  "Get Lost": [
+   14,
+   10
+  ],
+  "Up the Beanstalk": [
+   14,
+   9
+  ],
+  "Overlord of the Hauntwoods": [
+   16,
+   12
+  ],
+  "Analyze the Pollen": [
+   11,
+   7
+  ],
+  "Beza, the Bounding Spring": [
+   5,
+   5
+  ],
+  "Elspeth's Smite": [
+   4,
+   2
+  ],
+  "Herd Migration": [
+   2,
+   2
+  ],
+  "Zur, Eternal Schemer": [
+   10,
+   7
+  ],
+  "Ride's End": [
+   4,
+   3
+  ],
+  "Day of Judgment": [
+   9,
+   5
+  ],
+  "Pest Control": [
+   6,
+   4
+  ],
+  "Sunfall": [
+   2,
+   2
+  ]
+ },
+ "threats": {
+  "Restless Reef": 4,
+  "Otter Token": 26,
+  "Imodane's Recruiter": 3,
+  "Resolute Reinforcements": 2,
+  "Soldier Token": 2,
+  "Voldaren Epicure": 2,
+  "Spyglass Siren": 6,
+  "Fear of Missing Out": 8,
+  "Manifold Mouse": 10,
+  "Heartfire Hero": 10,
+  "Soulstone Sanctuary": 18,
+  "Screaming Nemesis": 4,
+  "Gran-Gran": 1,
+  "Monk Token": 28,
+  "Flamebraider": 10,
+  "Dennick, Pious Apprentice": 4,
+  "Deep-Cavern Bat": 4,
+  "Knight Token": 4,
+  "Restless Anchorage": 44,
+  "Human Token": 4,
+  "Samurai Token": 6,
+  "Nissa, Resurgent Animist": 6,
+  "Gene Pollinator": 4,
+  "Starting Town": 4,
+  "Phyrexian Mite Token": 2,
+  "Phyrexian Token": 28
+ },
+ "builtinStarted": true
+}

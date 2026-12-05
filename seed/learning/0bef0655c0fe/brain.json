@@ -1,0 +1,386 @@
+{
+ "key": "0bef0655c0fe",
+ "name": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+ "archetype": "Ramp",
+ "decklist": [
+  "1 Chandra, Hope's Beacon",
+  "4 Botanical Sanctum",
+  "4 Temple of Mystery",
+  "3 Emergent Ultimatum",
+  "4 Lotus Field",
+  "1 Omniscience",
+  "3 Bala Ged Recovery",
+  "1 Hedge Maze",
+  "1 Otawara, Soaring City",
+  "1 Lier, Disciple of the Drowned",
+  "1 Dark Petition",
+  "4 Arboreal Grazer",
+  "2 Forest",
+  "2 Impulse",
+  "1 Yavimaya Coast",
+  "1 Dragonlord Dromoka",
+  "1 Lair of the Hydra",
+  "4 Hidden Strings",
+  "4 Pore Over the Pages",
+  "3 Thespian's Stage",
+  "4 Sylvan Scrying",
+  "4 Vizier of Tumbling Sands",
+  "4 Archdruid's Charm",
+  "2 Boseiju, Who Endures",
+  "sideboard: 2 Mystical Dispute",
+  "sideboard: 1 Soul Partition",
+  "sideboard: 1 Atraxa, Grand Unifier",
+  "sideboard: 2 Voyaging Satyr",
+  "sideboard: 1 Zacama, Primal Calamity",
+  "sideboard: 1 Narset's Reversal",
+  "sideboard: 1 Silence",
+  "sideboard: 1 Krenko's Buzzcrusher",
+  "sideboard: 1 Kutzil, Malamet Exemplar",
+  "sideboard: 1 Unauthorized Exit",
+  "sideboard: 3 Temporary Lockdown"
+ ],
+ "games": [
+  {
+   "id": "train-2-3404584226200",
+   "date": "2026-12-05T02:57:45.379025548Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3406483137052",
+   "date": "2026-12-05T02:57:47.278403953Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3408625102057",
+   "date": "2026-12-05T02:57:49.420182560Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3409840421630",
+   "date": "2026-12-05T02:57:50.635362197Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3414556397468",
+   "date": "2026-12-05T02:57:55.351665921Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3417146742142",
+   "date": "2026-12-05T02:57:57.941846341Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3418717438759",
+   "date": "2026-12-05T02:57:59.512358432Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3420238677407",
+   "date": "2026-12-05T02:58:01.033641266Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3423036462238",
+   "date": "2026-12-05T02:58:03.832892612Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3425466882119",
+   "date": "2026-12-05T02:58:06.264681896Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3435526715619",
+   "date": "2026-12-05T02:58:16.322072730Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3438129794547",
+   "date": "2026-12-05T02:58:18.924925917Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3439896579774",
+   "date": "2026-12-05T02:58:20.691534442Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3441482957242",
+   "date": "2026-12-05T02:58:22.278267395Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3442748234771",
+   "date": "2026-12-05T02:58:23.543100121Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3447060268891",
+   "date": "2026-12-05T02:58:27.855267744Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3448951556485",
+   "date": "2026-12-05T02:58:29.746672902Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3450725341598",
+   "date": "2026-12-05T02:58:31.520310925Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3452524262847",
+   "date": "2026-12-05T02:58:33.319390247Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3454545391815",
+   "date": "2026-12-05T02:58:35.340733203Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Ramp deck (detected from the list: 10 creatures, 4 removal, 0 counterspells, average mana value 3.5).",
+   "created": "2026-12-05T02:57:45.383680932Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: AI_IN_DANGER_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:57:55.363882801Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "80",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-3. Building on v1 (best so far, 40% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 80. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:06.282175465Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "45",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-4. Building on v1 (best so far, 33% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 45. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:23.558064310Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "44",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-5. Building on v1 (best so far, 29% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 30 → 44. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:35.354167887Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Archdruid's Charm": [
+   13,
+   3
+  ],
+  "Chandra, Hope's Beacon": [
+   4,
+   2
+  ],
+  "Lier, Disciple of the Drowned": [
+   5,
+   2
+  ],
+  "Arboreal Grazer": [
+   13,
+   3
+  ],
+  "Sylvan Scrying": [
+   14,
+   3
+  ],
+  "Pore Over the Pages": [
+   5,
+   1
+  ],
+  "Dragonlord Dromoka": [
+   4,
+   1
+  ],
+  "Bala Ged Recovery": [
+   3,
+   1
+  ],
+  "Impulse": [
+   8,
+   0
+  ],
+  "Dark Petition": [
+   2,
+   1
+  ],
+  "Omniscience": [
+   2,
+   1
+  ],
+  "Emergent Ultimatum": [
+   1,
+   1
+  ]
+ },
+ "threats": {
+  "Yorion, Sky Nomad": 48,
+  "Wolf Token": 8,
+  "Mountain": 6,
+  "Destiny Spinner": 4,
+  "Goblin Shaman Token": 4,
+  "Gladecover Scout": 112,
+  "Warrior Token": 8,
+  "Jegantha, the Wellspring": 12,
+  "Recruitment Officer": 36,
+  "Mutavault": 16,
+  "Luminarch Aspirant": 4,
+  "Hopeful Initiate": 4,
+  "Lunarch Veteran": 16,
+  "Extraction Specialist": 12,
+  "Monastery Swiftspear": 30,
+  "Favored Hoplite": 16,
+  "Tenth District Legionnaire": 96,
+  "Dusk Legion Zealot": 4,
+  "Bloodtithe Harvester": 12,
+  "Vein Ripper": 12,
+  "Arclight Phoenix": 36,
+  "Ledger Shredder": 8,
+  "Picklock Prankster": 2,
+  "Deputy of Detention": 14,
+  "Moon-Blessed Cleric": 12,
+  "Voyaging Satyr": 16,
+  "Generous Visitor": 4,
+  "Selfless Savior": 16,
+  "Skyclave Apparition": 4,
+  "Prosperous Innkeeper": 6,
+  "Hive of the Eye Tyrant": 12,
+  "Sheoldred, the Apocalypse": 8,
+  "Adeline, Resplendent Cathar": 16,
+  "Human Token": 12,
+  "Thalia, Guardian of Thraben": 4,
+  "Light-Paws, Emperor's Voice": 40
+ },
+ "builtinStarted": true
+}

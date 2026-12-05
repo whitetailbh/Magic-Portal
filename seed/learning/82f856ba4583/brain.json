@@ -1,0 +1,351 @@
+{
+ "key": "82f856ba4583",
+ "name": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Monastery Swiftspear",
+  "4 Slickshot Show-Off",
+  "4 Turn Inside Out",
+  "4 Emberheart Challenger",
+  "3 Snakeskin Veil",
+  "4 Karplusan Forest",
+  "4 Cacophony Scamp",
+  "4 Might of the Meek",
+  "4 Leyline of Resonance",
+  "7 Mountain",
+  "4 Copperline Gorge",
+  "4 Monstrous Rage",
+  "2 Callous Sell-Sword",
+  "4 Heartfire Hero",
+  "4 Thornspire Verge",
+  "sideboard: 1 Ghost Vacuum",
+  "sideboard: 1 Dreadmaw's Ire",
+  "sideboard: 2 Burst Lightning",
+  "sideboard: 4 Questing Druid",
+  "sideboard: 3 Lithomantic Barrage",
+  "sideboard: 2 Pawpatch Formation",
+  "sideboard: 2 Manifold Mouse"
+ ],
+ "games": [
+  {
+   "id": "train-1-4577531896702",
+   "date": "2026-12-05T03:17:18.326519411Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4580410139119",
+   "date": "2026-12-05T03:17:21.204691005Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4586793755992",
+   "date": "2026-12-05T03:17:27.590253995Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4588376260812",
+   "date": "2026-12-05T03:17:29.170842001Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4590195361995",
+   "date": "2026-12-05T03:17:30.990409562Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4592458674478",
+   "date": "2026-12-05T03:17:33.254243543Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4594608285445",
+   "date": "2026-12-05T03:17:35.403206825Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4597498280826",
+   "date": "2026-12-05T03:17:38.293012837Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4599872222796",
+   "date": "2026-12-05T03:17:40.666974005Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4602128178270",
+   "date": "2026-12-05T03:17:42.923256449Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4603447379423",
+   "date": "2026-12-05T03:17:44.242256689Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4605179856414",
+   "date": "2026-12-05T03:17:45.974776170Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4607364533144",
+   "date": "2026-12-05T03:17:48.159182506Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4608644345993",
+   "date": "2026-12-05T03:17:49.439032058Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4610202380730",
+   "date": "2026-12-05T03:17:50.997108598Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4611844203603",
+   "date": "2026-12-05T03:17:52.638918479Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4615428228377",
+   "date": "2026-12-05T03:17:56.223647696Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4616963057357",
+   "date": "2026-12-05T03:17:57.757740738Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4618456151329",
+   "date": "2026-12-05T03:17:59.250724885Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4619876386209",
+   "date": "2026-12-05T03:18:00.671145831Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 22 creatures, 0 removal, 0 counterspells, average mana value 1.5).",
+   "created": "2026-12-05T03:17:18.329520451Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 30 → 40. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:17:31.006254864Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "21",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 1-3. Building on v2 (best so far, 25% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false, CHANCE_TO_ATTACK_INTO_TRADE 45 → 21. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:17:40.670191507Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "21",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "59",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "16"
+   },
+   "rationale": "v3 went 3-1. Building on v3 (best so far, 75% wins), trying: TOKEN_GENERATION_ABILITY_CHANCE 80 → 59, MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 16. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:17:48.163734207Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "21",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "8"
+   },
+   "rationale": "v3 went 3-2. Building on v3 (best so far, 60% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 8, ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:17:57.760669748Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Monastery Swiftspear": [
+   15,
+   6
+  ],
+  "Heartfire Hero": [
+   10,
+   3
+  ],
+  "Slickshot Show-Off": [
+   12,
+   6
+  ],
+  "Emberheart Challenger": [
+   11,
+   5
+  ],
+  "Leyline of Resonance": [
+   5,
+   1
+  ],
+  "Monstrous Rage": [
+   5,
+   3
+  ],
+  "Cacophony Scamp": [
+   9,
+   5
+  ],
+  "Turn Inside Out": [
+   9,
+   7
+  ],
+  "Snakeskin Veil": [
+   9,
+   5
+  ]
+ },
+ "threats": {
+  "Insect Token": 56,
+  "Overlord of the Mistmoors": 36,
+  "Fear of Missing Out": 28,
+  "Steamcore Scholar": 12,
+  "Samurai Token": 38,
+  "Spirit Token": 4,
+  "Deep-Cavern Bat": 8,
+  "Faerie Mastermind": 12,
+  "Archfiend of the Dross": 24,
+  "Cenote Scout": 12,
+  "Souls of the Lost": 30,
+  "Tinybones, the Pickpocket": 8,
+  "Ertai Resurrected": 18,
+  "Slogurk, the Overslime": 18,
+  "Inti, Seneschal of the Sun": 8,
+  "Otter Token": 72,
+  "Restless Reef": 48,
+  "Superior Spider-Man": 12,
+  "Manifold Mouse": 3,
+  "Screaming Nemesis": 6,
+  "Monk Token": 10,
+  "Badgermole Cub": 4,
+  "Aang, Swift Savior": 4,
+  "Gnawing Vermin": 2,
+  "Huskburster Swarm": 12,
+  "Questing Druid": 2,
+  "Gran-Gran": 14,
+  "Hired Claw": 12
+ },
+ "builtinStarted": true
+}

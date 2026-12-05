@@ -34,7 +34,58 @@ public final class MetaDecks {
     private static final int EVENTS = 6;
 
     public record Event(String date, String title, String url) {}
-    public record MetaDeck(String id, String format, String event, String date, int place, String label, String colors, Deck deck) {}
+    public record MetaDeck(String id, String format, String event, String date, int place, String label, String colors, Deck deck, String player, boolean pro) {
+        MetaDeck(String id, String format, String event, String date, int place, String label, String colors, Deck deck) {
+            this(id, format, event, date, place, label, colors, deck, "", false);
+        }
+    }
+
+    // ---- World Championship / Pro Tour top-8 decks shipped with the portal (seed/pro-decks.json)
+    private List<MetaDeck> pro = List.of();
+
+    /** Loads the championship decks; each entry: event, format, date, rank, archetype, player, list. */
+    public void loadPro(File json) {
+        if (!json.exists()) return;
+        List<MetaDeck> out = new ArrayList<>();
+        try {
+            var arr = new com.fasterxml.jackson.databind.ObjectMapper().readTree(json);
+            for (var n : arr) {
+                String rank = n.path("rank").asText("");
+                String event = n.path("event").asText().replaceAll(" @ .*$", "");
+                String name = n.path("archetype").asText() + " — " + n.path("player").asText() + " (" + event + ", " + placeText(rank) + ")";
+                Decks.ImportResult r = decks.parse(name, n.path("list").asText());
+                if (r.deck() == null || r.deck().getMain().isEmpty() || !r.unknown().isEmpty()) continue;
+                int place = 99;
+                try { place = Integer.parseInt(rank.split("-")[0].trim()); } catch (NumberFormatException ignored) { }
+                out.add(new MetaDeck("pro-" + n.path("deckId").asText(), n.path("format").asText(), event, n.path("date").asText(),
+                        place, n.path("archetype").asText(), colors(r.deck()), r.deck(), n.path("player").asText(), true));
+            }
+        } catch (Exception e) { System.err.println("Could not read pro decks: " + e); }
+        pro = out;
+        System.out.println("Loaded " + out.size() + " World Championship / Pro Tour decks");
+    }
+
+    private static String placeText(String rank) {
+        if (rank.equals("1")) return "winner";
+        if (rank.equals("2")) return "finalist";
+        if (rank.isEmpty() || rank.equals("?")) return "top 8";
+        return "top " + (rank.contains("-") ? rank.substring(rank.indexOf('-') + 1) : rank);
+    }
+
+    /** Championship decks for a format (rotated ones included only if still legal there). */
+    public List<MetaDeck> pro(String format) {
+        List<MetaDeck> out = new ArrayList<>();
+        // "Casual" shows every championship deck, including Standard decks that have rotated out
+        for (MetaDeck m : pro) if ("Casual".equals(format) || m.format().equals(format) && decks.legality(m.deck(), format) == null) out.add(m);
+        return out;
+    }
+    public List<MetaDeck> allPro() { return pro; }
+
+    public MetaDeck randomPro(String format) throws IOException {
+        List<MetaDeck> p = pro(format);
+        if (p.isEmpty()) throw new IOException("No championship decks are legal in " + format + " right now");
+        return p.get(new Random().nextInt(p.size()));
+    }
 
     private final File dir;
     private final File forgeLists;
@@ -48,6 +99,7 @@ public final class MetaDecks {
     }
 
     public static boolean supports(String format) { return ARCHIVES.containsKey(format) || "Commander".equals(format); }
+    public boolean hasPro(String format) { return !pro(format).isEmpty(); }
 
     private static final Pattern PRECON = Pattern.compile("^(.*?)\\s*\\[([A-Z0-9]+)\\]\\s*\\[(\\d{4})\\]$");
 
@@ -154,6 +206,7 @@ public final class MetaDecks {
     }
 
     public MetaDeck find(String format, String id) throws IOException {
+        for (MetaDeck m : pro) if (m.id().equals(id)) return m;
         for (MetaDeck m : list(format, false)) if (m.id().equals(id)) return m;
         return null;
     }

@@ -1,0 +1,428 @@
+{
+ "key": "de72565fe766",
+ "name": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Mightform Harmonizer",
+  "1 Into the Flood Maw",
+  "3 Starting Town",
+  "3 Escape Tunnel",
+  "3 Mountain",
+  "4 Fabled Passage",
+  "2 Ba Sing Se",
+  "2 Steam Vents",
+  "3 Burst Lightning",
+  "3 Sear",
+  "1 Willowrush Verge",
+  "3 Island",
+  "2 Forest",
+  "4 Stock Up",
+  "2 Spell Snare",
+  "1 Analyze the Pollen",
+  "2 Earthbender Ascension",
+  "4 Full Bore",
+  "3 Icetill Explorer",
+  "1 Wistfulness",
+  "2 Spider-Sense",
+  "4 Consult the Star Charts",
+  "1 Thunder Magic",
+  "2 Thornspire Verge",
+  "sideboard: 3 Pyroclasm",
+  "sideboard: 2 Soul-Guide Lantern",
+  "sideboard: 2 Spell Pierce",
+  "sideboard: 2 Heritage Reclamation",
+  "sideboard: 1 Songcrafter Mage",
+  "sideboard: 1 Quantum Riddler",
+  "sideboard: 1 Sandman, Shifting Scoundrel",
+  "sideboard: 1 Sear",
+  "sideboard: 1 Surrak, Elusive Hunter",
+  "sideboard: 1 Essence Scatter"
+ ],
+ "games": [
+  {
+   "id": "train-1-4882144131920",
+   "date": "2026-12-05T03:22:22.938731619Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4884232331864",
+   "date": "2026-12-05T03:22:25.026884095Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4885856711318",
+   "date": "2026-12-05T03:22:26.651543198Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4888476918187",
+   "date": "2026-12-05T03:22:29.272185065Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4889940431745",
+   "date": "2026-12-05T03:22:30.735043796Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4891751466010",
+   "date": "2026-12-05T03:22:32.546168475Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4893201119339",
+   "date": "2026-12-05T03:22:33.995741452Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4895636808698",
+   "date": "2026-12-05T03:22:36.431750907Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4900331539997",
+   "date": "2026-12-05T03:22:41.126556808Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4902019248713",
+   "date": "2026-12-05T03:22:42.814269030Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4905091046438",
+   "date": "2026-12-05T03:22:45.885750353Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4908519380289",
+   "date": "2026-12-05T03:22:49.314373037Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4909817296615",
+   "date": "2026-12-05T03:22:50.612118402Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4912115474748",
+   "date": "2026-12-05T03:22:52.910205209Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4914169348936",
+   "date": "2026-12-05T03:22:54.964075302Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4916466168625",
+   "date": "2026-12-05T03:22:57.260902429Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4917704179146",
+   "date": "2026-12-05T03:22:58.498703629Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4919262774537",
+   "date": "2026-12-05T03:23:00.057710453Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4945194922583",
+   "date": "2026-12-05T03:23:25.989636303Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4948996170980",
+   "date": "2026-12-05T03:23:29.790956282Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Edge Rover;Sazh's Chocobo;Summon: Esper Maduin;Llanowar Elves"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 8 creatures, 8 removal, 4 counterspells, average mana value 2.3).",
+   "created": "2026-12-05T03:22:22.950182276Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "46",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Smaug the Magnificent;Heartfire Hero;Drake Hatcher;Edge Rover"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: CHANCE_TO_COUNTER_CMC_2 60 → 46. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:30.741167888Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "46",
+    "CHANCE_TO_COUNTER_CMC_3": "70",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Surrak, Elusive Hunter;Sunderflock;Smaug the Magnificent;Heartfire Hero"
+   },
+   "rationale": "v2 went 1-3. Building on v2 (best so far, 25% wins), trying: CHANCE_TO_COUNTER_CMC_3 90 → 70. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:41.133581042Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "46",
+    "CHANCE_TO_COUNTER_CMC_3": "70",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "86",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Surrak, Elusive Hunter;Sazh's Chocobo;Sunderflock;Smaug the Magnificent"
+   },
+   "rationale": "v3 went 1-3. Building on v3 (best so far, 25% wins), trying: FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1 70 → 86. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:50.618949966Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "46",
+    "CHANCE_TO_COUNTER_CMC_3": "70",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "86",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Surrak, Elusive Hunter;Sazh's Chocobo;Sunderflock;Smaug the Magnificent",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "47"
+   },
+   "rationale": "v4 went 1-3. Building on v4 (best so far, 25% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 47. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:22:58.504250268Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Consult the Star Charts": [
+   13,
+   4
+  ],
+  "Sear": [
+   9,
+   2
+  ],
+  "Burst Lightning": [
+   11,
+   4
+  ],
+  "Icetill Explorer": [
+   6,
+   2
+  ],
+  "Spider-Sense": [
+   6,
+   1
+  ],
+  "Full Bore": [
+   5,
+   2
+  ],
+  "Into the Flood Maw": [
+   2,
+   1
+  ],
+  "Mightform Harmonizer": [
+   16,
+   5
+  ],
+  "Stock Up": [
+   10,
+   3
+  ],
+  "Analyze the Pollen": [
+   4,
+   1
+  ],
+  "Earthbender Ascension": [
+   9,
+   4
+  ],
+  "Thunder Magic": [
+   4,
+   2
+  ],
+  "Spell Snare": [
+   2,
+   2
+  ]
+ },
+ "threats": {
+  "Sazh's Chocobo": 56,
+  "Summon: Esper Maduin": 8,
+  "Edge Rover": 16,
+  "Llanowar Elves": 20,
+  "Biotech Specialist": 10,
+  "Greedy Freebooter": 8,
+  "Smaug the Magnificent": 28,
+  "Heartfire Hero": 26,
+  "Magebane Lizard": 4,
+  "Emberheart Challenger": 6,
+  "Drake Hatcher": 26,
+  "Otter Token": 13,
+  "Drake Token": 8,
+  "Gran-Gran": 14,
+  "Hearth Elemental": 24,
+  "Sunderflock": 30,
+  "Plains": 12,
+  "Surrak, Elusive Hunter": 258,
+  "Restless Anchorage": 20,
+  "Voice of Victory": 8,
+  "Warrior Token": 16,
+  "Floodpits Drowner": 4,
+  "Guiding Hydra": 14,
+  "Starfield Shepherd": 26,
+  "Sage of the Skies": 14,
+  "Dyadrine, Synthesis Amalgam": 16,
+  "Gnawing Vermin": 22,
+  "Harvester of Misery": 20,
+  "Huskburster Swarm": 12,
+  "Screaming Nemesis": 18,
+  "Hired Claw": 6,
+  "Soulstone Sanctuary": 6,
+  "Mossborn Hydra": 24,
+  "Doomsday Excruciator": 18
+ },
+ "builtinStarted": true
+}

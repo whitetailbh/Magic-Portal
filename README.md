@@ -20,11 +20,12 @@ project adds a web front end, deck management, game recording and an AI coach on
 | AI learns each deck: detects the archetype, starts from matching AI settings, then experiments and keeps what wins; learns key cards and the opposing cards that hurt it; writes a playbook. Free and built in (optional Claude engine) | ✅ |
 | Game records: rules log, a board snapshot every turn, every decision you made | ✅ |
 | Post-game coach: free built-in review (land drops, mana use, missed attacks, screw/flood, damage sources, deck notes, card performance); optional deeper Claude review | ✅ |
+| **Championship knowledge**: 120 top-8 decks from World Championships 2023–2026 and 11 Pro Tours (Standard, Pioneer, Modern) as opponents; the AI comes pre-trained on them (about 2,400 AI-vs-AI games); the coach uses Frank Karsten's mana-source maths, Mike Flores' "Who's the Beatdown?" role analysis and comparisons with pro decks of your archetype | ✅ |
 | **Commander** games: 40 life, command zone with commander tax, commander damage (21 to lose), 100-card singleton decks; opponents can be any of Forge's ~180 official Commander precons, a Forge-generated Commander deck, or one of your decks | ✅ |
 | **Multiplayer Commander** (3 or 4 players): you against 2 or 3 AI opponents, each with its own deck (mix precons, generated decks and your own). Free-for-all: tap an opponent's life total to choose whom your attackers go after. If you're knocked out, the game ends as a loss; your record shows it as "Commander (4-player)" | ✅ |
 | Win/loss record per deck: on every deck row, plus a breakdown by difficulty, opponent deck and format, and your last games | ✅ |
 | Play from an iPhone/iPad/Android phone: touch layout, long-press to read a card, Home Screen icon, optional password | ✅ |
-| Best-of-three with sideboarding | ⏳ planned |
+| **Best-of-three matches with sideboarding** (two-player): between games you get a sideboard screen with the coach's suggested cards in and out; the AI sideboards against the cards you showed and learns which plans win games 2 and 3; the coach reviews your sideboarding and plans the next game | ✅ |
 
 ## Setup (your computer)
 
@@ -73,6 +74,41 @@ difficulty's stock profile (not on Easy).
    counterspells are told to always counter those.
 5. Writes a **playbook**: game plan, mulligans, key cards, matchup record.
 
+**Pre-trained on championship decks.** `seed/pro-decks.json` holds the top-8 decklists of the World Championships
+2023–2026 and 11 Pro Tours (Standard, Pioneer, Modern; source: MTGTop8). Before shipping, every deck was trained
+offline with `portal.Trainer`: about 20 AI-vs-AI games each against decks from the same format and season, using
+the same learning loop as above. The resulting deck brains are in `seed/learning/` and are copied into
+`data/learning/` the first time the portal starts (your own games are never overwritten). Across the 116 distinct decks
+the best-performing settings per archetype matched the starting presets, so new decks start from settings that held
+up against championship opposition. The pre-trained AI won about 72% of its games with midrange decks, 78% with aggro,
+80% with burn, 65% with ramp and 62% with control in its best version (Forge's AI pilots combo decks poorly; Reid
+Duke's Creativity, for example, won only 6 of 20).
+
+**Sideboarding (best of 3).** After a game, the AI looks at the cards you played and gives each card role a value
+against them. Roles include creature removal, sweepers, counterspells, artifact/enchantment removal, graveyard hate,
+answers to flyers, discard and life gain. It then swaps its weakest main-deck cards for better sideboard cards (at most
+about one card in eight). Lands are never swapped. Threats and engine cards stay in unless the replacement is clearly
+better.
+
+Every plan it plays is saved in the deck's brain with its win/loss record in games 2 and 3. Records are kept per
+opponent deck and per opponent archetype. Next time it chooses between:
+- the full plan;
+- half of the plan;
+- no changes;
+- the best plans so far;
+- a small variation of the best one.
+
+Untried options go first. After that it uses an explore/exploit rule (UCB1), so it settles on what actually wins.
+
+Your own sideboarding works the same way. Your plans and their results go into `data/sideboard/<deck>.json`. The
+sideboard screen suggests:
+1. your best proven plan against that opponent;
+2. otherwise, what the trainer learned for your deck, if it's a pre-trained championship deck;
+3. otherwise, the role-based plan, with a reason for each swap.
+
+The championship decks were also trained in best-of-3 matches against each other, so they start with sideboard plans.
+You can see them under "AI knowledge".
+
 **Claude engine (optional, needs an API key).** Claude reads the full game record, writes a prose playbook and picks
 the settings itself. Each study is one Claude request (medium effort).
 
@@ -86,7 +122,12 @@ Forge may warn "AI can't play these cards well" when a deck has cards its AI has
 - **Decks tab:** paste a list or a deck link, then import. For Commander decks, put the commander under a `Commander` heading (Moxfield and Archidekt exports already do this). Legality for each format is shown as coloured pills.
 - **Play tab, Commander:** choose **Players: 2, 3 or 4**. Each extra opponent gets its own deck picker. During a multiplayer game, attacking creatures show which player they're attacking, and players who are out are greyed out.
   Each deck shows your win-loss record. Open a deck for a breakdown by difficulty, opponent deck and format.
-- **Play tab:** choose a format, your deck, the opponent's deck and a difficulty.
+- **Play tab:** choose a format, your deck, the opponent's deck and a difficulty. For a match, choose **Best of 3**.
+  After each game the banner shows the score. "Sideboard & play game 2" opens the sideboard screen:
+  - use + and − to move cards between your deck and sideboard;
+  - "Use this plan" applies the coach's suggestion;
+  - "Original deck" undoes every change.
+  "End match" stops early.
   - Click cards to play them. Green cards are playable right now.
   - The gold button passes priority or confirms (Space/Enter). The other button cancels (Esc).
   - To target a player, click their life total.
@@ -143,6 +184,7 @@ mtg-portal/
     Coach.java            post-game review with Claude (optional)
     LocalCoach.java       built-in post-game review (free)
     LocalLearner.java     built-in deck learning: archetype, presets, experiments, playbook
+    Trainer.java          offline AI-vs-AI pre-training (developer tool)
     CardInfo.java         card roles (land, creature, removal, counter, burn, ramp...) from Forge's card data
     Learning.java         per-deck playbooks and AI profile tuning
     MetaDecks.java        recent tournament decks from Forge's archive

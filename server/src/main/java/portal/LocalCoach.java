@@ -26,7 +26,9 @@ final class LocalCoach {
     private record Moment(int turn, int severity, String title, String body) {}
 
     private final File gamesDir;
-    LocalCoach(File gamesDir) { this.gamesDir = gamesDir; }
+    private final List<MetaDecks.MetaDeck> pro;
+    LocalCoach(File gamesDir) { this(gamesDir, List.of()); }
+    LocalCoach(File gamesDir, List<MetaDecks.MetaDeck> pro) { this.gamesDir = gamesDir; this.pro = pro == null ? List.of() : pro; }
 
     String review(JsonNode g) {
         String me = "You";
@@ -200,6 +202,8 @@ final class LocalCoach {
             md.append("\n");
         }
 
+        md.append(roleSection(g, won, issues, firstSpellTurn));
+
         md.append("## Game flow\n");
         if (mulligans > 0) md.append("- You mulliganed ").append(mulligans).append(" time").append(mulligans > 1 ? "s" : "")
                 .append(keptSize != null ? " and kept " + keptSize : "").append(".\n");
@@ -214,6 +218,8 @@ final class LocalCoach {
         md.append("\n");
 
         md.append("## Deck notes\n").append(deckNotes(g)).append("\n");
+
+        if (g.has("match")) md.append(sideboardSection(g, log, won));
 
         md.append("## Practice focus\n");
         List<String> focus = new ArrayList<>();
@@ -273,6 +279,9 @@ final class LocalCoach {
         if (cmdr && interaction < 8) sb.append("- Commander games are long and full of threats; 8–12 removal spells is a common target.\n");
         if (!cmdr && interaction < 4 && creatures < 20) sb.append("- Very little interaction; you may struggle to stop opposing threats.\n");
 
+        sb.append(manaSources(deck, cmdr));
+        sb.append(proComparison(g, deck, cmdr));
+
         // how your cards have performed across your games with this deck
         String deckName = deck.path("name").asText();
         Map<String, int[]> perf = new HashMap<>(); int games = 0;
@@ -300,6 +309,218 @@ final class LocalCoach {
                 sb.append("- Weakest so far: ").append(fmt(worst)).append(". Small samples, but worth watching.\n");
         }
         return sb.toString();
+    }
+
+
+    // ------------------------------------------------------------------ expert knowledge
+
+    /** Best-of-3: how you sideboarded, what the opponent did, and the plan for the next game. */
+    private String sideboardSection(JsonNode g, List<String> log, boolean won) {
+        JsonNode mi = g.path("match");
+        int game = mi.path("game").asInt(1);
+        StringBuilder sb = new StringBuilder("## Sideboarding (game ").append(game).append(" of a best of ").append(mi.path("bestOf").asInt(3))
+                .append(", match score ").append(mi.path("score").asText()).append(" — you first)\n");
+        JsonNode pd = g.path("playerDeck");
+        Map<String, Integer> main = counts(pd), side = new LinkedHashMap<>();
+        for (JsonNode c : pd.path("sideboard")) {
+            Matcher mm = Pattern.compile("^(\\d+)\\s+(.+)$").matcher(c.asText());
+            if (mm.matches()) side.merge(mm.group(2), Integer.parseInt(mm.group(1)), Integer::sum);
+        }
+        String opp = g.path("opponentDeck").path("name").asText("");
+        Map<String, Integer> oppSeen = SideboardPlanner.seenCards(log, opponentName(g));
+        if (side.isEmpty()) {
+            sb.append("- Your deck has no sideboard. Add up to 15 cards (answers to the decks you lose to most) to get the most out of best-of-3 matches.\n\n");
+            return sb.toString();
+        }
+        SideboardPlanner.Plan rec = SideboardPlanner.heuristic(main, side, oppSeen, SideboardPlanner.maxSwaps(main));
+        if (game > 1) {
+            SideboardPlanner.Plan mine = planOf(mi.path("yourSideboard"));
+            sb.append("- You ").append(mine.empty() ? "kept your main deck unchanged" : "sideboarded " + mine.describe()).append(".\n");
+            if (!mine.empty()) {
+                Map<String, Integer> cast = new LinkedHashMap<>();
+                for (String l : log) { var m = java.util.regex.Pattern.compile("^STACK_ADD: You cast (.+?)(?: targeting.*)?$").matcher(l); if (m.find() && mine.in().containsKey(m.group(1))) cast.merge(m.group(1), 1, Integer::sum); }
+                if (!cast.isEmpty()) sb.append("- Sideboard cards you got to cast: ").append(SideboardPlanner.fmt(cast)).append(".\n");
+                else sb.append("- None of the cards you brought in were cast this game").append(won ? "." : " — check whether they were stuck in your library or too slow for this matchup.").append("\n");
+            }
+            SideboardPlanner.Plan ai = planOf(mi.path("opponentSideboard"));
+            if (!ai.empty()) sb.append("- Your opponent sideboarded ").append(ai.describe()).append(".\n");
+            Set<String> recIn = rec.in().keySet(), mineIn = mine.in().keySet();
+            Set<String> missed = new LinkedHashSet<>(recIn); missed.removeAll(mineIn);
+            Set<String> extra = new LinkedHashSet<>(mineIn); extra.removeAll(recIn);
+            if (!missed.isEmpty()) {
+                sb.append("- Worth considering: ").append(String.join(", ", missed)).append(".\n");
+                for (String r : rec.reasons()) for (String c : missed) if (r.startsWith("+" + c + " ")) { sb.append("  - ").append(r).append("\n"); break; }
+            }
+            if (!extra.isEmpty() && !won) sb.append("- Less clearly useful in this matchup: ").append(String.join(", ", extra)).append(".\n");
+        }
+        // your plan history against this opponent
+        try {
+            var store = SideboardPlanner.loadStore(new File(gamesDir.getParentFile(), "sideboard/" + Learning.keyOfList(main) + ".json"));
+            int games = 0, wins = 0;
+            for (JsonNode n : store.path("vs:" + opp).path("plans")) { games += n.path("games").asInt(); wins += n.path("wins").asInt(); }
+            if (games >= 2) sb.append("- Your post-sideboard record against ").append(opp).append(": ").append(wins).append("–").append(games - wins).append(".\n");
+        } catch (Exception ignored) { }
+        if (!mi.path("matchOver").asBoolean(false)) {
+            sb.append("\n**Plan for game ").append(game + 1).append(":** ");
+            if (rec.empty()) sb.append("stay with your main deck — none of your sideboard cards is clearly better against what they showed.\n");
+            else {
+                sb.append(rec.describe()).append(".\n");
+                for (String r : rec.reasons()) sb.append("  - ").append(r).append("\n");
+            }
+            sb.append("  - ").append(won ? "You won this game, so they're likely to play first next game; favour cheap interaction over slow cards."
+                    : "You lost this game, so you'll likely be on the play; proactive threats get better.").append("\n");
+        }
+        sb.append("\n");
+        return sb.toString();
+    }
+
+    private static String opponentName(JsonNode g) {
+        for (JsonNode l : g.path("log")) {
+            var m = java.util.regex.Pattern.compile("^STACK_ADD: (Opponent.*?) cast ").matcher(l.asText());
+            if (m.find()) return m.group(1);
+        }
+        return "Opponent (" + g.path("difficulty").asText("medium") + ")";
+    }
+
+    private static SideboardPlanner.Plan planOf(JsonNode n) {
+        Map<String, Integer> in = new LinkedHashMap<>(), out = new LinkedHashMap<>();
+        n.path("in").fields().forEachRemaining(e -> in.put(e.getKey(), e.getValue().asInt()));
+        n.path("out").fields().forEachRemaining(e -> out.put(e.getKey(), e.getValue().asInt()));
+        List<String> reasons = new ArrayList<>();
+        n.path("reasons").forEach(r -> reasons.add(r.asText()));
+        return SideboardPlanner.plan(in, out, reasons, n.path("source").asText(""));
+    }
+
+    /** Card name → copies for the main deck (and commander) of a decklist in a game record. */
+    static Map<String, Integer> counts(JsonNode deck) {
+        Map<String, Integer> m = new LinkedHashMap<>();
+        Iterator<Map.Entry<String, JsonNode>> it = deck.fields();
+        while (it.hasNext()) {
+            var e = it.next();
+            if (!e.getValue().isArray() || e.getKey().equalsIgnoreCase("sideboard")) continue;
+            for (JsonNode c : e.getValue()) {
+                Matcher mm = Pattern.compile("^(\\d+)\\s+(.+)$").matcher(c.asText());
+                if (mm.matches()) m.merge(mm.group(2), Integer.parseInt(mm.group(1)), Integer::sum);
+                else m.merge(c.asText(), 1, Integer::sum);
+            }
+        }
+        return m;
+    }
+
+    private static int speedRank(LocalLearner.Profile p) {
+        return switch (LocalLearner.base(p)) { case "Burn" -> 5; case "Aggro" -> 4; case "Midrange" -> 3; case "Ramp" -> 2; default -> 1; };
+    }
+
+    /**
+     * Mike Flores' "Who's the Beatdown?" (1999): in any matchup one deck must be the aggressor and the other the
+     * controller, and misjudging your role is a classic way to lose. The faster, lower-curve deck is the beatdown.
+     */
+    private String roleSection(JsonNode g, boolean won, Map<String, Integer> issues, int firstSpellTurn) {
+        Map<String, Integer> mine = counts(g.path("playerDeck"));
+        if (mine.isEmpty()) return "";
+        boolean cmdr = isCommander(g);
+        LocalLearner.Profile me = LocalLearner.analyse(mine, cmdr);
+        List<JsonNode> opps = new ArrayList<>();
+        if (g.path("opponentDecks").isArray() && g.path("opponentDecks").size() > 0) g.path("opponentDecks").forEach(opps::add);
+        else opps.add(g.path("opponentDeck"));
+        LocalLearner.Profile fastest = null;
+        for (JsonNode o : opps) {
+            Map<String, Integer> c = counts(o);
+            if (c.size() < 10) continue;
+            LocalLearner.Profile p = LocalLearner.analyse(c, cmdr);
+            if (fastest == null || speedRank(p) > speedRank(fastest) || speedRank(p) == speedRank(fastest) && p.avgCmc() < fastest.avgCmc()) fastest = p;
+        }
+        if (fastest == null) return "";
+        int a = speedRank(me), b = speedRank(fastest);
+        boolean beatdown = a > b || (a == b && me.avgCmc() + 0.3 < fastest.avgCmc());
+        boolean mirror = a == b && Math.abs(me.avgCmc() - fastest.avgCmc()) <= 0.3;
+        StringBuilder sb = new StringBuilder("## Your role this game\n");
+        sb.append(String.format("Your deck looks like **%s** (average mana value %.1f); %s looks like **%s** (%.1f). ",
+                LocalLearner.base(me), me.avgCmc(), opps.size() > 1 ? "the fastest opponent" : "the opponent", LocalLearner.base(fastest), fastest.avgCmc()));
+        if (mirror) sb.append("That's close to a mirror: the player who gets ahead on board or cards first usually gets to be the beatdown, so fight for tempo early.");
+        else if (beatdown) {
+            sb.append("Following Mike Flores' classic *Who's the Beatdown?* principle, **you are the beatdown**: you win by ending the game before their stronger late game takes over. "
+                    + "Spend removal on blockers, keep attacking, and don't hold back creatures \"just in case\".");
+            if (issues.containsKey("missed attacks")) sb.append(" Skipping free attacks hurts the beatdown deck most.");
+            if (firstSpellTurn >= 3) sb.append(" A slow start is costly in this role; mulligan towards hands with early plays.");
+        } else {
+            sb.append("Following Mike Flores' classic *Who's the Beatdown?* principle, **you are the control deck**: your cards are better in a long game, so your job is to survive. "
+                    + "Trade creatures, block early, use removal on their threats, and treat your life total as a resource you spend slowly.");
+            if (!won) sb.append(" When the control deck loses, it's usually from racing instead of stabilising, or tapping out for threats while the aggressor still had gas.");
+        }
+        return sb.append("\n\n").toString();
+    }
+
+    /**
+     * Frank Karsten's coloured-source guideline (60-card decks, about 90% to cast the spell on curve): e.g. C on
+     * turn 1 = 14 sources, CC on turn 2 = 21, 1CC on turn 3 = 18. Commander numbers are scaled for 99 cards.
+     */
+    private static final Map<String, Integer> KARSTEN = Map.ofEntries(
+            Map.entry("1/1", 14), Map.entry("1/2", 13), Map.entry("1/3", 12), Map.entry("1/4", 10), Map.entry("1/5", 9),
+            Map.entry("2/2", 21), Map.entry("2/3", 18), Map.entry("2/4", 16), Map.entry("2/5", 15),
+            Map.entry("3/3", 23), Map.entry("3/4", 20), Map.entry("3/5", 19));
+
+    private String manaSources(JsonNode deck, boolean cmdr) {
+        Map<String, Integer> c = counts(deck);
+        Map<Character, Integer> sources = new LinkedHashMap<>();
+        for (var e : c.entrySet()) {
+            CardInfo.Info ci = CardInfo.of(e.getKey());
+            if (!ci.land() && !(cmdr && ci.manaSource())) continue;
+            for (char col : ci.produces().toCharArray()) sources.merge(col, e.getValue(), Integer::sum);
+        }
+        StringBuilder sb = new StringBuilder();
+        for (char col : "WUBRG".toCharArray()) {
+            int need = 0; String card = null, cost = null; int turn = 0;
+            for (var e : c.entrySet()) {
+                CardInfo.Info ci = CardInfo.of(e.getKey());
+                if (!ci.spell() || ci.cmc() == 0 || ci.cmc() > 5) continue;
+                if (!cmdr && e.getValue() < 2) continue; // one-ofs don't drive a 60-card mana base
+                int pips = Math.min(3, ci.pips(col));
+                if (pips == 0) continue;
+                Integer n = KARSTEN.get(pips + "/" + Math.max(pips, ci.cmc()));
+                if (n == null) continue;
+                if (cmdr) n = (int) Math.round(n * 1.55);
+                if (n > need) { need = n; card = ci.name(); cost = ci.cost(); turn = Math.max(pips, ci.cmc()); }
+            }
+            int have = sources.getOrDefault(col, 0);
+            if (card != null && have < need - 1) {
+                sb.append(String.format("- **Colour sources (%s):** casting %s (%s) on turn %d reliably takes about **%d %s sources** by Frank Karsten's mana-base maths; you have %d. "
+                        + "Expect to be stuck with it in hand more often than you'd like.\n", colourName(col), card, cost, turn, need, colourName(col).toLowerCase(Locale.ROOT), have));
+            }
+        }
+        return sb.toString();
+    }
+
+    private static String colourName(char c) {
+        return switch (c) { case 'W' -> "White"; case 'U' -> "Blue"; case 'B' -> "Black"; case 'R' -> "Red"; default -> "Green"; };
+    }
+
+    /** Compares the deck with World Championship / Pro Tour top-8 decks of the same style in the same format. */
+    private String proComparison(JsonNode g, JsonNode deck, boolean cmdr) {
+        if (cmdr || pro.isEmpty()) return "";
+        String format = g.path("format").asText();
+        Map<String, Integer> mine = counts(deck);
+        LocalLearner.Profile me = LocalLearner.analyse(mine, false);
+        List<LocalLearner.Profile> same = new ArrayList<>(); List<String> names = new ArrayList<>();
+        for (MetaDecks.MetaDeck m : pro) {
+            if (!m.format().equals(format)) continue;
+            LocalLearner.Profile p = LocalLearner.analyse(m.deck());
+            if (LocalLearner.base(p).equals(LocalLearner.base(me))) { same.add(p); names.add(m.deck().getName()); }
+        }
+        if (same.size() < 2) return "";
+        double lands = same.stream().mapToInt(LocalLearner.Profile::lands).average().orElse(0);
+        double cmc = same.stream().mapToDouble(LocalLearner.Profile::avgCmc).average().orElse(0);
+        double inter = same.stream().mapToInt(p -> p.removal() + p.counters()).average().orElse(0);
+        double crea = same.stream().mapToInt(LocalLearner.Profile::creatures).average().orElse(0);
+        StringBuilder sb = new StringBuilder();
+        sb.append(String.format("- **Compared with %d %s decks that made a World Championship / Pro Tour top 8 in %s** (e.g. %s): they average %.1f lands, mana value %.1f, %.0f creatures and %.0f removal/counters.",
+                same.size(), LocalLearner.base(me).toLowerCase(Locale.ROOT), format, names.get(0), lands, cmc, crea, inter));
+        List<String> diffs = new ArrayList<>();
+        if (Math.abs(me.lands() - lands) >= 2) diffs.add(String.format("you run %d lands (%s)", me.lands(), me.lands() > lands ? "more" : "fewer"));
+        if (Math.abs(me.avgCmc() - cmc) >= 0.4) diffs.add(String.format("your curve is %s (%.1f)", me.avgCmc() > cmc ? "higher" : "lower", me.avgCmc()));
+        if (me.removal() + me.counters() + 4 <= inter) diffs.add("you have noticeably less interaction (" + (me.removal() + me.counters()) + ")");
+        if (!diffs.isEmpty()) sb.append(" By comparison ").append(String.join(", ", diffs)).append(".");
+        return sb.append("\n").toString();
     }
 
     private static double rate(int[] p) { return p[0] == 0 ? 0 : (double) p[1] / p[0]; }

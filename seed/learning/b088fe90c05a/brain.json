@@ -1,0 +1,372 @@
+{
+ "key": "b088fe90c05a",
+ "name": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+ "archetype": "Ramp",
+ "decklist": [
+  "1 Go for the Throat",
+  "3 Atraxa, Grand Unifier",
+  "4 Jetmir's Garden",
+  "4 Topiary Stomper",
+  "4 Ziatora's Proving Ground",
+  "4 Leyline Binding",
+  "2 Courier's Briefcase",
+  "3 Swamp",
+  "3 Virtue of Persistence",
+  "4 Herd Migration",
+  "2 Up the Beanstalk",
+  "2 Mirrex",
+  "4 Spara's Headquarters",
+  "1 Boseiju, Who Endures",
+  "4 Invasion of Zendikar",
+  "4 Archangel of Wrath",
+  "1 Island",
+  "2 Plains",
+  "4 Sunfall",
+  "4 Forest",
+  "sideboard: 1 Obstinate Baloth",
+  "sideboard: 2 Anoint with Affliction",
+  "sideboard: 1 Elspeth's Smite",
+  "sideboard: 1 Chrome Host Seedshark",
+  "sideboard: 3 Disdainful Stroke",
+  "sideboard: 1 Destroy Evil",
+  "sideboard: 1 Up the Beanstalk",
+  "sideboard: 2 Duress",
+  "sideboard: 2 Knockout Blow",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-1-4204573796415",
+   "date": "2026-12-05T03:11:05.368638725Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4206224279543",
+   "date": "2026-12-05T03:11:07.018908115Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4208509931157",
+   "date": "2026-12-05T03:11:09.306629590Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4210795093658",
+   "date": "2026-12-05T03:11:11.589851461Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4212233136571",
+   "date": "2026-12-05T03:11:13.030498038Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4215316336792",
+   "date": "2026-12-05T03:11:16.111317218Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4218983352545",
+   "date": "2026-12-05T03:11:19.778167697Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4222567096874",
+   "date": "2026-12-05T03:11:23.363601665Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4227254848812",
+   "date": "2026-12-05T03:11:28.050046499Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4230265668074",
+   "date": "2026-12-05T03:11:31.060321625Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4232700350990",
+   "date": "2026-12-05T03:11:33.496379120Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4241400510839",
+   "date": "2026-12-05T03:11:42.195150402Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4243086574204",
+   "date": "2026-12-05T03:11:43.881334897Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4244834797612",
+   "date": "2026-12-05T03:11:45.629520580Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4248064243554",
+   "date": "2026-12-05T03:11:48.858999498Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4252796720204",
+   "date": "2026-12-05T03:11:53.592095862Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4258118710825",
+   "date": "2026-12-05T03:11:58.913879368Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4260385607615",
+   "date": "2026-12-05T03:12:01.180397194Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4262766735304",
+   "date": "2026-12-05T03:12:03.562915850Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4264686500318",
+   "date": "2026-12-05T03:12:05.481525976Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Ramp deck (detected from the list: 11 creatures, 12 removal, 0 counterspells, average mana value 4.8).",
+   "created": "2026-12-05T03:11:05.378671044Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "34",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 20 → 34. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:13.034143469Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "55",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 34 → 55. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:28.106132010Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "34",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "25"
+   },
+   "rationale": "v2 went 4-1. Building on v2 (best so far, 80% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 25. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:45.635642961Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "34",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false"
+   },
+   "rationale": "v2 went 5-1. Building on v2 (best so far, 83% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:12:03.573538211Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Archangel of Wrath": [
+   12,
+   9
+  ],
+  "Invasion of Zendikar": [
+   10,
+   7
+  ],
+  "Topiary Stomper": [
+   11,
+   7
+  ],
+  "Sunfall": [
+   3,
+   2
+  ],
+  "Up the Beanstalk": [
+   8,
+   5
+  ],
+  "Leyline Binding": [
+   13,
+   7
+  ],
+  "Courier's Briefcase": [
+   9,
+   5
+  ],
+  "Herd Migration": [
+   6,
+   6
+  ],
+  "Go for the Throat": [
+   3,
+   2
+  ],
+  "Virtue of Persistence": [
+   8,
+   2
+  ],
+  "Atraxa, Grand Unifier": [
+   6,
+   4
+  ]
+ },
+ "threats": {
+  "Monastery Swiftspear": 40,
+  "Slickshot Show-Off": 5,
+  "Manifold Mouse": 42,
+  "Hired Claw": 26,
+  "Heartfire Hero": 6,
+  "The Goose Mother": 6,
+  "Emberheart Challenger": 46,
+  "Screaming Nemesis": 6,
+  "Restless Anchorage": 4,
+  "Spyglass Siren": 12,
+  "Faerie Mastermind": 26,
+  "Restless Reef": 40,
+  "Deep-Cavern Bat": 13,
+  "Kaito, Bane of Nightmares": 6,
+  "Sheoldred, the Apocalypse": 18,
+  "Phyrexian Mite Token": 1,
+  "Honest Rutstein": 6,
+  "Inti, Seneschal of the Sun": 4,
+  "Slogurk, the Overslime": 3,
+  "Caustic Bronco": 8,
+  "Raffine, Scheming Seer": 22,
+  "Samurai Token": 14,
+  "Dennick, Pious Apparition": 20,
+  "Restless Cottage": 12,
+  "Demon Token": 24,
+  "Fish Token": 2,
+  "Dennick, Pious Apprentice": 4,
+  "Preacher of the Schism": 2,
+  "Bloodletter of Aclazotz": 8,
+  "Unstoppable Slasher": 4
+ },
+ "builtinStarted": true
+}

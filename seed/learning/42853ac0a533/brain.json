@@ -1,0 +1,366 @@
+{
+ "key": "42853ac0a533",
+ "name": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Awaken the Honored Dead",
+  "4 Bitter Triumph",
+  "2 Harvester of Misery",
+  "1 Cavern of Souls",
+  "1 Undercity Sewers",
+  "4 Broodspinner",
+  "3 Analyze the Pollen",
+  "3 Watery Grave",
+  "2 Underground Mortuary",
+  "1 Hedge Maze",
+  "4 Breeding Pool",
+  "1 Swamp",
+  "4 Overlord of the Balemurk",
+  "3 Blooming Marsh",
+  "1 Multiversal Passage",
+  "4 Superior Spider-Man",
+  "3 Ardyn, the Usurper",
+  "1 Terror of the Peaks",
+  "4 Oblivious Bookworm",
+  "3 Wastewood Verge",
+  "4 Bringer of the Last Gift",
+  "2 Willowrush Verge",
+  "1 Island",
+  "sideboard: 1 Cavern of Souls",
+  "sideboard: 2 Soul-Guide Lantern",
+  "sideboard: 4 Intimidation Tactics",
+  "sideboard: 1 Webstrike Elite",
+  "sideboard: 2 Glarb, Calamity's Augur",
+  "sideboard: 3 Deep-Cavern Bat",
+  "sideboard: 1 Disruptive Stormbrood",
+  "sideboard: 1 Urgent Necropsy"
+ ],
+ "games": [
+  {
+   "id": "train-2-4783791811386",
+   "date": "2026-12-05T03:20:44.586448198Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4785144336313",
+   "date": "2026-12-05T03:20:45.938956156Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4786383829034",
+   "date": "2026-12-05T03:20:47.178492816Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4788156175305",
+   "date": "2026-12-05T03:20:48.950817350Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4789384227798",
+   "date": "2026-12-05T03:20:50.181923076Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4790948236459",
+   "date": "2026-12-05T03:20:51.742852985Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4793444222779",
+   "date": "2026-12-05T03:20:54.238926668Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4794693875927",
+   "date": "2026-12-05T03:20:55.488538440Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4801167247570",
+   "date": "2026-12-05T03:21:01.962393566Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4804264247645",
+   "date": "2026-12-05T03:21:05.058844396Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4806352636713",
+   "date": "2026-12-05T03:21:07.147338567Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4808879287537",
+   "date": "2026-12-05T03:21:09.673956663Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4813532280461",
+   "date": "2026-12-05T03:21:14.327207646Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4818486555435",
+   "date": "2026-12-05T03:21:19.281282074Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4821159533333",
+   "date": "2026-12-05T03:21:21.954319847Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4825658412279",
+   "date": "2026-12-05T03:21:26.453166665Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4829267834763",
+   "date": "2026-12-05T03:21:30.062512354Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4831035165412",
+   "date": "2026-12-05T03:21:31.830072668Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4834198571892",
+   "date": "2026-12-05T03:21:34.993253996Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4835816174910",
+   "date": "2026-12-05T03:21:36.610902707Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 26 creatures, 10 removal, 0 counterspells, average mana value 3.9).",
+   "created": "2026-12-05T03:20:44.590351725Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "54"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: AI_IN_DANGER_THRESHOLD 4 → 3, CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 54. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:50.190831492Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "54",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "12"
+   },
+   "rationale": "v2 went 2-2. Building on v2 (best so far, 50% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false, MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 12. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:21:01.969852794Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "54",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "12"
+   },
+   "rationale": "v3 went 4-0. Building on v3 (best so far, 100% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:21:14.342030123Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "54",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "36"
+   },
+   "rationale": "v4 went 4-0. Building on v4 (best so far, 100% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 12 → 36. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:21:30.066062861Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Broodspinner": [
+   9,
+   8
+  ],
+  "Superior Spider-Man": [
+   17,
+   12
+  ],
+  "Bitter Triumph": [
+   14,
+   8
+  ],
+  "Oblivious Bookworm": [
+   12,
+   8
+  ],
+  "Analyze the Pollen": [
+   12,
+   8
+  ],
+  "Overlord of the Balemurk": [
+   12,
+   9
+  ],
+  "Awaken the Honored Dead": [
+   7,
+   6
+  ],
+  "Harvester of Misery": [
+   2,
+   1
+  ],
+  "Bringer of the Last Gift": [
+   1,
+   0
+  ],
+  "Ardyn, the Usurper": [
+   2,
+   2
+  ]
+ },
+ "threats": {
+  "Treefolk Token": 12,
+  "Forest": 26,
+  "Badgermole Cub": 32,
+  "Icetill Explorer": 4,
+  "Botanical Sanctum": 9,
+  "Otter Token": 74,
+  "Sazh's Chocobo": 26,
+  "Heartfire Hero": 31,
+  "Screaming Nemesis": 18,
+  "Manifold Mouse": 4,
+  "Magebane Lizard": 2,
+  "Hired Claw": 19,
+  "Thundertrap Trainer": 2,
+  "Monastery Swiftspear": 4,
+  "Emberheart Challenger": 4,
+  "Gran-Gran": 6,
+  "Momo, Friendly Flier": 1,
+  "Flamebraider": 2,
+  "Llanowar Elves": 3,
+  "Doc Aurlock, Grizzled Genius": 4,
+  "Valley Floodcaller": 8,
+  "Rat Token": 14
+ },
+ "builtinStarted": true
+}

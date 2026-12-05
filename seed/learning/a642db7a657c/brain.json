@@ -1,0 +1,346 @@
+{
+ "key": "a642db7a657c",
+ "name": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+ "archetype": "Aggro",
+ "decklist": [
+  "1 Cavern of Souls",
+  "4 Sazh's Chocobo",
+  "4 Earthbender Ascension",
+  "3 Mightform Harmonizer",
+  "4 Esper Origins",
+  "4 Llanowar Elves",
+  "1 Dragon Sniper",
+  "4 Meltstrider's Resolve",
+  "4 Icetill Explorer",
+  "4 Escape Tunnel",
+  "4 Badgermole Cub",
+  "4 Ba Sing Se",
+  "4 Fabled Passage",
+  "2 Edge Rover",
+  "13 Forest",
+  "sideboard: 1 Cavern of Souls",
+  "sideboard: 3 Soul-Guide Lantern",
+  "sideboard: 1 Mightform Harmonizer",
+  "sideboard: 2 Royal Treatment",
+  "sideboard: 2 Sapling Nursery",
+  "sideboard: 4 Mossborn Hydra",
+  "sideboard: 2 Pawpatch Formation"
+ ],
+ "games": [
+  {
+   "id": "train-1-5054293700892",
+   "date": "2026-12-05T03:25:15.088383588Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5059928341806",
+   "date": "2026-12-05T03:25:20.723270748Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5064082611013",
+   "date": "2026-12-05T03:25:24.877287627Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5066781756551",
+   "date": "2026-12-05T03:25:27.576478892Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5068408192185",
+   "date": "2026-12-05T03:25:29.202920837Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5075260176888",
+   "date": "2026-12-05T03:25:36.055182458Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5090628186145",
+   "date": "2026-12-05T03:25:51.423057313Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5092686029017",
+   "date": "2026-12-05T03:25:53.480942993Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5095168275470",
+   "date": "2026-12-05T03:25:55.962996003Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5097101121243",
+   "date": "2026-12-05T03:25:57.896024011Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5100839955643",
+   "date": "2026-12-05T03:26:01.634902574Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5105312287585",
+   "date": "2026-12-05T03:26:06.107191629Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5110172479923",
+   "date": "2026-12-05T03:26:10.967173191Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5112064312290",
+   "date": "2026-12-05T03:26:12.858942269Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5113725192140",
+   "date": "2026-12-05T03:26:14.519825991Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5114959688529",
+   "date": "2026-12-05T03:26:15.754414338Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5116534487874",
+   "date": "2026-12-05T03:26:17.329208757Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5118764282458",
+   "date": "2026-12-05T03:26:19.558968591Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5120999837388",
+   "date": "2026-12-05T03:26:21.794540885Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5123100257929",
+   "date": "2026-12-05T03:26:23.894957065Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 22 creatures, 0 removal, 0 counterspells, average mana value 2.1).",
+   "created": "2026-12-05T03:25:15.091579135Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: PLAY_AGGRO true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:25:29.208174553Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "49",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "40"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 40, CHANCE_TO_ATTACK_INTO_TRADE 70 → 49. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:25:55.970011438Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "55"
+   },
+   "rationale": "v2 went 3-2. Building on v2 (best so far, 60% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 55. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:12.863472981Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "62",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "55"
+   },
+   "rationale": "v4 went 3-1. Building on v4 (best so far, 75% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 40 → 62, AI_IN_DANGER_THRESHOLD 3 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:19.563948239Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Mightform Harmonizer": [
+   10,
+   4
+  ],
+  "Badgermole Cub": [
+   12,
+   8
+  ],
+  "Edge Rover": [
+   12,
+   8
+  ],
+  "Esper Origins": [
+   14,
+   9
+  ],
+  "Llanowar Elves": [
+   13,
+   8
+  ],
+  "Icetill Explorer": [
+   5,
+   3
+  ],
+  "Dragon Sniper": [
+   2,
+   2
+  ],
+  "Earthbender Ascension": [
+   11,
+   8
+  ],
+  "Sazh's Chocobo": [
+   9,
+   5
+  ]
+ },
+ "threats": {
+  "The Wondrous Wasp": 20,
+  "Sage of the Skies": 36,
+  "Momo, Friendly Flier": 14,
+  "Starfield Shepherd": 18,
+  "Superior Spider-Man": 16,
+  "Doomsday Excruciator": 12,
+  "Thundertrap Trainer": 9,
+  "Otter Token": 10,
+  "Captain James T. Kirk": 12,
+  "Officer Token": 2,
+  "Drake Hatcher": 6,
+  "Drake Token": 6,
+  "Overlord of the Balemurk": 20,
+  "Treefolk Token": 6,
+  "Gran-Gran": 10,
+  "Island": 32,
+  "Summon: Esper Maduin": 8,
+  "Monk Token": 2
+ },
+ "builtinStarted": true
+}

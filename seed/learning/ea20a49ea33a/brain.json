@@ -1,0 +1,367 @@
+{
+ "key": "ea20a49ea33a",
+ "name": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+ "archetype": "Aggro",
+ "decklist": [
+  "1 Noble Hierarch",
+  "1 Lush Portico",
+  "1 Hedge Maze",
+  "2 Bristly Bill, Spine Sower",
+  "1 Otawara, Soaring City",
+  "2 The One Ring",
+  "1 Breeding Pool",
+  "4 Chord of Calling",
+  "4 Misty Rainforest",
+  "2 Wall of Roots",
+  "4 Nadu, Winged Wisdom",
+  "1 Endurance",
+  "1 Sylvan Safekeeper",
+  "2 Forest",
+  "2 Summoner's Pact",
+  "1 Waterlogged Grove",
+  "1 Temple Garden",
+  "4 Delighted Halfling",
+  "1 Shifting Woodland",
+  "2 Haywire Mite",
+  "1 Dryad Arbor",
+  "1 Yavimaya, Cradle of Growth",
+  "1 Outrider en-Kor",
+  "2 Boseiju, Who Endures",
+  "4 Urza's Saga",
+  "4 Springheart Nantuko",
+  "4 Windswept Heath",
+  "4 Shuko",
+  "1 Hallowed Fountain",
+  "sideboard: 1 Burrenton Forge-Tender",
+  "sideboard: 1 Dismember",
+  "sideboard: 2 Teferi, Time Raveler",
+  "sideboard: 2 Damping Sphere",
+  "sideboard: 2 Veil of Summer",
+  "sideboard: 1 Vexing Bauble",
+  "sideboard: 2 Suncleanser",
+  "sideboard: 1 Volatile Stormdrake",
+  "sideboard: 1 Force of Vigor",
+  "sideboard: 1 Drannith Magistrate",
+  "sideboard: 1 Shadowspear"
+ ],
+ "games": [
+  {
+   "id": "train-2-3607638206389",
+   "date": "2026-12-05T03:01:08.433103058Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3609363264942",
+   "date": "2026-12-05T03:01:10.158273190Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3611070046388",
+   "date": "2026-12-05T03:01:11.865190729Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3614387006727",
+   "date": "2026-12-05T03:01:15.181954771Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3617476676030",
+   "date": "2026-12-05T03:01:18.271823710Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3620629319461",
+   "date": "2026-12-05T03:01:21.424446807Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3623148284086",
+   "date": "2026-12-05T03:01:23.943464010Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3626376758133",
+   "date": "2026-12-05T03:01:27.171662226Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3629039458046",
+   "date": "2026-12-05T03:01:29.836075733Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3635674555640",
+   "date": "2026-12-05T03:01:36.469578529Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3637982497745",
+   "date": "2026-12-05T03:01:38.777495019Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3640628414689",
+   "date": "2026-12-05T03:01:41.423787870Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3643680406003",
+   "date": "2026-12-05T03:01:44.475346494Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3645549321825",
+   "date": "2026-12-05T03:01:46.344231524Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3648077264906",
+   "date": "2026-12-05T03:01:48.873012759Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3652104605927",
+   "date": "2026-12-05T03:01:52.899535258Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3655604307657",
+   "date": "2026-12-05T03:01:56.399383981Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3660250230423",
+   "date": "2026-12-05T03:02:01.045140508Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3662135498413",
+   "date": "2026-12-05T03:02:02.930437703Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3664696265846",
+   "date": "2026-12-05T03:02:05.491203897Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 22 creatures, 0 removal, 0 counterspells, average mana value 1.9).",
+   "created": "2026-12-05T03:01:08.461288231Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "15"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 15. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:01:18.282362869Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "15",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 2-2. Building on v2 (best so far, 50% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:01:29.842689470Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "31",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v3 went 2-2. Building on v3 (best so far, 50% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 15 → 31. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:01:44.479271444Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "95",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "21",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v4 went 4-0. Building on v4 (best so far, 100% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 70 → 95, CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 31 → 21. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:01:56.403199551Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Bristly Bill, Spine Sower": [
+   10,
+   7
+  ],
+  "Nadu, Winged Wisdom": [
+   10,
+   5
+  ],
+  "Shuko": [
+   14,
+   8
+  ],
+  "Endurance": [
+   4,
+   1
+  ],
+  "Springheart Nantuko": [
+   13,
+   9
+  ],
+  "Haywire Mite": [
+   8,
+   5
+  ],
+  "Chord of Calling": [
+   11,
+   5
+  ],
+  "Noble Hierarch": [
+   6,
+   4
+  ],
+  "Delighted Halfling": [
+   13,
+   8
+  ],
+  "Wall of Roots": [
+   4,
+   1
+  ]
+ },
+ "threats": {
+  "Rhino Token": 96,
+  "Orcish Bowmasters": 7,
+  "Orc Army Token": 5,
+  "Goblin Shaman Token": 12,
+  "Fury": 12,
+  "Cityscape Leveler": 48,
+  "Arboreal Grazer": 4,
+  "Insect Token": 12,
+  "Wurmcoil Engine": 36,
+  "Plant Token": 1,
+  "Construct Token": 3,
+  "Primeval Titan": 24,
+  "Sheoldred, the Apocalypse": 4
+ },
+ "builtinStarted": true
+}

@@ -1,0 +1,391 @@
+{
+ "key": "2a8e8fb98c6f",
+ "name": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+ "archetype": "Aggro",
+ "decklist": [
+  "1 Bitter Triumph",
+  "3 Go for the Throat",
+  "2 Ertai Resurrected",
+  "4 Restless Reef",
+  "2 Three Steps Ahead",
+  "4 Gloomlake Verge",
+  "4 Darkslick Shores",
+  "4 Faerie Mastermind",
+  "3 Cut Down",
+  "4 Deep-Cavern Bat",
+  "2 Phantom Interference",
+  "5 Swamp",
+  "2 Kaito, Bane of Nightmares",
+  "2 Gix, Yawgmoth Praetor",
+  "3 Underground River",
+  "2 Mirrex",
+  "1 Enduring Curiosity",
+  "3 Preacher of the Schism",
+  "3 Island",
+  "2 Sheoldred, the Apocalypse",
+  "4 Spyglass Siren",
+  "sideboard: 2 Withering Torment",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 2 Anoint with Affliction",
+  "sideboard: 2 Malicious Eclipse",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 1 Gix's Command",
+  "sideboard: 1 Cut Down",
+  "sideboard: 2 Tishana's Tidebinder",
+  "sideboard: 1 Aclazotz, Deepest Betrayal",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-0-4251744576377",
+   "date": "2026-12-05T03:11:52.539390336Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4254227186409",
+   "date": "2026-12-05T03:11:55.022325062Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4260768270195",
+   "date": "2026-12-05T03:12:01.563308807Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4263756259396",
+   "date": "2026-12-05T03:12:04.551305143Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4266479757636",
+   "date": "2026-12-05T03:12:07.274767246Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4268498944770",
+   "date": "2026-12-05T03:12:09.295610505Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4270248300070",
+   "date": "2026-12-05T03:12:11.042956961Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4273572491039",
+   "date": "2026-12-05T03:12:14.367336039Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4275752290975",
+   "date": "2026-12-05T03:12:16.546928768Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4277575186107",
+   "date": "2026-12-05T03:12:18.369829567Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4280496222574",
+   "date": "2026-12-05T03:12:21.290980969Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4283249995648",
+   "date": "2026-12-05T03:12:24.044751039Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4285272282539",
+   "date": "2026-12-05T03:12:26.067179219Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4287412241459",
+   "date": "2026-12-05T03:12:28.207049094Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4289204662191",
+   "date": "2026-12-05T03:12:29.999298410Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4291688255407",
+   "date": "2026-12-05T03:12:32.486654825Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4293357707352",
+   "date": "2026-12-05T03:12:34.152317780Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4299408167270",
+   "date": "2026-12-05T03:12:40.203029201Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4302413782991",
+   "date": "2026-12-05T03:12:43.211051292Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4304652449320",
+   "date": "2026-12-05T03:12:45.447217889Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Emberheart Challenger;Monastery Swiftspear"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 22 creatures, 4 removal, 6 counterspells, average mana value 2.2).",
+   "created": "2026-12-05T03:11:52.552408343Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Horned Loch-Whale;Emberheart Challenger;Samurai Token;Phyrexian Mite Token",
+    "CHANCE_TO_COUNTER_CMC_1": "61"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 61. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:12:07.278853049Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "56",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Horned Loch-Whale;Slickshot Show-Off;Monastery Swiftspear;Emberheart Challenger",
+    "CHANCE_TO_COUNTER_CMC_1": "61"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: AI_IN_DANGER_THRESHOLD 3 → 4, CHANCE_TO_ATTACK_INTO_TRADE 70 → 56. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:12:16.552723644Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Horned Loch-Whale;Monastery Swiftspear;Beast Token;Phyrexian Token"
+   },
+   "rationale": "Tuning v3 won 2 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:12:26.082074557Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Horned Loch-Whale;Monastery Swiftspear;Screaming Nemesis;Emberheart Challenger",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "6",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false"
+   },
+   "rationale": "v4 went 3-1. Building on v4 (best so far, 75% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 6, ALWAYS_COUNTER_REMOVAL_SPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:12:34.158326204Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Go for the Throat": [
+   13,
+   6
+  ],
+  "Spyglass Siren": [
+   18,
+   12
+  ],
+  "Bitter Triumph": [
+   5,
+   4
+  ],
+  "Gix, Yawgmoth Praetor": [
+   10,
+   6
+  ],
+  "Ertai Resurrected": [
+   11,
+   9
+  ],
+  "Deep-Cavern Bat": [
+   16,
+   9
+  ],
+  "Cut Down": [
+   11,
+   6
+  ],
+  "Kaito, Bane of Nightmares": [
+   3,
+   2
+  ],
+  "Enduring Curiosity": [
+   1,
+   0
+  ],
+  "Sheoldred, the Apocalypse": [
+   8,
+   4
+  ],
+  "Preacher of the Schism": [
+   7,
+   4
+  ],
+  "Three Steps Ahead": [
+   5,
+   2
+  ],
+  "Faerie Mastermind": [
+   8,
+   6
+  ],
+  "Phantom Interference": [
+   2,
+   1
+  ]
+ },
+ "threats": {
+  "Monastery Swiftspear": 36,
+  "Emberheart Challenger": 39,
+  "Hired Claw": 15,
+  "Screaming Nemesis": 36,
+  "Phyrexian Token": 28,
+  "Samurai Token": 22,
+  "Phyrexian Mite Token": 18,
+  "Horned Loch-Whale": 40,
+  "Nissa, Resurgent Animist": 6,
+  "Unstoppable Slasher": 2,
+  "Slickshot Show-Off": 28,
+  "Questing Druid": 2,
+  "Duelist of the Mind": 14,
+  "Restless Anchorage": 2,
+  "Insect Token": 26,
+  "Manifold Mouse": 26,
+  "Pawpatch Recruit": 20,
+  "Overlord of the Mistmoors": 24,
+  "Beast Token": 30,
+  "Heartfire Hero": 1,
+  "Glissa Sunslayer": 3,
+  "Restless Cottage": 4,
+  "Lumbering Worldwagon": 24,
+  "Overlord of the Hauntwoods": 12,
+  "Zur, Eternal Schemer": 2,
+  "Thalia, Guardian of Thraben": 8,
+  "Rona, Tolarian Obliterator": 12,
+  "Raffine, Scheming Seer": 2
+ },
+ "builtinStarted": true
+}

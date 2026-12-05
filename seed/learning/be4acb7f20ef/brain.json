@@ -1,0 +1,387 @@
+{
+ "key": "be4acb7f20ef",
+ "name": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Go for the Throat",
+  "3 Faerie Mastermind",
+  "3 Cut Down",
+  "1 Otawara, Soaring City",
+  "4 Deep-Cavern Bat",
+  "2 Shattered Sanctum",
+  "1 Takenuma, Abandoned Mire",
+  "1 Eiganjo, Seat of the Empire",
+  "2 Underground River",
+  "3 Deserted Beach",
+  "2 The Wandering Emperor",
+  "2 Caves of Koilos",
+  "1 Island",
+  "1 Aclazotz, Deepest Betrayal",
+  "3 Concealed Courtyard",
+  "4 Darkslick Shores",
+  "3 Dennick, Pious Apprentice",
+  "3 Virtue of Loyalty",
+  "1 Raffine's Tower",
+  "4 Restless Anchorage",
+  "3 No More Lies",
+  "4 Raffine, Scheming Seer",
+  "4 Wedding Announcement",
+  "1 Plains",
+  "sideboard: 1 Destroy Evil",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 1 Long Goodbye",
+  "sideboard: 1 The Wandering Emperor",
+  "sideboard: 1 Loran of the Third Path",
+  "sideboard: 1 Cut Down",
+  "sideboard: 1 Aclazotz, Deepest Betrayal",
+  "sideboard: 3 Tishana's Tidebinder",
+  "sideboard: 3 Pest Control",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-3-4077532214527",
+   "date": "2026-12-05T03:08:58.326850719Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4079996698073",
+   "date": "2026-12-05T03:09:00.791540848Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4082144222675",
+   "date": "2026-12-05T03:09:02.938949207Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4083685399558",
+   "date": "2026-12-05T03:09:04.480089718Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4085384396222",
+   "date": "2026-12-05T03:09:06.179099720Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4089979048018",
+   "date": "2026-12-05T03:09:10.773811064Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4093284289650",
+   "date": "2026-12-05T03:09:14.078930675Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4096700268847",
+   "date": "2026-12-05T03:09:17.495095084Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4100890296401",
+   "date": "2026-12-05T03:09:21.685227021Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4104956325623",
+   "date": "2026-12-05T03:09:25.750990312Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4109605434833",
+   "date": "2026-12-05T03:09:30.400232267Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4112651345320",
+   "date": "2026-12-05T03:09:33.474396207Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4115316265191",
+   "date": "2026-12-05T03:09:36.110978707Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4118648438846",
+   "date": "2026-12-05T03:09:39.443209439Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4121305650194",
+   "date": "2026-12-05T03:09:42.100426560Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4126056985794",
+   "date": "2026-12-05T03:09:46.853694197Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4128214600259",
+   "date": "2026-12-05T03:09:49.009327882Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4130544308158",
+   "date": "2026-12-05T03:09:51.338978261Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4133009967332",
+   "date": "2026-12-05T03:09:53.804648615Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4136216231355",
+   "date": "2026-12-05T03:09:57.011020812Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Overlord of the Mistmoors;Lumbering Worldwagon;Overlord of the Hauntwoods"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 15 creatures, 3 removal, 3 counterspells, average mana value 2.6).",
+   "created": "2026-12-05T03:08:58.334475036Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beast Token;Overlord of the Mistmoors;Screaming Nemesis;Lumbering Worldwagon",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "21"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 30 → 20, CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 21. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:06.182328974Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "44",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Overlord of the Mistmoors;Beast Token;Screaming Nemesis;Lumbering Worldwagon",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "21"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 20 → 44. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:21.694954477Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Phyrexian Horror Token;Overlord of the Mistmoors;Beast Token;Rona, Tolarian Obliterator",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "21"
+   },
+   "rationale": "Tuning v3 won 1 of 4 games, clearly worse than v2 (75%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:09:36.116994154Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Phyrexian Horror Token;Overlord of the Mistmoors;Beast Token;Rona, Tolarian Obliterator",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "21",
+    "CHANCE_TO_COUNTER_CMC_1": "62"
+   },
+   "rationale": "v4 went 3-1. Building on v4 (best so far, 75% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 62. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:49.018865065Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Dennick, Pious Apprentice": [
+   11,
+   7
+  ],
+  "Go for the Throat": [
+   17,
+   10
+  ],
+  "The Wandering Emperor": [
+   9,
+   7
+  ],
+  "Virtue of Loyalty": [
+   6,
+   3
+  ],
+  "Deep-Cavern Bat": [
+   13,
+   8
+  ],
+  "Raffine, Scheming Seer": [
+   10,
+   5
+  ],
+  "Cut Down": [
+   9,
+   7
+  ],
+  "No More Lies": [
+   6,
+   4
+  ],
+  "Wedding Announcement": [
+   12,
+   6
+  ],
+  "Faerie Mastermind": [
+   13,
+   8
+  ],
+  "Aclazotz, Deepest Betrayal": [
+   5,
+   2
+  ]
+ },
+ "threats": {
+  "Overlord of the Mistmoors": 48,
+  "Beast Token": 66,
+  "Lumbering Worldwagon": 26,
+  "Overlord of the Hauntwoods": 30,
+  "Monastery Swiftspear": 14,
+  "Heartfire Hero": 1,
+  "Unstoppable Slasher": 16,
+  "Screaming Nemesis": 30,
+  "Soulstone Sanctuary": 6,
+  "Cacophony Scamp": 4,
+  "Slickshot Show-Off": 2,
+  "Emberheart Challenger": 2,
+  "Spyglass Siren": 2,
+  "Kaito, Bane of Nightmares": 9,
+  "Preacher of the Schism": 2,
+  "Insect Token": 12,
+  "Phyrexian Token": 32,
+  "Restless Cottage": 24,
+  "Glissa Sunslayer": 12,
+  "Titania, Voice of Gaea": 3,
+  "Honest Rutstein": 3,
+  "Slogurk, the Overslime": 3,
+  "Inti, Seneschal of the Sun": 2,
+  "Rona, Tolarian Obliterator": 35,
+  "Lord Skitter, Sewer King": 18,
+  "Thalia, Guardian of Thraben": 10,
+  "Rat Token": 10,
+  "Rona, Herald of Invasion": 2,
+  "Phyrexian Horror Token": 50,
+  "Samurai Token": 4,
+  "Lunarch Veteran": 6,
+  "Knight-Errant of Eos": 18,
+  "Human Token": 28,
+  "Luminous Phantom": 4,
+  "Resolute Reinforcements": 6,
+  "Soldier Token": 6,
+  "Cenote Scout": 1
+ },
+ "builtinStarted": true
+}

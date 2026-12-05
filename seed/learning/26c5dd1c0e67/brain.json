@@ -1,0 +1,347 @@
+{
+ "key": "26c5dd1c0e67",
+ "name": "Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)",
+ "archetype": "Aggro",
+ "decklist": [
+  "1 Guiding Hydra",
+  "4 Ouroboroid",
+  "4 Michelangelo, Weirdness to 11",
+  "4 Temple Garden",
+  "4 Practiced Offense",
+  "3 Starting Town",
+  "2 Seam Rip",
+  "2 Brightglass Gearhulk",
+  "4 Llanowar Elves",
+  "2 Meltstrider's Resolve",
+  "4 Pawpatch Recruit",
+  "2 Abandoned Air Temple",
+  "4 Gene Pollinator",
+  "2 Multiversal Passage",
+  "4 Bejeweled Warg",
+  "2 Surrak, Elusive Hunter",
+  "2 Plains",
+  "4 Hushwood Verge",
+  "6 Forest",
+  "sideboard: 2 Clarion Conqueror",
+  "sideboard: 2 Leatherhead, Swamp Stalker",
+  "sideboard: 1 Skateboard",
+  "sideboard: 1 Erode",
+  "sideboard: 2 Sheltered by Ghosts",
+  "sideboard: 1 Brightglass Gearhulk",
+  "sideboard: 4 Doorkeeper Thrull",
+  "sideboard: 1 Arachne, Psionic Weaver",
+  "sideboard: 1 Surrak, Elusive Hunter"
+ ],
+ "games": [
+  {
+   "id": "train-1-5124357704992",
+   "date": "2026-12-05T03:26:25.152427737Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5125951922337",
+   "date": "2026-12-05T03:26:26.746733515Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5127404171793",
+   "date": "2026-12-05T03:26:28.198791442Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5128650634943",
+   "date": "2026-12-05T03:26:29.445256070Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5130305751450",
+   "date": "2026-12-05T03:26:31.101999812Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5131888579416",
+   "date": "2026-12-05T03:26:32.683168323Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5134570806670",
+   "date": "2026-12-05T03:26:35.365452302Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5135954106046",
+   "date": "2026-12-05T03:26:36.748907803Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5137301180052",
+   "date": "2026-12-05T03:26:38.095961975Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5138796224342",
+   "date": "2026-12-05T03:26:39.591000430Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5140024279743",
+   "date": "2026-12-05T03:26:40.818784873Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5140916261238",
+   "date": "2026-12-05T03:26:41.710903115Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5142211889554",
+   "date": "2026-12-05T03:26:43.006917826Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5143736178521",
+   "date": "2026-12-05T03:26:44.530985212Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5144882224718",
+   "date": "2026-12-05T03:26:45.676870610Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5146712220218",
+   "date": "2026-12-05T03:26:47.506917796Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5147544746830",
+   "date": "2026-12-05T03:26:48.339437424Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5148867163888",
+   "date": "2026-12-05T03:26:49.661719922Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5150092239922",
+   "date": "2026-12-05T03:26:50.886924970Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-5151145287601",
+   "date": "2026-12-05T03:26:51.940096033Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 29 creatures, 2 removal, 0 counterspells, average mana value 2.0).",
+   "created": "2026-12-05T03:26:25.156152869Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: PLAY_AGGRO true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:31.104875060Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 5-0. Building on v1 (best so far, 100% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:39.598571423Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "23"
+   },
+   "rationale": "v1 went 6-0. Building on v1 (best so far, 100% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 0 → 23. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:45.679727655Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "23"
+   },
+   "rationale": "v4 went 4-0. Building on v4 (best so far, 100% wins), trying: AI_IN_DANGER_THRESHOLD 3 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:50.894044958Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Surrak, Elusive Hunter": [
+   8,
+   7
+  ],
+  "Michelangelo, Weirdness to 11": [
+   10,
+   9
+  ],
+  "Gene Pollinator": [
+   16,
+   14
+  ],
+  "Pawpatch Recruit": [
+   16,
+   14
+  ],
+  "Brightglass Gearhulk": [
+   10,
+   9
+  ],
+  "Bejeweled Warg": [
+   8,
+   7
+  ],
+  "Llanowar Elves": [
+   11,
+   11
+  ],
+  "Seam Rip": [
+   2,
+   2
+  ],
+  "Guiding Hydra": [
+   3,
+   2
+  ],
+  "Ouroboroid": [
+   7,
+   7
+  ]
+ },
+ "threats": {
+  "Dyadrine, Synthesis Amalgam": 10,
+  "Sazh's Chocobo": 28,
+  "Treefolk Token": 12,
+  "Badgermole Cub": 4,
+  "Steamcore Scholar": 2,
+  "Keen-Eyed Curator": 24,
+  "Mossborn Hydra": 22,
+  "Great Hall of the Biblioplex": 5,
+  "Superior Spider-Man": 7
+ },
+ "builtinStarted": true
+}

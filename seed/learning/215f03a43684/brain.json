@@ -1,0 +1,364 @@
+{
+ "key": "215f03a43684",
+ "name": "Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)",
+ "archetype": "Aggro",
+ "decklist": [
+  "3 Undying Malice",
+  "2 Marsh Flats",
+  "2 Terminate",
+  "4 Fury",
+  "2 Bloodstained Mire",
+  "4 Fable of the Mirror-Breaker",
+  "3 Polluted Delta",
+  "3 Feign Death",
+  "4 Dauthi Voidwalker",
+  "4 Orcish Bowmasters",
+  "1 Kroxa, Titan of Death's Hunger",
+  "4 Thoughtseize",
+  "1 Takenuma, Abandoned Mire",
+  "3 Swamp",
+  "4 Ragavan, Nimble Pilferer",
+  "2 Verdant Catacombs",
+  "4 Blood Crypt",
+  "4 Grief",
+  "2 Fatal Push",
+  "1 Blood Moon",
+  "3 Blackcleave Cliffs",
+  "sideboard: 2 Lightning Bolt",
+  "sideboard: 1 Kroxa, Titan of Death's Hunger",
+  "sideboard: 1 Pithing Needle",
+  "sideboard: 2 Engineered Explosives",
+  "sideboard: 1 Nihil Spellbomb",
+  "sideboard: 3 Chalice of the Void",
+  "sideboard: 1 Terminate",
+  "sideboard: 2 Blood Moon",
+  "sideboard: 2 Sheoldred, the Apocalypse"
+ ],
+ "games": [
+  {
+   "id": "train-0-3436581858860",
+   "date": "2026-12-05T02:58:17.376603753Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3438216524524",
+   "date": "2026-12-05T02:58:19.011458449Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3446196385923",
+   "date": "2026-12-05T02:58:26.991400432Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3449661772589",
+   "date": "2026-12-05T02:58:30.456790981Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3452569302876",
+   "date": "2026-12-05T02:58:33.364416093Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3454492433839",
+   "date": "2026-12-05T02:58:35.287730746Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3457840237557",
+   "date": "2026-12-05T02:58:38.635369302Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3460132311781",
+   "date": "2026-12-05T02:58:40.927349119Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3462023017055",
+   "date": "2026-12-05T02:58:42.817897955Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3464020280596",
+   "date": "2026-12-05T02:58:44.815511181Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3466140507634",
+   "date": "2026-12-05T02:58:46.935420046Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3470161629041",
+   "date": "2026-12-05T02:58:50.956689624Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3471692098825",
+   "date": "2026-12-05T02:58:52.487095265Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3475452443265",
+   "date": "2026-12-05T02:58:56.247397008Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3478527029374",
+   "date": "2026-12-05T02:58:59.322305701Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3480782285515",
+   "date": "2026-12-05T02:59:01.577288240Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3482234481824",
+   "date": "2026-12-05T02:59:03.032015703Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3483823298298",
+   "date": "2026-12-05T02:59:04.618466886Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3486028390391",
+   "date": "2026-12-05T02:59:06.823390892Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3487852324049",
+   "date": "2026-12-05T02:59:08.647408665Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 21 creatures, 8 removal, 0 counterspells, average mana value 2.2).",
+   "created": "2026-12-05T02:58:17.380426162Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:33.367842965Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:42.824405503Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v3 went 3-1. Building on v3 (best so far, 75% wins), trying: AI_IN_DANGER_THRESHOLD 3 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:58:52.494260330Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "56",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "30",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v4 went 3-1. Building on v4 (best so far, 75% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 40 → 56, CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 30. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:59:03.037371442Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Ragavan, Nimble Pilferer": [
+   12,
+   7
+  ],
+  "Orcish Bowmasters": [
+   14,
+   11
+  ],
+  "Dauthi Voidwalker": [
+   12,
+   8
+  ],
+  "Fatal Push": [
+   4,
+   3
+  ],
+  "Thoughtseize": [
+   14,
+   9
+  ],
+  "Fable of the Mirror-Breaker": [
+   12,
+   10
+  ],
+  "Blood Moon": [
+   2,
+   2
+  ],
+  "Grief": [
+   10,
+   8
+  ],
+  "Fury": [
+   7,
+   5
+  ],
+  "Terminate": [
+   3,
+   2
+  ],
+  "Kroxa, Titan of Death's Hunger": [
+   2,
+   0
+  ]
+ },
+ "threats": {
+  "Bristly Bill, Spine Sower": 9,
+  "Rhino Token": 54,
+  "Dryad of the Ilysian Grove": 12,
+  "Nadu, Winged Wisdom": 55,
+  "Orc Army Token": 23,
+  "Subtlety": 3,
+  "Sheoldred, the Apocalypse": 8,
+  "Dryad Arbor": 2,
+  "Shardless Agent": 2,
+  "Construct Token": 6,
+  "Delighted Halfling": 4
+ },
+ "builtinStarted": true
+}

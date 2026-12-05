@@ -1,0 +1,364 @@
+{
+ "key": "266907e8806a",
+ "name": "Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)",
+ "archetype": "Ramp",
+ "decklist": [
+  "1 Cavern of Souls",
+  "4 Fanatic of Rhonas",
+  "2 Ulamog, the Ceaseless Hunger",
+  "4 Eldrazi Temple",
+  "4 Ugin's Labyrinth",
+  "4 Sowing Mycospawn",
+  "4 Green Sun's Zenith",
+  "4 Fight Rigging",
+  "4 Kozilek's Command",
+  "4 Malevolent Rumble",
+  "1 Gemstone Caverns",
+  "2 Ugin, Eye of the Storms",
+  "1 Dryad Arbor",
+  "4 Slumbering Trudge",
+  "4 Disciple of Freyalise",
+  "2 Drowner of Truth",
+  "1 Boseiju, Who Endures",
+  "4 Emrakul, the Promised End",
+  "1 Mosswort Bridge",
+  "5 Forest",
+  "sideboard: 1 Dismember",
+  "sideboard: 2 Thought-Knot Seer",
+  "sideboard: 2 Trinisphere",
+  "sideboard: 3 Chalice of the Void",
+  "sideboard: 2 Endurance",
+  "sideboard: 3 Force of Vigor",
+  "sideboard: 1 Gemstone Caverns",
+  "sideboard: 1 Elder Gargaroth"
+ ],
+ "games": [
+  {
+   "id": "train-3-3880184364933",
+   "date": "2026-12-05T03:05:40.979191967Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3884291294484",
+   "date": "2026-12-05T03:05:45.096539974Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3885905568026",
+   "date": "2026-12-05T03:05:46.700426976Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3890356353111",
+   "date": "2026-12-05T03:05:51.151082226Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3892836267247",
+   "date": "2026-12-05T03:05:53.630882830Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3894768447628",
+   "date": "2026-12-05T03:05:55.563438204Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3898097648852",
+   "date": "2026-12-05T03:05:58.892594071Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3901162446504",
+   "date": "2026-12-05T03:06:01.957199320Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3904356606215",
+   "date": "2026-12-05T03:06:05.154340387Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3908360255674",
+   "date": "2026-12-05T03:06:09.155010205Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3910576362435",
+   "date": "2026-12-05T03:06:11.371154505Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3921862894475",
+   "date": "2026-12-05T03:06:22.657765794Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3923990197789",
+   "date": "2026-12-05T03:06:24.784900018Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3927503212669",
+   "date": "2026-12-05T03:06:28.298006463Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3929804282151",
+   "date": "2026-12-05T03:06:30.599180686Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3935704959650",
+   "date": "2026-12-05T03:06:36.499800555Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3938988249061",
+   "date": "2026-12-05T03:06:39.783093779Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3941396427530",
+   "date": "2026-12-05T03:06:42.191341486Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3943825594645",
+   "date": "2026-12-05T03:06:44.620334116Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3946660249768",
+   "date": "2026-12-05T03:06:47.455029117Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Ramp deck (detected from the list: 24 creatures, 4 removal, 0 counterspells, average mana value 4.4).",
+   "created": "2026-12-05T03:05:40.984206116Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "41",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 20 → 41. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:05:53.634712523Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "17",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 30 → 17, RESERVE_MANA_FOR_MAIN2_CHANCE 41 → 60. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:06:05.178099810Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "17",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "17",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "22"
+   },
+   "rationale": "v3 went 4-0. Building on v3 (best so far, 100% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 17, CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 22. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:06:24.794771820Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "17",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "11"
+   },
+   "rationale": "v3 went 4-1. Building on v3 (best so far, 80% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 11. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:06:42.195022687Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Slumbering Trudge": [
+   12,
+   7
+  ],
+  "Kozilek's Command": [
+   12,
+   8
+  ],
+  "Fanatic of Rhonas": [
+   13,
+   10
+  ],
+  "Green Sun's Zenith": [
+   12,
+   8
+  ],
+  "Malevolent Rumble": [
+   16,
+   10
+  ],
+  "Sowing Mycospawn": [
+   10,
+   8
+  ],
+  "Fight Rigging": [
+   13,
+   9
+  ],
+  "Ulamog, the Ceaseless Hunger": [
+   8,
+   8
+  ],
+  "Emrakul, the Promised End": [
+   5,
+   5
+  ],
+  "Drowner of Truth": [
+   4,
+   4
+  ],
+  "Disciple of Freyalise": [
+   7,
+   4
+  ],
+  "Ugin, Eye of the Storms": [
+   5,
+   5
+  ]
+ },
+ "threats": {
+  "Psychic Frog": 46,
+  "Atraxa, Grand Unifier": 84,
+  "Quantum Riddler": 16,
+  "Superior Spider-Man": 4,
+  "Glaring Fleshraker": 4,
+  "Griselbrand": 14,
+  "Basking Broodscale": 2,
+  "Thundertrap Trainer": 3,
+  "Overlord of the Balemurk": 40,
+  "Allosaurus Rider": 22,
+  "Phelia, Exuberant Shepherd": 14,
+  "Subtlety": 30,
+  "Dragon's Rage Channeler": 3,
+  "Monk Token": 2,
+  "Guide of Souls": 10,
+  "Ragavan, Nimble Pilferer": 24,
+  "Voice of Victory": 2,
+  "Warrior Token": 4,
+  "Monastery Swiftspear": 3
+ },
+ "builtinStarted": true
+}

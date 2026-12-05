@@ -58,7 +58,12 @@ public final class PortalServer {
         FModel.getPreferences().setPref(forge.localinstance.properties.ForgePreferences.FPref.UI_SHOW_AUTOTAP_PREVIEW, true);
         System.out.printf("Loaded %d cards in %.1fs%n", FModel.getMagicDb().getCommonCards().getUniqueCards().size(), (System.currentTimeMillis() - t0) / 1000.0);
 
-        new PortalServer(dataDir, new File(forgeDir)).run(port, new File(webDir).getAbsolutePath());
+        PortalServer server = new PortalServer(dataDir, new File(forgeDir));
+        // knowledge shipped with the portal: championship decks and pre-trained AI learning
+        File seed = new File(env("PORTAL_SEED_DIR", new File(new File(webDir).getAbsoluteFile().getParentFile(), "seed").getPath()));
+        server.meta.loadPro(new File(seed, "pro-decks.json"));
+        server.learning.seed(new File(seed, "learning"));
+        server.run(port, new File(webDir).getAbsolutePath());
     }
 
     private static String sha256(String s) {
@@ -193,7 +198,7 @@ public final class PortalServer {
                         if (!rec.exists()) throw new IllegalArgumentException("No such game: " + id);
                         File out = Coach.reviewFile(gamesDir, id);
                         if (out.exists() && !regenerate) return Map.of("review", Files.readString(out.toPath()));
-                        String md = new LocalCoach(gamesDir).review(JSON.readTree(rec));
+                        String md = new LocalCoach(gamesDir, meta.allPro()).review(JSON.readTree(rec));
                         Files.writeString(out.toPath(), md);
                         return Map.of("review", md);
                     }
@@ -207,7 +212,14 @@ public final class PortalServer {
         // ---- online meta decks
         app.get("/api/meta/{format}", ctx -> {
             String f = ctx.pathParam("format");
-            if (!MetaDecks.supports(f)) { ctx.json(Map.of("supported", false, "decks", List.of())); return; }
+            List<Map<String, Object>> proRows = new ArrayList<>();
+            for (MetaDecks.MetaDeck m : meta.pro(f)) {
+                Map<String, Object> row = new LinkedHashMap<>();
+                row.put("id", m.id()); row.put("label", m.label()); row.put("event", m.event()); row.put("date", m.date());
+                row.put("place", m.place()); row.put("colors", m.colors()); row.put("name", m.deck().getName()); row.put("player", m.player());
+                proRows.add(row);
+            }
+            if (!MetaDecks.supports(f)) { ctx.json(Map.of("supported", false, "decks", List.of(), "pro", proRows)); return; }
             boolean refresh = "true".equals(ctx.queryParam("refresh"));
             ctx.future(() -> java.util.concurrent.CompletableFuture.supplyAsync(() -> {
                 try {
@@ -218,8 +230,8 @@ public final class PortalServer {
                         row.put("place", m.place()); row.put("colors", m.colors()); row.put("name", m.deck().getName());
                         out.add(row);
                     }
-                    return Map.<String, Object>of("supported", true, "decks", out);
-                } catch (Exception e) { return Map.<String, Object>of("supported", true, "decks", List.of(), "error", String.valueOf(e.getMessage())); }
+                    return Map.<String, Object>of("supported", true, "decks", out, "pro", proRows);
+                } catch (Exception e) { return Map.<String, Object>of("supported", true, "decks", List.of(), "pro", proRows, "error", String.valueOf(e.getMessage())); }
             }).thenAccept(ctx::json));
         });
         app.get("/api/meta/{format}/{id}", ctx -> {
@@ -285,13 +297,13 @@ public final class PortalServer {
 
             GameSession old = session;
             if (old != null) old.close();
-            GameSession s = new GameSession(mine, opponents, format, diff, gamesDir, learning);
+            GameSession s = new GameSession(mine, opponents, format, diff, gamesDir, learning).bestOf(body.path("bestOf").asInt(1));
             images.prefetch(mine); opponents.forEach(images::prefetch);
             s.gui().setOutbox(this::broadcast);
             session = s;
             GuiBase.getInterface().invokeInEdtLater(s::start);
             var learned = learning.summary(theirs);
-            ctx.json(Map.of("id", s.id, "opponentDeck", String.join(" + ", opponents.stream().map(Deck::getName).toList()), "difficulty", diff.name(),
+            ctx.json(Map.of("id", s.id, "opponentDeck", String.join(" + ", opponents.stream().map(Deck::getName).toList()), "difficulty", diff.name(), "bestOf", s.bestOf(),
                     "aiGamesWithDeck", learned.get("aiGames"), "tuningVersion", learned.get("tuningVersion")));
         });
 
@@ -302,6 +314,7 @@ public final class PortalServer {
                 sockets.add(ctx);
                 GameSession s = session;
                 if (s != null) s.gui().setOutbox(this::broadcast); // re-sends any open prompt + fresh state
+                if (s != null && s.lastResult() != null) ctx.send(JSON.writeValueAsString(Map.of("type", "gameOver", "result", s.lastResult())));
             });
             ws.onClose(sockets::remove);
             ws.onMessage(ctx -> {
@@ -361,6 +374,7 @@ public final class PortalServer {
     /** "deck:Name" = one of your saved decks; "generated" = a deck Forge builds for the format. */
     private Deck opponentDeck(String spec, String format) throws Exception {
         if (spec.equals("meta:random")) return meta.random(format).deck();
+        if (spec.equals("pro:random")) return meta.randomPro(format).deck();
         if (spec.startsWith("meta:")) {
             MetaDecks.MetaDeck m = meta.find(format, spec.substring(5));
             if (m == null) throw new IllegalArgumentException("That meta deck is no longer in the recent list");

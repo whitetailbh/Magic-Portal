@@ -1,0 +1,362 @@
+{
+ "key": "abc97db46f6b",
+ "name": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "2 Go for the Throat",
+  "4 Unstoppable Slasher",
+  "4 Undercity Sewers",
+  "3 Duress",
+  "4 Gloomlake Verge",
+  "1 Shore Up",
+  "1 Escape Tunnel",
+  "4 Darkslick Shores",
+  "4 Faerie Mastermind",
+  "1 Rush of Dread",
+  "3 Cut Down",
+  "4 Deep-Cavern Bat",
+  "4 Unholy Annex // Ritual Chamber",
+  "3 Anoint with Affliction",
+  "9 Swamp",
+  "2 Archfiend of the Dross",
+  "3 Underground River",
+  "4 Bloodletter of Aclazotz",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 1 Dreams of Steel and Oil",
+  "sideboard: 2 Into the Flood Maw",
+  "sideboard: 2 Liliana of the Veil",
+  "sideboard: 2 Malicious Eclipse",
+  "sideboard: 1 Duress",
+  "sideboard: 1 Cut Down",
+  "sideboard: 2 Sheoldred, the Apocalypse",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-2-4436116367350",
+   "date": "2026-12-05T03:14:56.911435302Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4438435256060",
+   "date": "2026-12-05T03:14:59.230220585Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4440044276998",
+   "date": "2026-12-05T03:15:00.839138978Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4442716285278",
+   "date": "2026-12-05T03:15:03.511467300Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4447180183353",
+   "date": "2026-12-05T03:15:07.974856610Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4449036461330",
+   "date": "2026-12-05T03:15:09.831330559Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4450637246922",
+   "date": "2026-12-05T03:15:11.431869537Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4452637883014",
+   "date": "2026-12-05T03:15:13.432569305Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4454142543984",
+   "date": "2026-12-05T03:15:14.937270482Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4456084215589",
+   "date": "2026-12-05T03:15:16.878964524Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4457672217804",
+   "date": "2026-12-05T03:15:18.467060287Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4460896431296",
+   "date": "2026-12-05T03:15:21.691296484Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4462712989552",
+   "date": "2026-12-05T03:15:23.507797491Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4464082588126",
+   "date": "2026-12-05T03:15:24.877275555Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4465464287279",
+   "date": "2026-12-05T03:15:26.261312584Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4466860291554",
+   "date": "2026-12-05T03:15:27.654988517Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4468084731125",
+   "date": "2026-12-05T03:15:28.879428634Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4469732992372",
+   "date": "2026-12-05T03:15:30.527632592Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4472083334150",
+   "date": "2026-12-05T03:15:32.878303027Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4474953096516",
+   "date": "2026-12-05T03:15:35.747778365Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 18 creatures, 6 removal, 0 counterspells, average mana value 3.0).",
+   "created": "2026-12-05T03:14:56.917257378Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "7"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: AI_IN_DANGER_THRESHOLD 4 → 3, MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 7. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:07.977934345Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "13",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "7"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 30 → 13. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:14.941690847Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "7"
+   },
+   "rationale": "v2 went 4-1. Building on v2 (best so far, 80% wins), trying: AI_IN_DANGER_THRESHOLD 3 → 4, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:24.890019020Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "21"
+   },
+   "rationale": "v4 went 3-1. Building on v2 (best so far, 80% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 7 → 21. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:30.536398219Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Go for the Throat": [
+   10,
+   5
+  ],
+  "Bloodletter of Aclazotz": [
+   8,
+   5
+  ],
+  "Faerie Mastermind": [
+   10,
+   6
+  ],
+  "Deep-Cavern Bat": [
+   14,
+   9
+  ],
+  "Anoint with Affliction": [
+   7,
+   5
+  ],
+  "Unstoppable Slasher": [
+   7,
+   3
+  ],
+  "Duress": [
+   10,
+   7
+  ],
+  "Cut Down": [
+   9,
+   5
+  ],
+  "Shore Up": [
+   2,
+   2
+  ],
+  "Archfiend of the Dross": [
+   7,
+   5
+  ],
+  "Rush of Dread": [
+   3,
+   1
+  ]
+ },
+ "threats": {
+  "Caustic Bronco": 4,
+  "Restless Reef": 16,
+  "Demon Token": 12,
+  "Phyrexian Token": 5,
+  "Hired Claw": 6,
+  "Screaming Nemesis": 66,
+  "Tersa Lightshatter": 6,
+  "Overlord of the Mistmoors": 60,
+  "Insect Token": 76,
+  "Cacophony Scamp": 2,
+  "Slickshot Show-Off": 3,
+  "Sheoldred, the Apocalypse": 8,
+  "Spyglass Siren": 4,
+  "Otter Token": 3,
+  "Inti, Seneschal of the Sun": 4,
+  "Emberheart Challenger": 38,
+  "Monastery Swiftspear": 22,
+  "Manifold Mouse": 2,
+  "Huskburster Swarm": 36,
+  "Souls of the Lost": 12,
+  "Gnawing Vermin": 4
+ },
+ "builtinStarted": true
+}

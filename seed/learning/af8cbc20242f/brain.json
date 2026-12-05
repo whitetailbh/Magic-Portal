@@ -1,0 +1,376 @@
+{
+ "key": "af8cbc20242f",
+ "name": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+ "archetype": "Aggro",
+ "decklist": [
+  "4 Lunarch Veteran",
+  "4 Make Disappear",
+  "4 Recruitment Officer",
+  "1 Werefox Bodyguard",
+  "4 Fortified Beachhead",
+  "1 Secluded Courtyard",
+  "3 Harbin, Vanguard Aviator",
+  "2 Otawara, Soaring City",
+  "2 Eiganjo, Seat of the Empire",
+  "4 Zephyr Sentinel",
+  "1 Deserted Beach",
+  "4 Knight-Errant of Eos",
+  "2 Mirrex",
+  "4 Resolute Reinforcements",
+  "4 Wedding Announcement",
+  "2 Regal Bunnicorn",
+  "4 Adarkar Wastes",
+  "4 Seachrome Coast",
+  "4 Plains",
+  "2 Yotian Frontliner",
+  "sideboard: 3 Protect the Negotiators",
+  "sideboard: 2 Elspeth's Smite",
+  "sideboard: 3 Tocasia's Welcome",
+  "sideboard: 2 Destroy Evil",
+  "sideboard: 2 The Wandering Emperor",
+  "sideboard: 2 Lantern Flare",
+  "sideboard: 1 Regal Bunnicorn"
+ ],
+ "games": [
+  {
+   "id": "train-2-4112039048396",
+   "date": "2026-12-05T03:09:32.833746017Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4121968078069",
+   "date": "2026-12-05T03:09:42.762867714Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4125192309633",
+   "date": "2026-12-05T03:09:45.986990685Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4127909666292",
+   "date": "2026-12-05T03:09:48.704371925Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4130718591520",
+   "date": "2026-12-05T03:09:51.513323785Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4137327782703",
+   "date": "2026-12-05T03:09:58.122648699Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4141688293401",
+   "date": "2026-12-05T03:10:02.482861633Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4145059514506",
+   "date": "2026-12-05T03:10:05.854566531Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4149597803763",
+   "date": "2026-12-05T03:10:10.392567343Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4154839629393",
+   "date": "2026-12-05T03:10:15.634486941Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4158223291813",
+   "date": "2026-12-05T03:10:19.018404095Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4165181336584",
+   "date": "2026-12-05T03:10:25.976045082Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4168596461494",
+   "date": "2026-12-05T03:10:29.391172689Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4171273882727",
+   "date": "2026-12-05T03:10:32.068743483Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4174812329045",
+   "date": "2026-12-05T03:10:35.607075477Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4179007540669",
+   "date": "2026-12-05T03:10:39.805537926Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4182832291822",
+   "date": "2026-12-05T03:10:43.627158536Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4185707604462",
+   "date": "2026-12-05T03:10:46.502459405Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4188915870136",
+   "date": "2026-12-05T03:10:49.710701610Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4191476587310",
+   "date": "2026-12-05T03:10:52.271498517Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Raffine, Scheming Seer;Faerie Mastermind;Dennick, Pious Apparition"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 28 creatures, 0 removal, 4 counterspells, average mana value 2.2).",
+   "created": "2026-12-05T03:09:32.846406870Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Raffine, Scheming Seer;Spyglass Siren;Faerie Mastermind;Preacher of the Schism",
+    "CHANCE_TO_COUNTER_CMC_2": "97",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: CHANCE_TO_COUNTER_CMC_2 75 → 97, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:51.518768986Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Raffine, Scheming Seer;Beast Token;Spyglass Siren;Faerie Mastermind",
+    "CHANCE_TO_COUNTER_CMC_2": "97",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "84",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "11"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 84, RESERVE_MANA_FOR_MAIN2_CHANCE 0 → 11. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:10.395372001Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Phyrexian Token;Raffine, Scheming Seer;Beast Token;Spyglass Siren"
+   },
+   "rationale": "Tuning v3 won 1 of 4 games, clearly worse than v1 (75%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:10:29.398070557Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Phyrexian Token;Raffine, Scheming Seer;Beast Token;Spyglass Siren",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v4 went 3-1. Building on v4 (best so far, 75% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:43.632659364Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Recruitment Officer": [
+   14,
+   8
+  ],
+  "Zephyr Sentinel": [
+   12,
+   8
+  ],
+  "Resolute Reinforcements": [
+   15,
+   9
+  ],
+  "Harbin, Vanguard Aviator": [
+   14,
+   8
+  ],
+  "Lunarch Veteran": [
+   14,
+   8
+  ],
+  "Regal Bunnicorn": [
+   10,
+   7
+  ],
+  "Werefox Bodyguard": [
+   2,
+   1
+  ],
+  "Make Disappear": [
+   10,
+   5
+  ],
+  "Knight-Errant of Eos": [
+   9,
+   5
+  ],
+  "Wedding Announcement": [
+   11,
+   7
+  ],
+  "Yotian Frontliner": [
+   7,
+   4
+  ]
+ },
+ "threats": {
+  "Raffine, Scheming Seer": 52,
+  "Faerie Mastermind": 20,
+  "Dennick, Pious Apparition": 6,
+  "Spyglass Siren": 28,
+  "Kaito, Bane of Nightmares": 6,
+  "Preacher of the Schism": 8,
+  "Restless Cottage": 4,
+  "Knight Token": 2,
+  "Citizen Token": 4,
+  "Phyrexian Token": 62,
+  "Awakened Skyclave": 8,
+  "Beast Token": 30,
+  "Unstoppable Slasher": 14,
+  "Slogurk, the Overslime": 3,
+  "Demon Token": 12,
+  "Deep-Cavern Bat": 12,
+  "Bloodletter of Aclazotz": 8,
+  "Samurai Token": 8,
+  "Emberheart Challenger": 13,
+  "Heartfire Hero": 1,
+  "Archangel of Wrath": 24,
+  "Atraxa, Grand Unifier": 28,
+  "Soldier Token": 2,
+  "Imodane's Recruiter": 2,
+  "Dennick, Pious Apprentice": 16,
+  "Sheoldred, the Apocalypse": 24
+ },
+ "builtinStarted": true
+}

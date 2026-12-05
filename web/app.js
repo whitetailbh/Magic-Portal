@@ -143,10 +143,13 @@ function knowledgeBox(deck, format) {
     box.innerHTML = "";
     const tuning = Object.entries(k.tuning || {});
     box.append(...[el("h4", {}, "AI knowledge" + (k.archetype ? ` — ${k.archetype}` : "")),
-      el("div", { class: "muted" }, `AI has piloted this deck in ${k.aiGames} game(s), winning ${k.aiWins}. Tuning version ${k.tuningVersion}.` +
+      el("div", { class: "muted" }, `AI has piloted this deck in ${k.aiGames} game(s), winning ${k.aiWins}` +
+        (k.trainingGames ? ` (${k.trainingGames} of them pre-training games against World Championship / Pro Tour decks)` : "") + `. Tuning version ${k.tuningVersion}.` +
         (k.status ? ` Status: ${k.status.startsWith("updated") ? "updated" : k.status}` : "")),
       tuning.length ? el("table", {}, ...tuning.map(([n, v]) => el("tr", {}, el("td", {}, n), el("td", {}, v)))) : el("p", { class: "muted" }, "No deck-specific AI tuning yet (stock Forge settings)."),
       k.rationale && tuning.length ? el("p", { class: "muted" }, k.rationale) : null,
+      k.sideboardPlans && k.sideboardPlans.length ? el("details", {}, el("summary", {}, "Learned sideboard plans (best of 3)"),
+        el("ul", {}, k.sideboardPlans.map(t => el("li", {}, t)))) : null,
       k.playbook ? el("details", {}, el("summary", {}, "Playbook"), el("div", { class: "coachbody", html: true })) : null,
       el("div", { class: "mbtns", style: "justify-content:flex-start" },
         el("button", { onclick: async (e) => {
@@ -233,7 +236,15 @@ async function loadSetup() {
     const cmdr = f === "Commander";
     if (meta.supported && meta.decks.length) so.append(el("option", { value: "meta:random", selected: keepO === "meta:random" || !keepO },
       cmdr ? "Commander precon — AI picks one of the official precons" : "Online meta deck — AI picks a recent top-8 list"));
+    const pro = meta.pro || [];
+    if (pro.length) so.append(el("option", { value: "pro:random", selected: keepO === "pro:random" },
+      "Pro deck — AI picks a World Championship / Pro Tour top-8 list"));
     so.append(el("option", { value: "generated", selected: keepO === "generated" }, cmdr ? "AI builds a Commander deck (random commander)" : "AI builds a deck for this format"));
+    if (pro.length) {
+      const gp = el("optgroup", { label: "World Championship & Pro Tour top 8" });
+      pro.forEach(m => gp.append(el("option", { value: "meta:" + m.id, selected: keepO === "meta:" + m.id }, m.name)));
+      so.append(gp);
+    }
     if (meta.supported && meta.decks.length) {
       const g = el("optgroup", { label: cmdr ? "Official Commander precons" : "Recent tournament decks" });
       meta.decks.forEach(m => g.append(el("option", { value: "meta:" + m.id, selected: keepO === "meta:" + m.id }, m.name)));
@@ -247,6 +258,7 @@ async function loadSetup() {
   const syncPlayers = () => {
     const cmdr = sf.value === "Commander";
     $("#playersLbl").classList.toggle("hidden", !cmdr);
+    $("#bestOfLbl").classList.toggle("hidden", cmdr);
     const n = cmdr ? Number($("#selPlayers").value) : 2;
     $("#oppLbl").textContent = n > 2 ? "Opponent 1 deck" : "Opponent deck";
     const box = $("#extraOpps");
@@ -271,8 +283,10 @@ $("#startBtn").addEventListener("click", async () => {
   try {
     const r = await api("/api/game/start", { method: "POST", body: JSON.stringify({
       format: $("#selFormat").value, deck: $("#selDeck").value, opponent: $("#selOpp").value, difficulty: $("#selDiff").value,
+      bestOf: sf_isCommander() ? 1 : Number($("#selBestOf").value),
       opponents: [$("#selOpp").value, ...[...document.querySelectorAll("#extraOpps select")].map(x => x.value)] }) });
-    msg.textContent = `${r.opponentDeck.includes(" + ") ? "Opponents are playing" : "Opponent is playing"}: ${r.opponentDeck} (${r.difficulty})` +
+    $("#matchScore")?.remove();
+    msg.textContent = (r.bestOf > 1 ? "Best of 3. " : "") + `${r.opponentDeck.includes(" + ") ? "Opponents are playing" : "Opponent is playing"}: ${r.opponentDeck} (${r.difficulty})` +
       (r.aiGamesWithDeck ? ` — the AI has ${r.aiGamesWithDeck} game(s) of experience with it (tuning v${r.tuningVersion}).` : "");
     $("#table").classList.remove("hidden");
     $("#setup").classList.add("hidden");
@@ -318,13 +332,81 @@ document.addEventListener("keydown", e => {
   if (e.key === "Escape") { if (!$("#btnCancel").disabled) send({ type: "cancel" }); }
 });
 
+function sf_isCommander() { return $("#selFormat").value === "Commander"; }
+
 function gameOver(result) {
   $("#gameOverBanner")?.remove();
+  if (result.bestOf > 1) return matchGameOver(result);
   const b = el("div", { class: "banner", id: "gameOverBanner" },
     el("b", {}, `Game over — ${result.winner ? (result.winner.startsWith("Opponents (") ? "you were knocked out" : result.winner + " won") : "draw"} after ${result.turns} turns.`),
     el("button", { class: "primary", onclick: () => { showTab("history"); openGame(result.id); } }, "Review this game"),
     el("button", { onclick: () => { $("#table").classList.add("hidden"); $("#setup").classList.remove("hidden"); b.remove(); } }, "New game"));
   $("#tab-play").prepend(b);
+}
+
+function matchGameOver(r) {
+  const who = !r.winner || r.winner === "null" ? "a draw" : r.winner === "You" ? "you won" : "your opponent won";
+  const [you, them] = String(r.score).split("-").map(Number);
+  const head = r.matchOver
+    ? `Match over — you ${you > them ? "won" : you < them ? "lost" : "drew"} the match ${r.score}.`
+    : `Game ${r.game} — ${who} after ${r.turns} turns. Match score ${r.score} (you first).`;
+  const b = el("div", { class: "banner", id: "gameOverBanner" }, el("b", {}, head));
+  if (!r.matchOver) {
+    b.append(el("button", { class: "primary", onclick: () => { b.remove(); send({ type: "nextGame" }); } }, `Sideboard & play game ${r.game + 1}`),
+      el("button", { onclick: () => { showTab("history"); openGame(r.id); } }, "Review this game"),
+      el("button", { onclick: () => { if (confirm("End the match here?")) { send({ type: "endMatch" }); $("#table").classList.add("hidden"); $("#setup").classList.remove("hidden"); b.remove(); } } }, "End match"));
+  } else {
+    (r.games || []).forEach(g => b.append(el("button", { onclick: () => { showTab("history"); openGame(g.id); } }, `Review game ${g.game}`)));
+    b.append(el("button", { class: "primary", onclick: () => { $("#table").classList.add("hidden"); $("#setup").classList.remove("hidden"); b.remove(); } }, "New game"));
+  }
+  $("#tab-play").prepend(b);
+}
+
+/** Between games of a match: move cards between your main deck and sideboard, with the coach's suggestion. */
+function sideboardPrompt(m, box, btns) {
+  const all = {}, orig = m.original || {};
+  m.main.forEach(c => all[c.name] = { ...c, main: c.count, total: c.count });
+  m.side.forEach(c => { if (all[c.name]) all[c.name].total += c.count; else all[c.name] = { ...c, main: 0, total: c.count }; });
+  const size0 = Object.values(orig).reduce((a, b) => a + b, 0) || m.mainSize;
+  box.querySelector(".mtitle").textContent = `Sideboarding for game ${m.game} (match score ${m.score})`;
+  const a = m.advice;
+  if (a) {
+    const ins = Object.entries(a.in || {}), outs = Object.entries(a.out || {});
+    const adv = el("div", { class: "sbadvice" }, el("b", {}, "Coach: "),
+      ins.length ? `bring in ${ins.map(([k, v]) => v + "× " + k).join(", ")}; take out ${outs.map(([k, v]) => v + "× " + k).join(", ")}.` : "no changes recommended — your main deck is already right for this matchup.",
+      el("div", { class: "muted" }, `${a.source}. They look like ${a.opponentArchetype}.`));
+    if (a.reasons && a.reasons.length && ins.length) adv.append(el("ul", {}, a.reasons.map(r => el("li", {}, r))));
+    if (ins.length) adv.append(el("button", { onclick: () => {
+      Object.values(all).forEach(c => c.main = Math.min(c.total, orig[c.name] || 0));
+      ins.forEach(([k, v]) => { if (all[k]) all[k].main = Math.min(all[k].total, all[k].main + v); });
+      outs.forEach(([k, v]) => { if (all[k]) all[k].main = Math.max(0, all[k].main - v); });
+      draw();
+    } }, "Use this plan"));
+    box.append(adv);
+  }
+  const sizeEl = el("div", { class: "muted" });
+  const list = el("div", { class: "sblist" });
+  box.append(sizeEl, list);
+  const confirmBtn = el("button", { class: "primary" }, "Play with this deck");
+  function draw() {
+    list.innerHTML = "";
+    const rows = Object.values(all).sort((x, y) => (x.land - y.land) || (x.cmc - y.cmc) || x.name.localeCompare(y.name));
+    for (const c of rows) {
+      const changed = c.main !== (orig[c.name] || 0);
+      list.append(el("div", { class: "sbrow" + (changed ? " changed" : "") + (c.main ? "" : " zero") },
+        el("button", { onclick: () => { if (c.main > 0) { c.main--; draw(); } } }, "−"),
+        el("span", { class: "sbn" }, `${c.main}`),
+        el("button", { onclick: () => { if (c.main < c.total) { c.main++; draw(); } } }, "+"),
+        el("span", { class: "sbname" }, c.name),
+        el("span", { class: "muted" }, ` ${c.type}${c.total - c.main ? " · " + (c.total - c.main) + " in sideboard" : ""}`)));
+    }
+    const n = rows.reduce((s, c) => s + c.main, 0);
+    sizeEl.textContent = `Main deck: ${n} cards (started the match with ${size0}).`;
+    confirmBtn.disabled = n < Math.min(size0, 60) && n < 40;
+  }
+  draw();
+  confirmBtn.onclick = () => { const main = {}; Object.values(all).forEach(c => { if (c.main) main[c.name] = c.main; }); answer(m.id, { main }); };
+  btns.append(el("button", { onclick: () => { const main = {}; Object.entries(orig).forEach(([k, v]) => main[k] = v); answer(m.id, { main }); } }, "Original deck"), confirmBtn);
 }
 
 // ------------------------------------------------------------------ rendering
@@ -543,6 +625,7 @@ function showPrompt(m) {
   const btns = el("div", { class: "mbtns" });
 
   switch (m.kind) {
+    case "sideboard": sideboardPrompt(m, box, btns); break;
     case "message":
     case "reveal": {
       if (m.options) box.append(el("div", { class: "opts" }, m.options.map(o => optEl(o))));

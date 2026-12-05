@@ -1,0 +1,365 @@
+{
+ "key": "7ee1e4c1e64e",
+ "name": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+ "archetype": "Aggro",
+ "decklist": [
+  "4 Monastery Swiftspear",
+  "4 Slickshot Show-Off",
+  "4 Emberheart Challenger",
+  "2 Snakeskin Veil",
+  "4 Karplusan Forest",
+  "2 Questing Druid",
+  "2 Might of the Meek",
+  "4 Mountain",
+  "2 Torch the Tower",
+  "4 Copperline Gorge",
+  "3 Innkeeper's Talent",
+  "2 Rockface Village",
+  "4 Shock",
+  "4 Monstrous Rage",
+  "1 Scorching Shot",
+  "2 Restless Ridgeline",
+  "4 Manifold Mouse",
+  "4 Heartfire Hero",
+  "4 Thornspire Verge",
+  "sideboard: 4 Urabrask's Forge",
+  "sideboard: 1 Questing Druid",
+  "sideboard: 2 Scorching Shot",
+  "sideboard: 1 Torch the Tower",
+  "sideboard: 4 Pawpatch Formation",
+  "sideboard: 3 Obliterating Bolt"
+ ],
+ "games": [
+  {
+   "id": "train-3-4239932399335",
+   "date": "2026-12-05T03:11:40.727125930Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4242063462065",
+   "date": "2026-12-05T03:11:42.862237414Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4244568165521",
+   "date": "2026-12-05T03:11:45.362927157Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4245718068456",
+   "date": "2026-12-05T03:11:46.512773285Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4247138924346",
+   "date": "2026-12-05T03:11:47.933562527Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4249069913815",
+   "date": "2026-12-05T03:11:49.864767088Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4251166655076",
+   "date": "2026-12-05T03:11:51.961602424Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4252852220176",
+   "date": "2026-12-05T03:11:53.650033903Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4254989662966",
+   "date": "2026-12-05T03:11:55.784519036Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4256988796543",
+   "date": "2026-12-05T03:11:57.783631850Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4258040165364",
+   "date": "2026-12-05T03:11:58.834815719Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4262881188110",
+   "date": "2026-12-05T03:12:03.676256565Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4265365686712",
+   "date": "2026-12-05T03:12:06.160596429Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4267150639694",
+   "date": "2026-12-05T03:12:07.945344774Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4268736109600",
+   "date": "2026-12-05T03:12:09.530811355Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4270928226054",
+   "date": "2026-12-05T03:12:11.723027562Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4273232214997",
+   "date": "2026-12-05T03:12:14.027250076Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4274696436234",
+   "date": "2026-12-05T03:12:15.491282763Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4276489247723",
+   "date": "2026-12-05T03:12:17.284149383Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4278212231348",
+   "date": "2026-12-05T03:12:19.006851293Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 22 creatures, 7 removal, 0 counterspells, average mana value 1.5).",
+   "created": "2026-12-05T03:11:40.731452042Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: PLAY_AGGRO true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:47.936509544Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "16"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 16. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:55.788203929Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "5",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "59"
+   },
+   "rationale": "v2 went 5-0. Building on v2 (best so far, 100% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 5, MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 59. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:12:07.957509641Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4"
+   },
+   "rationale": "v2 went 6-0. Building on v2 (best so far, 100% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:12:17.288497016Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Emberheart Challenger": [
+   16,
+   13
+  ],
+  "Shock": [
+   11,
+   11
+  ],
+  "Monastery Swiftspear": [
+   11,
+   9
+  ],
+  "Scorching Shot": [
+   4,
+   2
+  ],
+  "Slickshot Show-Off": [
+   14,
+   12
+  ],
+  "Manifold Mouse": [
+   14,
+   10
+  ],
+  "Heartfire Hero": [
+   9,
+   7
+  ],
+  "Questing Druid": [
+   10,
+   8
+  ],
+  "Monstrous Rage": [
+   10,
+   8
+  ],
+  "Innkeeper's Talent": [
+   4,
+   4
+  ],
+  "Torch the Tower": [
+   6,
+   4
+  ],
+  "Snakeskin Veil": [
+   2,
+   1
+  ]
+ },
+ "threats": {
+  "Restless Reef": 8,
+  "Screaming Nemesis": 15,
+  "Soulstone Sanctuary": 6,
+  "Deep-Cavern Bat": 5,
+  "Faerie Mastermind": 2,
+  "Caustic Bronco": 2,
+  "Raffine, Scheming Seer": 22,
+  "Lord Skitter, Sewer King": 12,
+  "Samurai Token": 24,
+  "Rat Token": 2,
+  "Restless Anchorage": 26,
+  "Human Token": 22,
+  "Drake Hatcher": 2,
+  "Spyglass Siren": 4,
+  "Restless Fortress": 10,
+  "Hired Claw": 5
+ },
+ "builtinStarted": true
+}

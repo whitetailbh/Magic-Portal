@@ -1,0 +1,386 @@
+{
+ "key": "94cacb0eb42d",
+ "name": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Stock Up",
+  "4 Spirebluff Canal",
+  "4 Shivan Reef",
+  "4 Cori-Steel Cutter",
+  "2 Into the Flood Maw",
+  "2 Mountain",
+  "4 Torch the Tower",
+  "1 Spell Pierce",
+  "4 Vivi Ornitier",
+  "1 Thundering Falls",
+  "4 Riverpyre Verge",
+  "4 Opt",
+  "3 Monstrous Rage",
+  "4 Stormchaser's Talent",
+  "3 Drake Hatcher",
+  "2 Wild Ride",
+  "6 Island",
+  "4 Sleight of Hand",
+  "sideboard: 2 Spell Pierce",
+  "sideboard: 2 Soul-Guide Lantern",
+  "sideboard: 2 Ral, Crackling Wit",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 3 Unable to Scream",
+  "sideboard: 2 Lithomantic Barrage",
+  "sideboard: 2 Abrade",
+  "sideboard: 1 Get Out"
+ ],
+ "games": [
+  {
+   "id": "train-1-4623308807431",
+   "date": "2026-12-05T03:18:04.103488496Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4625830003873",
+   "date": "2026-12-05T03:18:06.624678182Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4629504413365",
+   "date": "2026-12-05T03:18:10.302113501Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4631872301841",
+   "date": "2026-12-05T03:18:12.667013199Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4633772291252",
+   "date": "2026-12-05T03:18:14.567127366Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4635764537874",
+   "date": "2026-12-05T03:18:16.559176043Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4639665733821",
+   "date": "2026-12-05T03:18:20.462357507Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4642562604966",
+   "date": "2026-12-05T03:18:23.357359904Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4645646894066",
+   "date": "2026-12-05T03:18:26.441596685Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4647069750928",
+   "date": "2026-12-05T03:18:27.864493985Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4649472139745",
+   "date": "2026-12-05T03:18:30.266946002Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4651668158427",
+   "date": "2026-12-05T03:18:32.462822377Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4653731595702",
+   "date": "2026-12-05T03:18:34.526266973Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4655192272692",
+   "date": "2026-12-05T03:18:35.986961194Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4657421701186",
+   "date": "2026-12-05T03:18:38.216459251Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4660129662971",
+   "date": "2026-12-05T03:18:40.924435379Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4661992241658",
+   "date": "2026-12-05T03:18:42.786827395Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4664864532936",
+   "date": "2026-12-05T03:18:45.659125964Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4672236300252",
+   "date": "2026-12-05T03:18:53.031053184Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4675524296536",
+   "date": "2026-12-05T03:18:56.319019140Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Overlord of the Hauntwoods;Zur, Eternal Schemer"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 7 creatures, 8 removal, 1 counterspells, average mana value 1.6).",
+   "created": "2026-12-05T03:18:04.106858580Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beza, the Bounding Spring;Mightform Harmonizer;Overlord of the Hauntwoods;Mosswood Dreadknight",
+    "CHANCE_TO_COUNTER_CMC_1": "72",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 72, HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:18:14.579668908Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beza, the Bounding Spring;Mightform Harmonizer;Souls of the Lost;Quantum Riddler"
+   },
+   "rationale": "Tuning v2 won 0 of 4 games, clearly worse than v1 (25%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:18:26.446331824Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Beza, the Bounding Spring;Mightform Harmonizer;Souls of the Lost;Quantum Riddler",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v3 went 2-2. Building on v3 (best so far, 50% wins), trying: AI_IN_DANGER_THRESHOLD 4 → 3, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:18:34.529068476Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Overlord of the Hauntwoods;Beza, the Bounding Spring;Mightform Harmonizer;Kaito, Bane of Nightmares",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_COUNTER_CMC_3": "88"
+   },
+   "rationale": "v4 went 2-2. Building on v4 (best so far, 50% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false, CHANCE_TO_COUNTER_CMC_3 100 → 88. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:18:42.793020005Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Cori-Steel Cutter": [
+   18,
+   6
+  ],
+  "Sleight of Hand": [
+   13,
+   2
+  ],
+  "Stormchaser's Talent": [
+   13,
+   4
+  ],
+  "Monstrous Rage": [
+   5,
+   1
+  ],
+  "Vivi Ornitier": [
+   16,
+   6
+  ],
+  "Stock Up": [
+   13,
+   6
+  ],
+  "Into the Flood Maw": [
+   4,
+   1
+  ],
+  "Opt": [
+   9,
+   4
+  ],
+  "Wild Ride": [
+   5,
+   3
+  ],
+  "Torch the Tower": [
+   8,
+   2
+  ],
+  "Drake Hatcher": [
+   10,
+   2
+  ],
+  "Spell Pierce": [
+   3,
+   2
+  ]
+ },
+ "threats": {
+  "Zur, Eternal Schemer": 12,
+  "Overlord of the Hauntwoods": 84,
+  "Otter Token": 19,
+  "Monk Token": 4,
+  "Mosswood Dreadknight": 24,
+  "Sentinel of the Nameless City": 8,
+  "Demon Token": 12,
+  "Beza, the Bounding Spring": 40,
+  "Mightform Harmonizer": 38,
+  "Kaito, Bane of Nightmares": 36,
+  "Deep-Cavern Bat": 6,
+  "Restless Reef": 8,
+  "Spyglass Siren": 10,
+  "Gix, Yawgmoth Praetor": 6,
+  "Llanowar Elves": 6,
+  "Hushwood Verge": 12,
+  "Plains": 8,
+  "Forest": 36,
+  "Temple Garden": 4,
+  "Badgermole Cub": 20,
+  "Souls of the Lost": 36,
+  "Hollow Marauder": 16,
+  "Overlord of the Balemurk": 10,
+  "Cenote Scout": 4,
+  "Skycoach Conductor": 8,
+  "Voice of Victory": 4,
+  "Warrior Token": 16,
+  "Quantum Riddler": 26,
+  "Aang, Swift Savior": 6,
+  "Emberheart Challenger": 24,
+  "Heartfire Hero": 8,
+  "Screaming Nemesis": 6,
+  "Magebane Lizard": 2,
+  "Sazh's Chocobo": 24,
+  "Ba Sing Se": 4,
+  "Faerie Mastermind": 30,
+  "Restless Cottage": 8,
+  "Dyadrine, Synthesis Amalgam": 8,
+  "Insect Token": 16,
+  "Atraxa, Grand Unifier": 14
+ },
+ "builtinStarted": true
+}

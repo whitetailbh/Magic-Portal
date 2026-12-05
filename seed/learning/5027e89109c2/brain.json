@@ -1,0 +1,415 @@
+{
+ "key": "5027e89109c2",
+ "name": "The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)",
+ "archetype": "Control",
+ "decklist": [
+  "3 Phlage, Titan of Fire's Fury",
+  "4 Arid Mesa",
+  "4 Flooded Strand",
+  "1 Mountain",
+  "1 Minamo, School at Water's Edge",
+  "1 Monumental Henge",
+  "4 The One Ring",
+  "1 Invert Polarity",
+  "2 Steam Vents",
+  "2 Lórien Revealed",
+  "1 Supreme Verdict",
+  "1 Thundering Falls",
+  "4 Force of Negation",
+  "1 Mystic Gate",
+  "2 Dress Down",
+  "4 Subtlety",
+  "1 Island",
+  "4 Counterspell",
+  "3 Tune the Narrative",
+  "1 Spell Snare",
+  "2 Teferi, Time Raveler",
+  "4 Galvanic Discharge",
+  "1 Elegant Parlor",
+  "3 Wrath of the Skies",
+  "1 Scalding Tarn",
+  "1 Meticulous Archive",
+  "2 Hallowed Fountain",
+  "1 Plains",
+  "sideboard: 1 Mystical Dispute",
+  "sideboard: 1 Soul-Guide Lantern",
+  "sideboard: 1 Phlage, Titan of Fire's Fury",
+  "sideboard: 1 Invert Polarity",
+  "sideboard: 1 Supreme Verdict",
+  "sideboard: 3 Consign to Memory",
+  "sideboard: 1 Wrath of the Skies",
+  "sideboard: 1 Commandeer",
+  "sideboard: 3 Drannith Magistrate",
+  "sideboard: 2 Celestial Purge"
+ ],
+ "games": [
+  {
+   "id": "train-3-3595904258102",
+   "date": "2026-12-05T03:00:56.698986938Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3598047965705",
+   "date": "2026-12-05T03:00:58.842848803Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3600851067798",
+   "date": "2026-12-05T03:01:01.648309987Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3604075118705",
+   "date": "2026-12-05T03:01:04.872097205Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3605880265571",
+   "date": "2026-12-05T03:01:06.675095769Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3612772326481",
+   "date": "2026-12-05T03:01:13.567360940Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3615917471865",
+   "date": "2026-12-05T03:01:16.714923478Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3618136330746",
+   "date": "2026-12-05T03:01:18.934128509Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3620172328962",
+   "date": "2026-12-05T03:01:20.975150926Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3625079707255",
+   "date": "2026-12-05T03:01:25.874908089Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3627686636944",
+   "date": "2026-12-05T03:01:28.484223353Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3633699969001",
+   "date": "2026-12-05T03:01:34.495061191Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3635813769007",
+   "date": "2026-12-05T03:01:36.608844304Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3639403302018",
+   "date": "2026-12-05T03:01:40.200555943Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3641062149342",
+   "date": "2026-12-05T03:01:41.857024300Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3643431817323",
+   "date": "2026-12-05T03:01:44.230906158Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3645920925369",
+   "date": "2026-12-05T03:01:46.715848619Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3647640282229",
+   "date": "2026-12-05T03:01:48.435197517Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3651968246964",
+   "date": "2026-12-05T03:01:52.763197092Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3653824605663",
+   "date": "2026-12-05T03:01:54.619424614Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Orc Army Token"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 7 creatures, 4 removal, 9 counterspells, average mana value 2.7).",
+   "created": "2026-12-05T03:00:56.704330266Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rhino Token;Grief;Nadu, Winged Wisdom;Orc Army Token",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false, ALWAYS_COUNTER_OTHER_COUNTERSPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:01:06.687410106Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "50",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rhino Token;Grief;Nadu, Winged Wisdom;Orc Army Token",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: CHANCE_TO_COUNTER_CMC_2 60 → 50. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:01:20.987436411Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rhino Token;Grief;Nadu, Winged Wisdom;Sheoldred, the Apocalypse",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "Tuning v3 won 2 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:01:36.613522911Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rhino Token;Sheoldred, the Apocalypse;Grief;Nadu, Winged Wisdom",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "Tuning v4 won 0 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:01:46.719448650Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Galvanic Discharge": [
+   14,
+   8
+  ],
+  "Teferi, Time Raveler": [
+   12,
+   7
+  ],
+  "Dress Down": [
+   9,
+   6
+  ],
+  "Phlage, Titan of Fire's Fury": [
+   14,
+   9
+  ],
+  "Tune the Narrative": [
+   12,
+   6
+  ],
+  "Subtlety": [
+   11,
+   3
+  ],
+  "Supreme Verdict": [
+   2,
+   1
+  ],
+  "Force of Negation": [
+   8,
+   5
+  ],
+  "Lórien Revealed": [
+   4,
+   2
+  ],
+  "Counterspell": [
+   8,
+   4
+  ],
+  "Invert Polarity": [
+   1,
+   1
+  ],
+  "Spell Snare": [
+   1,
+   1
+  ]
+ },
+ "threats": {
+  "Orc Army Token": 9,
+  "Grief": 36,
+  "Orcish Bowmasters": 8,
+  "Springheart Nantuko": 27,
+  "Insect Token": 20,
+  "Nadu, Winged Wisdom": 112,
+  "Endurance": 3,
+  "Delighted Halfling": 31,
+  "Dryad Arbor": 3,
+  "Rhino Token": 48,
+  "Sheoldred, the Apocalypse": 40,
+  "Sorin of House Markov": 2,
+  "Suncleanser": 8,
+  "Cityscape Leveler": 32,
+  "Wurmcoil Engine": 12,
+  "Chromatic Sphere": 2,
+  "Construct Token": 24,
+  "Haywire Mite": 4
+ },
+ "builtinStarted": true
+}

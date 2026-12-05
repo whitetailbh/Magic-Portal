@@ -1,0 +1,420 @@
+{
+ "key": "6330b5240f2e",
+ "name": "Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Planar Genesis",
+  "4 Eldritch Evolution",
+  "1 Flooded Strand",
+  "4 Consign to Memory",
+  "1 Hooting Mandrills",
+  "3 Hedge Maze",
+  "1 Breeding Pool",
+  "4 Misty Rainforest",
+  "2 Veil of Summer",
+  "1 Endurance",
+  "1 Island",
+  "2 Forest",
+  "2 Generous Ent",
+  "4 Summoner's Pact",
+  "2 Ghalta, Stampede Tyrant",
+  "1 Atraxa, Grand Unifier",
+  "3 Pact of Negation",
+  "4 Allosaurus Rider",
+  "2 Nature's Claim",
+  "1 Griselbrand",
+  "1 Scalding Tarn",
+  "1 Xenagos, God of Revels",
+  "1 Preordain",
+  "4 Neoform",
+  "1 Ureni, the Song Unending",
+  "2 Disciple of Freyalise",
+  "1 Boseiju, Who Endures",
+  "1 Bridgeworks Battle",
+  "1 Windswept Heath",
+  "sideboard: 4 Mystical Dispute",
+  "sideboard: 1 Abhorrent Oculus",
+  "sideboard: 2 Veil of Summer",
+  "sideboard: 1 Elesh Norn, Grand Cenobite",
+  "sideboard: 1 Into the Flood Maw",
+  "sideboard: 1 Hooting Mandrills",
+  "sideboard: 2 Thundertrap Trainer",
+  "sideboard: 1 Pact of Negation",
+  "sideboard: 2 Nature's Claim"
+ ],
+ "games": [
+  {
+   "id": "train-0-3815571735439",
+   "date": "2026-12-05T03:04:36.366820534Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3818333094670",
+   "date": "2026-12-05T03:04:39.127977092Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3820829622501",
+   "date": "2026-12-05T03:04:41.624373409Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3823984464544",
+   "date": "2026-12-05T03:04:44.779303371Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3827016751430",
+   "date": "2026-12-05T03:04:47.816368981Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3828882754387",
+   "date": "2026-12-05T03:04:49.677537343Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3831023010573",
+   "date": "2026-12-05T03:04:51.818035904Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3834746800650",
+   "date": "2026-12-05T03:04:55.541657785Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3837004235338",
+   "date": "2026-12-05T03:04:57.798967630Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3838692401982",
+   "date": "2026-12-05T03:04:59.487601894Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3841979954212",
+   "date": "2026-12-05T03:05:02.779450139Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3845164293257",
+   "date": "2026-12-05T03:05:05.959227649Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3846711023506",
+   "date": "2026-12-05T03:05:07.506864217Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3849084358420",
+   "date": "2026-12-05T03:05:09.879635101Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3850713777711",
+   "date": "2026-12-05T03:05:11.508636375Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3853180283786",
+   "date": "2026-12-05T03:05:13.976802175Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3856960563871",
+   "date": "2026-12-05T03:05:17.755550020Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3858575025831",
+   "date": "2026-12-05T03:05:19.369840878Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3860392342777",
+   "date": "2026-12-05T03:05:21.187115013Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3861936085065",
+   "date": "2026-12-05T03:05:22.731149936Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Basking Broodscale;Writhing Chrysalis;Glaring Fleshraker"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 16 creatures, 2 removal, 7 counterspells, average mana value 3.2).",
+   "created": "2026-12-05T03:04:36.374012412Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "51",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Psychic Frog;Primeval Titan;Thief of Existence;Writhing Chrysalis",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "45"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB 40 → 51, CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 45. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:04:47.827302291Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "52",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "51",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Psychic Frog;Primeval Titan;Writhing Chrysalis;Thief of Existence",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "45"
+   },
+   "rationale": "v2 went 1-3. Building on v2 (best so far, 25% wins), trying: FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1 70 → 52. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:04:57.804030386Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "41",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "52",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "51",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Psychic Frog;Superior Spider-Man;Primeval Titan;Writhing Chrysalis",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "45"
+   },
+   "rationale": "v3 went 2-2. Building on v3 (best so far, 50% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 60 → 41. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:05:07.525367889Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "52",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "51",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Psychic Frog;Basking Broodscale;Superior Spider-Man;Kaheera, the Orphanguard",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "45"
+   },
+   "rationale": "Tuning v4 won 0 of 4 games, clearly worse than v3 (50%), so it was rolled back to v3.",
+   "created": "2026-12-05T03:05:17.775944751Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Planar Genesis": [
+   11,
+   2
+  ],
+  "Pact of Negation": [
+   5,
+   1
+  ],
+  "Hooting Mandrills": [
+   3,
+   1
+  ],
+  "Endurance": [
+   3,
+   0
+  ],
+  "Eldritch Evolution": [
+   5,
+   3
+  ],
+  "Consign to Memory": [
+   6,
+   1
+  ],
+  "Nature's Claim": [
+   4,
+   1
+  ],
+  "Allosaurus Rider": [
+   3,
+   2
+  ],
+  "Preordain": [
+   4,
+   0
+  ],
+  "Ghalta, Stampede Tyrant": [
+   1,
+   1
+  ],
+  "Generous Ent": [
+   1,
+   0
+  ]
+ },
+ "threats": {
+  "Writhing Chrysalis": 46,
+  "Basking Broodscale": 66,
+  "Glaring Fleshraker": 44,
+  "Psychic Frog": 86,
+  "Superior Spider-Man": 48,
+  "Thief of Existence": 28,
+  "Construct Token": 8,
+  "Thought-Knot Seer": 8,
+  "Aftermath Analyst": 2,
+  "Icetill Explorer": 12,
+  "Primeval Titan": 36,
+  "Solitude": 32,
+  "Quantum Riddler": 16,
+  "Fanatic of Rhonas": 6,
+  "Slumbering Trudge": 24,
+  "Drowner of Truth": 14,
+  "Ragavan, Nimble Pilferer": 32,
+  "Voice of Victory": 10,
+  "Warrior Token": 24,
+  "Ocelot Pride": 8,
+  "Cat Token": 4,
+  "Fallaji Archaeologist": 4,
+  "Ranger-Captain of Eos": 30,
+  "Sowing Mycospawn": 6,
+  "Kaheera, the Orphanguard": 48,
+  "Haywire Mite": 8,
+  "Walking Ballista": 2
+ },
+ "builtinStarted": true
+}

@@ -1,0 +1,377 @@
+{
+ "key": "b320ff5a9be8",
+ "name": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Basking Broodscale",
+  "4 Grove of the Burnwillows",
+  "1 Talisman of Impulse",
+  "1 Springleaf Drum",
+  "1 Wooded Foothills",
+  "4 Malevolent Rumble",
+  "4 Kozilek's Command",
+  "1 Misty Rainforest",
+  "1 Verdant Catacombs",
+  "1 Commercial District",
+  "4 Ancient Stirrings",
+  "3 Emrakul, the Promised End",
+  "2 Forest",
+  "1 Cavern of Souls",
+  "4 Eldrazi Temple",
+  "3 Glaring Fleshraker",
+  "3 Blade of the Bloodchief",
+  "1 Haywire Mite",
+  "1 Stomping Ground",
+  "1 Gemstone Caverns",
+  "4 Writhing Chrysalis",
+  "1 Soul-Guide Lantern",
+  "1 Pithing Needle",
+  "2 Vexing Bauble",
+  "1 Boseiju, Who Endures",
+  "4 Urza's Saga",
+  "1 Windswept Heath",
+  "1 Walking Ballista",
+  "sideboard: 2 Damping Sphere",
+  "sideboard: 3 Unholy Heat",
+  "sideboard: 1 Vexing Bauble",
+  "sideboard: 1 Soulless Jailer",
+  "sideboard: 1 Boseiju, Who Endures",
+  "sideboard: 1 Gemstone Caverns",
+  "sideboard: 2 Nature's Claim",
+  "sideboard: 2 Thief of Existence",
+  "sideboard: 1 Life from the Loam",
+  "sideboard: 1 Whipflare"
+ ],
+ "games": [
+  {
+   "id": "train-1-4048294654679",
+   "date": "2026-12-05T03:08:29.089352187Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4051632409317",
+   "date": "2026-12-05T03:08:32.427104778Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4058421615139",
+   "date": "2026-12-05T03:08:39.216635626Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4063640384625",
+   "date": "2026-12-05T03:08:44.435066161Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4069937259231",
+   "date": "2026-12-05T03:08:50.732130300Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4071404413508",
+   "date": "2026-12-05T03:08:52.199134523Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4073493606253",
+   "date": "2026-12-05T03:08:54.288278980Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4078065942068",
+   "date": "2026-12-05T03:08:58.860849902Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4080662729355",
+   "date": "2026-12-05T03:09:01.457562681Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4091500386836",
+   "date": "2026-12-05T03:09:12.300631204Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4096272253449",
+   "date": "2026-12-05T03:09:17.067106539Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4099476243375",
+   "date": "2026-12-05T03:09:20.270878035Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4102500305029",
+   "date": "2026-12-05T03:09:23.298924628Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4111138908686",
+   "date": "2026-12-05T03:09:31.934177561Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4113753799862",
+   "date": "2026-12-05T03:09:34.548582673Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4120196283969",
+   "date": "2026-12-05T03:09:40.991129736Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4126849413373",
+   "date": "2026-12-05T03:09:47.644208339Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4130533334010",
+   "date": "2026-12-05T03:09:51.328232163Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4135992362127",
+   "date": "2026-12-05T03:09:56.787178704Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4138484460480",
+   "date": "2026-12-05T03:09:59.279253415Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 16 creatures, 8 removal, 0 counterspells, average mana value 2.8).",
+   "created": "2026-12-05T03:08:29.092115494Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "41",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 30 → 41. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:08:50.743084473Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "41",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "42"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 42. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:01.464364544Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "32",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "41",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "42",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6"
+   },
+   "rationale": "v3 went 3-1. Building on v3 (best so far, 75% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 45 → 32, HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 6. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:23.307439325Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "63",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "41",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "42",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "58"
+   },
+   "rationale": "v2 went 3-2. Building on v3 (best so far, 75% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 45 → 63, TOKEN_GENERATION_ABILITY_CHANCE 80 → 58. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:51.331832311Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Writhing Chrysalis": [
+   16,
+   8
+  ],
+  "Soul-Guide Lantern": [
+   5,
+   0
+  ],
+  "Kozilek's Command": [
+   15,
+   6
+  ],
+  "Glaring Fleshraker": [
+   17,
+   8
+  ],
+  "Malevolent Rumble": [
+   19,
+   9
+  ],
+  "Talisman of Impulse": [
+   9,
+   4
+  ],
+  "Walking Ballista": [
+   4,
+   2
+  ],
+  "Ancient Stirrings": [
+   10,
+   5
+  ],
+  "Blade of the Bloodchief": [
+   10,
+   4
+  ],
+  "Basking Broodscale": [
+   14,
+   7
+  ],
+  "Vexing Bauble": [
+   7,
+   2
+  ],
+  "Pithing Needle": [
+   2,
+   0
+  ],
+  "Haywire Mite": [
+   7,
+   5
+  ]
+ },
+ "threats": {
+  "Psychic Frog": 26,
+  "Phelia, Exuberant Shepherd": 4,
+  "Subtlety": 6,
+  "Thief of Existence": 12,
+  "Hall of Storm Giants": 98,
+  "Sowing Mycospawn": 78,
+  "Ulamog, the Ceaseless Hunger": 24,
+  "Drowner of Truth": 14,
+  "Slumbering Trudge": 12,
+  "Disciple of Freyalise": 6,
+  "Delighted Halfling": 12,
+  "Construct Token": 18,
+  "Griselbrand": 7,
+  "Kaheera, the Orphanguard": 78,
+  "Monastery Swiftspear": 8,
+  "Dragon's Rage Channeler": 20,
+  "Slickshot Show-Off": 2,
+  "Atraxa, Grand Unifier": 7,
+  "Ragavan, Nimble Pilferer": 2,
+  "Solitude": 8
+ },
+ "builtinStarted": true
+}

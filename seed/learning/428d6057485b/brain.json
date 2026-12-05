@@ -1,0 +1,372 @@
+{
+ "key": "428d6057485b",
+ "name": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Virtue of Strength",
+  "4 Aftermath Analyst",
+  "4 Mountain",
+  "1 Echoing Deeps",
+  "4 Nissa, Resurgent Animist",
+  "4 Ill-Timed Explosion",
+  "3 Worldsoul's Rage",
+  "4 Brokers Hideout",
+  "3 Spelunking",
+  "1 Shigeki, Jukai Visionary",
+  "2 Riveteers Overlook",
+  "4 Maestros Theater",
+  "4 Memory Deluge",
+  "3 Cabaretti Courtyard",
+  "3 Fires of Victory",
+  "6 Island",
+  "6 Forest",
+  "sideboard: 2 Turn the Earth",
+  "sideboard: 1 Doppelgang",
+  "sideboard: 2 Bonny Pall, Clearcutter",
+  "sideboard: 1 Colossal Skyturtle",
+  "sideboard: 2 Vampires' Vengeance",
+  "sideboard: 1 Titan of Industry",
+  "sideboard: 3 Negate",
+  "sideboard: 3 Pick Your Poison"
+ ],
+ "games": [
+  {
+   "id": "train-3-4138056392693",
+   "date": "2026-12-05T03:09:58.850884877Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4139996190749",
+   "date": "2026-12-05T03:10:00.791095041Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4142122094263",
+   "date": "2026-12-05T03:10:02.916714941Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4143786363295",
+   "date": "2026-12-05T03:10:04.581079141Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4145648348292",
+   "date": "2026-12-05T03:10:06.443053839Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4147864189337",
+   "date": "2026-12-05T03:10:08.658746478Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4151553186716",
+   "date": "2026-12-05T03:10:12.348089604Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4155839799033",
+   "date": "2026-12-05T03:10:16.634571590Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4158364239801",
+   "date": "2026-12-05T03:10:19.158982981Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4160388746013",
+   "date": "2026-12-05T03:10:21.183426808Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4165778695164",
+   "date": "2026-12-05T03:10:26.573475735Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4167946761903",
+   "date": "2026-12-05T03:10:28.742408171Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4170724191205",
+   "date": "2026-12-05T03:10:31.518767095Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4172762109975",
+   "date": "2026-12-05T03:10:33.556839371Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4177667799462",
+   "date": "2026-12-05T03:10:38.462691944Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4180736284101",
+   "date": "2026-12-05T03:10:41.534147596Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4187086837316",
+   "date": "2026-12-05T03:10:47.882235407Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4190089408103",
+   "date": "2026-12-05T03:10:50.884238496Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4192261695407",
+   "date": "2026-12-05T03:10:53.056541987Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4195574798580",
+   "date": "2026-12-05T03:10:56.370580099Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 9 creatures, 3 removal, 0 counterspells, average mana value 3.4).",
+   "created": "2026-12-05T03:09:58.854155977Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "16",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "45"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 16, MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 45. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:06.446678298Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "16",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "30"
+   },
+   "rationale": "v2 went 0-4. Building on v2 (best so far, 0% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 45 → 29. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:19.170001558Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "16",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "30",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6"
+   },
+   "rationale": "v3 went 0-4. Building on v3 (best so far, 0% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 6, ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:31.521949780Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "16",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "30",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "66"
+   },
+   "rationale": "v4 went 1-4. Building on v4 (best so far, 20% wins), trying: CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 66. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:50.888593372Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Memory Deluge": [
+   7,
+   1
+  ],
+  "Aftermath Analyst": [
+   17,
+   1
+  ],
+  "Spelunking": [
+   14,
+   1
+  ],
+  "Nissa, Resurgent Animist": [
+   15,
+   1
+  ],
+  "Shigeki, Jukai Visionary": [
+   6,
+   1
+  ],
+  "Virtue of Strength": [
+   9,
+   1
+  ],
+  "Ill-Timed Explosion": [
+   10,
+   1
+  ],
+  "Fires of Victory": [
+   7,
+   1
+  ],
+  "Worldsoul's Rage": [
+   6,
+   1
+  ]
+ },
+ "threats": {
+  "Spyglass Siren": 34,
+  "Deep-Cavern Bat": 14,
+  "Gix, Yawgmoth Praetor": 18,
+  "Kaito, Bane of Nightmares": 12,
+  "Resolute Reinforcements": 2,
+  "Soldier Token": 2,
+  "Warden of the Inner Sky": 46,
+  "Voldaren Epicure": 2,
+  "Knight-Errant of Eos": 10,
+  "Heartfire Hero": 18,
+  "Emberheart Challenger": 94,
+  "Manifold Mouse": 42,
+  "Screaming Nemesis": 54,
+  "Monastery Swiftspear": 34,
+  "Insect Token": 24,
+  "Overlord of the Hauntwoods": 24,
+  "Raffine, Scheming Seer": 38,
+  "Sheoldred, the Apocalypse": 8,
+  "Thalia, Guardian of Thraben": 4,
+  "Rona, Tolarian Obliterator": 26,
+  "Dennick, Pious Apparition": 12,
+  "Dennick, Pious Apprentice": 4,
+  "Topiary Stomper": 50,
+  "Atraxa, Grand Unifier": 28,
+  "Awakened Skyclave": 16,
+  "Rona, Herald of Invasion": 20,
+  "Samurai Token": 244,
+  "Archangel of Wrath": 74,
+  "Imodane's Recruiter": 10,
+  "Fear of Missing Out": 12,
+  "Steamcore Scholar": 8,
+  "Abhorrent Oculus": 20,
+  "Duelist of the Mind": 7,
+  "Restless Anchorage": 8,
+  "Phyrexian Mite Token": 20,
+  "Lumbering Worldwagon": 50,
+  "Zur, Eternal Schemer": 4,
+  "Horned Loch-Whale": 12
+ },
+ "builtinStarted": true
+}

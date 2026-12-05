@@ -1,0 +1,362 @@
+{
+ "key": "6f5515e63ecb",
+ "name": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Go for the Throat",
+  "4 Llanowar Wastes",
+  "4 Restless Cottage",
+  "1 Dreams of Steel and Oil",
+  "1 Sentinel of the Nameless City",
+  "4 Mosswood Dreadknight",
+  "3 Duress",
+  "2 Underground Mortuary",
+  "3 Cut Down",
+  "2 Glissa Sunslayer",
+  "3 Unholy Annex // Ritual Chamber",
+  "3 Anoint with Affliction",
+  "7 Swamp",
+  "2 Fountainport",
+  "4 Archfiend of the Dross",
+  "4 Blooming Marsh",
+  "2 Tranquil Frillback",
+  "4 Caustic Bronco",
+  "3 Forest",
+  "sideboard: 1 Harvester of Misery",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 1 Dreams of Steel and Oil",
+  "sideboard: 2 Liliana of the Veil",
+  "sideboard: 1 Duress",
+  "sideboard: 2 Tear Asunder",
+  "sideboard: 2 Choking Miasma",
+  "sideboard: 2 Nissa, Ascended Animist",
+  "sideboard: 1 Tranquil Frillback",
+  "sideboard: 1 Gix's Command"
+ ],
+ "games": [
+  {
+   "id": "train-1-4409351180888",
+   "date": "2026-12-05T03:14:30.147050990Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4412224211420",
+   "date": "2026-12-05T03:14:33.019174063Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4414554504072",
+   "date": "2026-12-05T03:14:35.349229430Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4416417178795",
+   "date": "2026-12-05T03:14:37.213379380Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4418787400440",
+   "date": "2026-12-05T03:14:39.582437318Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4420466042427",
+   "date": "2026-12-05T03:14:41.260989805Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4423268209838",
+   "date": "2026-12-05T03:14:44.065052802Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4425169412040",
+   "date": "2026-12-05T03:14:45.964161958Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4427392291197",
+   "date": "2026-12-05T03:14:48.186985819Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4429020241705",
+   "date": "2026-12-05T03:14:49.838714215Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4431648781955",
+   "date": "2026-12-05T03:14:52.443469487Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4435088227201",
+   "date": "2026-12-05T03:14:55.883443678Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4437471456838",
+   "date": "2026-12-05T03:14:58.268985949Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4440002458886",
+   "date": "2026-12-05T03:15:00.797122883Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4442167431298",
+   "date": "2026-12-05T03:15:02.962136875Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4443484650609",
+   "date": "2026-12-05T03:15:04.279486878Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4445412289387",
+   "date": "2026-12-05T03:15:06.207144976Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4447158342025",
+   "date": "2026-12-05T03:15:07.953052221Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4448476508992",
+   "date": "2026-12-05T03:15:09.271167355Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4450684923755",
+   "date": "2026-12-05T03:15:11.479782628Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 17 creatures, 10 removal, 0 counterspells, average mana value 2.7).",
+   "created": "2026-12-05T03:14:30.150795719Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "8",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 30 → 8. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:39.591144255Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "19",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 8 → 19. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:48.199691982Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "8",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "17",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v2 went 3-2. Building on v2 (best so far, 60% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 17, AI_IN_DANGER_THRESHOLD 4 → 3. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:00.806037379Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "8",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "17",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v4 went 3-1. Building on v4 (best so far, 75% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:07.956997465Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Go for the Throat": [
+   16,
+   9
+  ],
+  "Glissa Sunslayer": [
+   7,
+   5
+  ],
+  "Mosswood Dreadknight": [
+   9,
+   5
+  ],
+  "Duress": [
+   12,
+   5
+  ],
+  "Caustic Bronco": [
+   11,
+   5
+  ],
+  "Anoint with Affliction": [
+   8,
+   4
+  ],
+  "Cut Down": [
+   9,
+   5
+  ],
+  "Archfiend of the Dross": [
+   12,
+   6
+  ],
+  "Sentinel of the Nameless City": [
+   6,
+   4
+  ],
+  "Dreams of Steel and Oil": [
+   6,
+   4
+  ]
+ },
+ "threats": {
+  "Heartfire Hero": 17,
+  "Screaming Nemesis": 18,
+  "Phyrexian Horror Token": 72,
+  "Topiary Stomper": 22,
+  "Awakened Skyclave": 22,
+  "Atraxa, Grand Unifier": 20,
+  "Inti, Seneschal of the Sun": 4,
+  "Aclazotz, Deepest Betrayal": 34,
+  "Bat Token": 4,
+  "Citizen Token": 1,
+  "Tishana's Tidebinder": 6,
+  "Restless Reef": 8,
+  "Enduring Curiosity": 8,
+  "Faerie Mastermind": 24,
+  "Kaito, Bane of Nightmares": 6,
+  "Hired Claw": 50,
+  "Phyrexian Token": 16,
+  "Beast Token": 18,
+  "Archangel of Wrath": 6,
+  "Ertai Resurrected": 12,
+  "Lord Skitter, Sewer King": 6,
+  "Emberheart Challenger": 12,
+  "Monastery Swiftspear": 2,
+  "Spyglass Siren": 7,
+  "Manifold Mouse": 4,
+  "Slogurk, the Overslime": 14,
+  "Titania, Voice of Gaea": 6
+ },
+ "builtinStarted": true
+}

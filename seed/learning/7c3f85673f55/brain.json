@@ -1,0 +1,426 @@
+{
+ "key": "7c3f85673f55",
+ "name": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+ "archetype": "Control",
+ "decklist": [
+  "1 Hall of Storm Giants",
+  "2 Arid Mesa",
+  "4 Flooded Strand",
+  "1 Monumental Henge",
+  "1 Otawara, Soaring City",
+  "1 Polluted Delta",
+  "1 Steam Vents",
+  "2 Lórien Revealed",
+  "2 Supreme Verdict",
+  "1 Thundering Falls",
+  "1 Stern Scolding",
+  "2 Force of Negation",
+  "1 Mystic Gate",
+  "1 Subtlety",
+  "2 Island",
+  "2 Counterspell",
+  "4 Narset, Parter of Veils",
+  "1 Stock Up",
+  "4 Orim's Chant",
+  "4 Teferi, Time Raveler",
+  "2 Spell Snare",
+  "1 Geier Reach Sanitarium",
+  "1 Scalding Tarn",
+  "1 Isochron Scepter",
+  "2 Consult the Star Charts",
+  "4 Solitude",
+  "2 Day's Undoing",
+  "2 Meticulous Archive",
+  "2 Hallowed Fountain",
+  "2 Plains",
+  "3 Prismatic Ending",
+  "sideboard: 3 Mystical Dispute",
+  "sideboard: 2 Fire Magic",
+  "sideboard: 4 Consign to Memory",
+  "sideboard: 2 Surgical Extraction",
+  "sideboard: 1 Kaheera, the Orphanguard",
+  "sideboard: 1 Disruptor Flute",
+  "sideboard: 1 Celestial Purge",
+  "sideboard: 1 Temporary Lockdown"
+ ],
+ "games": [
+  {
+   "id": "train-1-3669564250255",
+   "date": "2026-12-05T03:02:10.359107458Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3674848314162",
+   "date": "2026-12-05T03:02:15.643145560Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3680663017431",
+   "date": "2026-12-05T03:02:21.463599687Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3685094197175",
+   "date": "2026-12-05T03:02:25.889085987Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3687866725287",
+   "date": "2026-12-05T03:02:28.662549659Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3691058957807",
+   "date": "2026-12-05T03:02:31.855166369Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3694684542999",
+   "date": "2026-12-05T03:02:35.479513424Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3703490092418",
+   "date": "2026-12-05T03:02:44.285160927Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3705851250016",
+   "date": "2026-12-05T03:02:46.646246595Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3709252317135",
+   "date": "2026-12-05T03:02:50.047178245Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3712314980623",
+   "date": "2026-12-05T03:02:53.109877719Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3726395382384",
+   "date": "2026-12-05T03:03:07.190628078Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3732582953384",
+   "date": "2026-12-05T03:03:13.379084644Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3742214662003",
+   "date": "2026-12-05T03:03:23.009867409Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3744121452878",
+   "date": "2026-12-05T03:03:24.916325026Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3747113321409",
+   "date": "2026-12-05T03:03:27.908164013Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3752057264299",
+   "date": "2026-12-05T03:03:32.852280592Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3754842313417",
+   "date": "2026-12-05T03:03:35.637137894Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3760236483607",
+   "date": "2026-12-05T03:03:41.034649362Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3766124285993",
+   "date": "2026-12-05T03:03:46.919359290Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Monastery Swiftspear;Dragon's Rage Channeler"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 5 creatures, 5 removal, 7 counterspells, average mana value 2.7).",
+   "created": "2026-12-05T03:02:10.371888495Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Ulamog, the Ceaseless Hunger;Griselbrand;Drowner of Truth;Dryad Arbor",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "10"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false, MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 10. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:02:28.751295255Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Ulamog, the Ceaseless Hunger;Writhing Chrysalis;Griselbrand;Drowner of Truth",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "10",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 2-2. Building on v2 (best so far, 50% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:02:46.653374477Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Writhing Chrysalis;Ulamog, the Ceaseless Hunger;Primeval Titan;Quantum Riddler",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "10"
+   },
+   "rationale": "Tuning v3 won 1 of 4 games, clearly worse than v2 (50%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:03:13.398170173Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Quantum Riddler;Writhing Chrysalis;Primeval Titan;Construct Token",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "10"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v2 (50%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:03:32.860154476Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Consult the Star Charts": [
+   15,
+   3
+  ],
+  "Force of Negation": [
+   14,
+   5
+  ],
+  "Narset, Parter of Veils": [
+   15,
+   4
+  ],
+  "Counterspell": [
+   9,
+   2
+  ],
+  "Solitude": [
+   18,
+   5
+  ],
+  "Spell Snare": [
+   8,
+   2
+  ],
+  "Supreme Verdict": [
+   8,
+   1
+  ],
+  "Lórien Revealed": [
+   6,
+   2
+  ],
+  "Teferi, Time Raveler": [
+   16,
+   6
+  ],
+  "Subtlety": [
+   5,
+   0
+  ],
+  "Orim's Chant": [
+   4,
+   0
+  ],
+  "Stock Up": [
+   9,
+   3
+  ],
+  "Stern Scolding": [
+   4,
+   1
+  ]
+ },
+ "threats": {
+  "Monastery Swiftspear": 22,
+  "Dragon's Rage Channeler": 10,
+  "Griselbrand": 42,
+  "Psychic Frog": 42,
+  "Dryad Arbor": 26,
+  "Ulamog, the Ceaseless Hunger": 48,
+  "Fanatic of Rhonas": 4,
+  "Sowing Mycospawn": 18,
+  "Drowner of Truth": 28,
+  "Slumbering Trudge": 12,
+  "Primeval Titan": 60,
+  "Writhing Chrysalis": 64,
+  "Thought-Knot Seer": 24,
+  "Construct Token": 54,
+  "Phelia, Exuberant Shepherd": 4,
+  "Emperor of Bones": 16,
+  "Quantum Riddler": 72,
+  "Hydroelectric Specimen": 12,
+  "Basking Broodscale": 30,
+  "Haywire Mite": 8,
+  "Slickshot Show-Off": 2,
+  "Thundertrap Trainer": 3,
+  "Atraxa, Grand Unifier": 14
+ },
+ "builtinStarted": true
+}

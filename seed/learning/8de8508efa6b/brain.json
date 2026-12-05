@@ -1,0 +1,343 @@
+{
+ "key": "8de8508efa6b",
+ "name": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+ "archetype": "Burn",
+ "decklist": [
+  "4 Monastery Swiftspear",
+  "4 Hired Claw",
+  "4 Emberheart Challenger",
+  "15 Mountain",
+  "4 Screaming Nemesis",
+  "4 Lightning Strike",
+  "4 Rockface Village",
+  "2 Witchstalker Frenzy",
+  "4 Burst Lightning",
+  "4 Monstrous Rage",
+  "3 Soulstone Sanctuary",
+  "4 Manifold Mouse",
+  "4 Heartfire Hero",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 2 Witchstalker Frenzy",
+  "sideboard: 4 Lithomantic Barrage",
+  "sideboard: 3 Torch the Tower",
+  "sideboard: 4 Sunspine Lynx"
+ ],
+ "games": [
+  {
+   "id": "train-3-4360044144409",
+   "date": "2026-12-05T03:13:40.838727136Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4361548176436",
+   "date": "2026-12-05T03:13:42.342781479Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4367174876321",
+   "date": "2026-12-05T03:13:47.969584621Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4369528286087",
+   "date": "2026-12-05T03:13:50.322954177Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4372452340490",
+   "date": "2026-12-05T03:13:53.247187442Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4374108150667",
+   "date": "2026-12-05T03:13:54.902624053Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4376164318780",
+   "date": "2026-12-05T03:13:56.959040169Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4378304166245",
+   "date": "2026-12-05T03:13:59.098773821Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4380108256381",
+   "date": "2026-12-05T03:14:00.903380282Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4381862554017",
+   "date": "2026-12-05T03:14:02.657297383Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4384476401115",
+   "date": "2026-12-05T03:14:05.271143414Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4386372242641",
+   "date": "2026-12-05T03:14:07.166946806Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4388964389441",
+   "date": "2026-12-05T03:14:09.759248897Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4390400793636",
+   "date": "2026-12-05T03:14:11.195472462Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4391992493664",
+   "date": "2026-12-05T03:14:12.787188574Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4393108741375",
+   "date": "2026-12-05T03:14:13.903362599Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4394724237593",
+   "date": "2026-12-05T03:14:15.519026424Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4397263685588",
+   "date": "2026-12-05T03:14:18.058635736Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4399816054240",
+   "date": "2026-12-05T03:14:20.612947814Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4402049417286",
+   "date": "2026-12-05T03:14:22.844286321Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "Starting settings for a Burn deck (detected from the list: 24 creatures, 14 removal, 0 counterspells, average mana value 1.7).",
+   "created": "2026-12-05T03:13:40.841243725Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: PLAY_AGGRO true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:13:53.255499341Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "2",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 3 → 2. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:00.912722743Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "5"
+   },
+   "rationale": "v2 went 5-0. Building on v2 (best so far, 100% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 5. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:11.208084986Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "5"
+   },
+   "rationale": "v2 went 6-0. Building on v2 (best so far, 100% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 5. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:20.621203383Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Lightning Strike": [
+   11,
+   8
+  ],
+  "Manifold Mouse": [
+   14,
+   12
+  ],
+  "Hired Claw": [
+   15,
+   10
+  ],
+  "Monastery Swiftspear": [
+   15,
+   12
+  ],
+  "Witchstalker Frenzy": [
+   3,
+   2
+  ],
+  "Emberheart Challenger": [
+   12,
+   8
+  ],
+  "Screaming Nemesis": [
+   14,
+   11
+  ],
+  "Heartfire Hero": [
+   12,
+   7
+  ],
+  "Burst Lightning": [
+   8,
+   7
+  ],
+  "Monstrous Rage": [
+   6,
+   4
+  ]
+ },
+ "threats": {
+  "Restless Reef": 8,
+  "Faerie Mastermind": 20,
+  "Human Token": 24,
+  "Dennick, Pious Apprentice": 6,
+  "Restless Anchorage": 40,
+  "Atraxa, Grand Unifier": 28,
+  "Beast Token": 12,
+  "Overlord of the Hauntwoods": 6,
+  "Gene Pollinator": 1,
+  "Llanowar Elves": 3,
+  "Spyglass Siren": 12,
+  "Fear of Missing Out": 6,
+  "Deep-Cavern Bat": 20,
+  "Aclazotz, Deepest Betrayal": 26,
+  "Raffine, Scheming Seer": 28,
+  "Otter Token": 9
+ },
+ "builtinStarted": true
+}

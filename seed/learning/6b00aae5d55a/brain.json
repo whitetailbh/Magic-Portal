@@ -1,0 +1,380 @@
+{
+ "key": "6b00aae5d55a",
+ "name": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Stock Up",
+  "4 Spirebluff Canal",
+  "4 Monastery Swiftspear",
+  "4 Shivan Reef",
+  "4 Cori-Steel Cutter",
+  "4 Into the Flood Maw",
+  "3 Mountain",
+  "3 Torch the Tower",
+  "1 Spell Pierce",
+  "3 Vivi Ornitier",
+  "1 Thundering Falls",
+  "4 Riverpyre Verge",
+  "4 Opt",
+  "2 Monstrous Rage",
+  "4 Stormchaser's Talent",
+  "2 Wild Ride",
+  "5 Island",
+  "4 Sleight of Hand",
+  "sideboard: 1 Spell Pierce",
+  "sideboard: 1 Ghost Vacuum",
+  "sideboard: 1 Soul-Guide Lantern",
+  "sideboard: 1 Dissection Tools",
+  "sideboard: 2 Ral, Crackling Wit",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 2 Roaring Furnace // Steaming Sauna",
+  "sideboard: 3 Unable to Scream",
+  "sideboard: 1 Abrade",
+  "sideboard: 1 Get Out",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-3-4404608333774",
+   "date": "2026-12-05T03:14:25.403962755Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4406716161806",
+   "date": "2026-12-05T03:14:27.510801209Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4408900279682",
+   "date": "2026-12-05T03:14:29.695147598Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4413275589000",
+   "date": "2026-12-05T03:14:34.074628439Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4415968213969",
+   "date": "2026-12-05T03:14:36.762829256Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4420864277614",
+   "date": "2026-12-05T03:14:41.659306119Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4423628199537",
+   "date": "2026-12-05T03:14:44.422960729Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4425040374577",
+   "date": "2026-12-05T03:14:45.835044883Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4427488698810",
+   "date": "2026-12-05T03:14:48.283463656Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4429292232960",
+   "date": "2026-12-05T03:14:50.087002703Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4431279365358",
+   "date": "2026-12-05T03:14:52.074268950Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4433960229523",
+   "date": "2026-12-05T03:14:54.755084038Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4436497418846",
+   "date": "2026-12-05T03:14:57.292241570Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4442447512482",
+   "date": "2026-12-05T03:15:03.246933841Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4444312337027",
+   "date": "2026-12-05T03:15:05.107295400Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4446188405751",
+   "date": "2026-12-05T03:15:06.983044302Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4448060352853",
+   "date": "2026-12-05T03:15:08.855359446Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4450012182552",
+   "date": "2026-12-05T03:15:10.806777481Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4452054157439",
+   "date": "2026-12-05T03:15:12.848867410Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4453448177287",
+   "date": "2026-12-05T03:15:14.243045715Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Caustic Bronco;Archfiend of the Dross"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 7 creatures, 6 removal, 1 counterspells, average mana value 1.5).",
+   "created": "2026-12-05T03:14:25.414816505Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Steamcore Scholar;Badgermole Cub;Superior Spider-Man;Caustic Bronco",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: ALWAYS_COUNTER_OTHER_COUNTERSPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:36.765947249Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Steamcore Scholar;Badgermole Cub;Manifold Mouse;Superior Spider-Man",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v2 went 1-3. Building on v2 (best so far, 25% wins), trying: AI_IN_DANGER_THRESHOLD 4 → 5. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:48.288484306Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sazh's Chocobo;Steamcore Scholar;Fear of Missing Out;Glissa Sunslayer",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v2 (25%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:14:57.295507637Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Otter Token;Sazh's Chocobo;Steamcore Scholar;Manifold Mouse",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "19"
+   },
+   "rationale": "v4 went 1-3. Building on v4 (best so far, 25% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 19. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:08.859063585Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Into the Flood Maw": [
+   6,
+   1
+  ],
+  "Wild Ride": [
+   4,
+   3
+  ],
+  "Opt": [
+   10,
+   3
+  ],
+  "Monastery Swiftspear": [
+   15,
+   4
+  ],
+  "Sleight of Hand": [
+   12,
+   3
+  ],
+  "Stock Up": [
+   11,
+   3
+  ],
+  "Stormchaser's Talent": [
+   9,
+   2
+  ],
+  "Cori-Steel Cutter": [
+   17,
+   5
+  ],
+  "Vivi Ornitier": [
+   12,
+   5
+  ],
+  "Torch the Tower": [
+   5,
+   1
+  ],
+  "Monstrous Rage": [
+   9,
+   3
+  ],
+  "Spell Pierce": [
+   2,
+   0
+  ]
+ },
+ "threats": {
+  "Caustic Bronco": 20,
+  "Archfiend of the Dross": 12,
+  "Superior Spider-Man": 22,
+  "Restless Reef": 16,
+  "Bramble Familiar": 4,
+  "Badgermole Cub": 36,
+  "Hushwood Verge": 10,
+  "Llanowar Elves": 6,
+  "Otter Token": 62,
+  "Duelist of the Mind": 20,
+  "Fear of Missing Out": 34,
+  "Steamcore Scholar": 38,
+  "Inti, Seneschal of the Sun": 8,
+  "Abhorrent Oculus": 10,
+  "Manifold Mouse": 38,
+  "Restless Ridgeline": 18,
+  "Pawpatch Recruit": 20,
+  "Gene Pollinator": 4,
+  "Emberheart Challenger": 38,
+  "Screaming Nemesis": 18,
+  "Magebane Lizard": 2,
+  "Hired Claw": 10,
+  "Voice of Victory": 20,
+  "Warrior Token": 28,
+  "Sazh's Chocobo": 44,
+  "Icetill Explorer": 8,
+  "Glissa Sunslayer": 30,
+  "Fish Token": 4,
+  "Spyglass Siren": 10
+ },
+ "builtinStarted": true
+}

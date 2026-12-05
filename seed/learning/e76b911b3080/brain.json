@@ -1,0 +1,425 @@
+{
+ "key": "e76b911b3080",
+ "name": "Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Spirebluff Canal",
+  "3 Spell Snare",
+  "4 Eddymurk Crab",
+  "1 Heroes' Hangout",
+  "3 Winternight Stories",
+  "3 Flow State",
+  "1 Spell Pierce",
+  "4 Steam Vents",
+  "4 Hearth Elemental",
+  "4 Prismari Charm",
+  "3 Burst Lightning",
+  "2 Multiversal Passage",
+  "2 Impractical Joke",
+  "4 Riverpyre Verge",
+  "4 Opt",
+  "1 Get Out",
+  "5 Island",
+  "4 Sunderflock",
+  "4 Sleight of Hand",
+  "sideboard: 1 Ghost Vacuum",
+  "sideboard: 1 Skycrash",
+  "sideboard: 2 Hexing Squelcher",
+  "sideboard: 2 Pit of Offerings",
+  "sideboard: 2 Ral, Crackling Wit",
+  "sideboard: 2 Hydro-Man, Fluid Felon",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 1 Abrade",
+  "sideboard: 1 Get Out",
+  "sideboard: 1 Annul",
+  "sideboard: 1 Broadside Barrage"
+ ],
+ "games": [
+  {
+   "id": "train-0-4938292131788",
+   "date": "2026-12-05T03:23:19.086930780Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Arne Huschenbeth (Magic World Championship 32, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4940336301145",
+   "date": "2026-12-05T03:23:21.130949029Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4942503345885",
+   "date": "2026-12-05T03:23:23.298018494Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4944725914911",
+   "date": "2026-12-05T03:23:25.520642607Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4947302876968",
+   "date": "2026-12-05T03:23:28.097550893Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4948824920415",
+   "date": "2026-12-05T03:23:29.619745005Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4950803392955",
+   "date": "2026-12-05T03:23:31.598086852Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4952304771672",
+   "date": "2026-12-05T03:23:33.099381303Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4953528214143",
+   "date": "2026-12-05T03:23:34.322909896Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4957561549718",
+   "date": "2026-12-05T03:23:38.356640487Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4959894442655",
+   "date": "2026-12-05T03:23:40.689146806Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4961573693435",
+   "date": "2026-12-05T03:23:42.368373633Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4964562708388",
+   "date": "2026-12-05T03:23:45.357442484Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4965836188241",
+   "date": "2026-12-05T03:23:46.630732292Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4967461241760",
+   "date": "2026-12-05T03:23:48.256036014Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4969584418493",
+   "date": "2026-12-05T03:23:50.379320891Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4972140382514",
+   "date": "2026-12-05T03:23:52.935169403Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4973355845208",
+   "date": "2026-12-05T03:23:54.150597973Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4975437704134",
+   "date": "2026-12-05T03:23:56.232658015Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4976695450957",
+   "date": "2026-12-05T03:23:57.493067132Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Captain Marvel, Earth's Protector"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 12 creatures, 3 removal, 5 counterspells, average mana value 3.2).",
+   "created": "2026-12-05T03:23:19.089635768Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Quantum Riddler;Duelist of the Mind;Captain Marvel, Earth's Protector;Otter Token"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:23:28.100257279Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Bejeweled Warg;Quantum Riddler;Duelist of the Mind;Captain Marvel, Earth's Protector",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 6, MIN_SPELL_CMC_TO_COUNTER 2 → 3. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:23:34.330631984Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Bejeweled Warg;Quantum Riddler;Duelist of the Mind;Otter Token",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6",
+    "CHANCE_TO_COUNTER_CMC_1": "27"
+   },
+   "rationale": "v3 went 4-0. Building on v3 (best so far, 100% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 27. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:23:45.360793207Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Quantum Riddler;Bejeweled Warg;Monk Token;Hired Claw",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6"
+   },
+   "rationale": "Tuning v4 won 0 of 4 games, clearly worse than v3 (100%), so it was rolled back to v3.",
+   "created": "2026-12-05T03:23:52.938590285Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Hearth Elemental": [
+   13,
+   10
+  ],
+  "Flow State": [
+   11,
+   7
+  ],
+  "Opt": [
+   10,
+   7
+  ],
+  "Sleight of Hand": [
+   14,
+   10
+  ],
+  "Eddymurk Crab": [
+   7,
+   6
+  ],
+  "Spell Snare": [
+   5,
+   3
+  ],
+  "Prismari Charm": [
+   16,
+   10
+  ],
+  "Burst Lightning": [
+   14,
+   10
+  ],
+  "Heroes' Hangout": [
+   7,
+   5
+  ],
+  "Sunderflock": [
+   9,
+   8
+  ],
+  "Impractical Joke": [
+   9,
+   7
+  ],
+  "Get Out": [
+   5,
+   4
+  ],
+  "Winternight Stories": [
+   9,
+   4
+  ],
+  "Spell Pierce": [
+   2,
+   2
+  ]
+ },
+ "threats": {
+  "Captain Marvel, Earth's Protector": 6,
+  "Greedy Freebooter": 3,
+  "Biotech Specialist": 1,
+  "The Sackville-Bagginses": 2,
+  "Formidable Speaker": 4,
+  "Quantum Riddler": 44,
+  "Duelist of the Mind": 22,
+  "Otter Token": 7,
+  "Badgermole Cub": 22,
+  "Bejeweled Warg": 40,
+  "Gene Pollinator": 6,
+  "Mountain": 4,
+  "Llanowar Elves": 17,
+  "Hired Claw": 28,
+  "Screaming Nemesis": 18,
+  "Monk Token": 36,
+  "Hero Token": 28,
+  "Sage of the Skies": 12,
+  "Steamcore Scholar": 12,
+  "Starfield Shepherd": 6,
+  "Forest": 22,
+  "Sazh's Chocobo": 34,
+  "Icetill Explorer": 16,
+  "Summon: Esper Maduin": 22,
+  "Mightform Harmonizer": 24,
+  "Emberheart Challenger": 4,
+  "Magebane Lizard": 4,
+  "Manifold Mouse": 18
+ },
+ "builtinStarted": true
+}

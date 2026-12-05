@@ -1,0 +1,435 @@
+{
+ "key": "b4a97c24f3de",
+ "name": "Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)",
+ "archetype": "Control",
+ "decklist": [
+  "3 Waterlogged Teachings",
+  "4 Tameshi, Reality Architect",
+  "2 Flare of Denial",
+  "1 Into the Flood Maw",
+  "4 Thundertrap Trainer",
+  "4 Whir of Invention",
+  "4 Jwari Disruption",
+  "4 Fallaji Archaeologist",
+  "4 Disrupting Shoal",
+  "1 Strix Serenade",
+  "4 Sink into Stupor",
+  "2 Force of Negation",
+  "2 Stern Scolding",
+  "4 Sea Gate Restoration",
+  "1 Beyeen Veil",
+  "4 Lotus Bloom",
+  "4 Suppression Ray",
+  "4 Goblin Charbelcher",
+  "4 Hydroelectric Specimen",
+  "sideboard: 2 Mystical Dispute",
+  "sideboard: 2 Flusterstorm",
+  "sideboard: 1 Into the Flood Maw",
+  "sideboard: 3 Consign to Memory",
+  "sideboard: 2 Harbinger of the Seas",
+  "sideboard: 1 Unable to Scream",
+  "sideboard: 1 Hurkyl's Recall",
+  "sideboard: 1 Hope of Ghirapur",
+  "sideboard: 1 Island",
+  "sideboard: 1 Tezzeret the Seeker"
+ ],
+ "games": [
+  {
+   "id": "train-3-3658544328084",
+   "date": "2026-12-05T03:01:59.339210351Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3660338026792",
+   "date": "2026-12-05T03:02:01.132725502Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3662674516615",
+   "date": "2026-12-05T03:02:03.469229881Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3664966516869",
+   "date": "2026-12-05T03:02:05.761437336Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3666984254154",
+   "date": "2026-12-05T03:02:07.779039309Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3669277697776",
+   "date": "2026-12-05T03:02:10.077200187Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3674484240716",
+   "date": "2026-12-05T03:02:15.279214151Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3687818095534",
+   "date": "2026-12-05T03:02:28.613075992Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3703040075921",
+   "date": "2026-12-05T03:02:43.835062230Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3704807302360",
+   "date": "2026-12-05T03:02:45.602059903Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3708351801957",
+   "date": "2026-12-05T03:02:49.146993432Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3710468799608",
+   "date": "2026-12-05T03:02:51.263661902Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3712600239202",
+   "date": "2026-12-05T03:02:53.395034688Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3715306801400",
+   "date": "2026-12-05T03:02:56.101966742Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3718607607815",
+   "date": "2026-12-05T03:02:59.402480855Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3722112279432",
+   "date": "2026-12-05T03:03:02.907236622Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3730910104370",
+   "date": "2026-12-05T03:03:11.705249781Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3738748390381",
+   "date": "2026-12-05T03:03:19.543164662Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3748404345425",
+   "date": "2026-12-05T03:03:29.199526259Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3762892424708",
+   "date": "2026-12-05T03:03:43.687439899Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Primeval Titan"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 16 creatures, 0 removal, 15 counterspells, average mana value 2.9).",
+   "created": "2026-12-05T03:01:59.343333115Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Primeval Titan;Cat Token;Ranger-Captain of Eos;Glaring Fleshraker"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: MIN_SPELL_CMC_TO_COUNTER 2 → 3. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:02:07.784671158Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Primeval Titan;Cat Token;Hall of Storm Giants;Ranger-Captain of Eos",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v2 went 2-2. Building on v2 (best so far, 50% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:02:43.896613419Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Cat Token;Primeval Titan;Slickshot Show-Off;Elemental Token"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v2 (50%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:02:53.402222004Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "3",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Cat Token;Glaring Fleshraker;Primeval Titan;Slickshot Show-Off"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v2 (50%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:03:11.718910437Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Sink into Stupor": [
+   8,
+   2
+  ],
+  "Into the Flood Maw": [
+   7,
+   2
+  ],
+  "Thundertrap Trainer": [
+   15,
+   4
+  ],
+  "Hydroelectric Specimen": [
+   11,
+   3
+  ],
+  "Fallaji Archaeologist": [
+   12,
+   3
+  ],
+  "Tameshi, Reality Architect": [
+   15,
+   4
+  ],
+  "Lotus Bloom": [
+   10,
+   1
+  ],
+  "Whir of Invention": [
+   15,
+   3
+  ],
+  "Waterlogged Teachings": [
+   5,
+   2
+  ],
+  "Flare of Denial": [
+   10,
+   3
+  ],
+  "Goblin Charbelcher": [
+   16,
+   4
+  ],
+  "Stern Scolding": [
+   4,
+   2
+  ],
+  "Force of Negation": [
+   6,
+   3
+  ],
+  "Strix Serenade": [
+   1,
+   0
+  ],
+  "Suppression Ray": [
+   7,
+   3
+  ],
+  "Beyeen Veil": [
+   3,
+   1
+  ],
+  "Jwari Disruption": [
+   3,
+   2
+  ],
+  "Sea Gate Restoration": [
+   3,
+   2
+  ]
+ },
+ "threats": {
+  "Primeval Titan": 38,
+  "Ocelot Pride": 26,
+  "Cat Token": 44,
+  "Elemental Token": 28,
+  "Basking Broodscale": 16,
+  "Glaring Fleshraker": 40,
+  "Writhing Chrysalis": 4,
+  "Ranger-Captain of Eos": 24,
+  "Delighted Halfling": 10,
+  "Sowing Mycospawn": 18,
+  "Kaheera, the Orphanguard": 15,
+  "Hall of Storm Giants": 28,
+  "Voice of Victory": 4,
+  "Warrior Token": 12,
+  "Guide of Souls": 12,
+  "Atraxa, Grand Unifier": 14,
+  "Quantum Riddler": 56,
+  "Psychic Frog": 20,
+  "Seasoned Pyromancer": 12,
+  "Ragavan, Nimble Pilferer": 4,
+  "Slickshot Show-Off": 34,
+  "Dragon's Rage Channeler": 22,
+  "Monastery Swiftspear": 30,
+  "Construct Token": 10,
+  "Subtlety": 24,
+  "Phelia, Exuberant Shepherd": 4
+ },
+ "builtinStarted": true
+}

@@ -1,0 +1,434 @@
+{
+ "key": "a484e739c4fa",
+ "name": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Lay Down Arms",
+  "1 Brokers Charm",
+  "1 Otawara, Soaring City",
+  "1 Negate",
+  "3 Horned Loch-Whale",
+  "1 Eiganjo, Seat of the Empire",
+  "3 Dreamroot Cascade",
+  "1 Mirrex",
+  "4 The Wandering Emperor",
+  "4 Up the Beanstalk",
+  "1 Memory Deluge",
+  "1 Island",
+  "3 Sunfall",
+  "2 Make Disappear",
+  "2 Jetmir's Garden",
+  "2 March of Otherworldly Light",
+  "3 Syncopate",
+  "4 Yavimaya Coast",
+  "4 Leyline Binding",
+  "3 Raffine's Tower",
+  "1 Dissipate",
+  "4 Spara's Headquarters",
+  "1 Boseiju, Who Endures",
+  "6 Plains",
+  "sideboard: 1 Elspeth's Smite",
+  "sideboard: 3 Chrome Host Seedshark",
+  "sideboard: 1 Destroy Evil",
+  "sideboard: 2 Disdainful Stroke",
+  "sideboard: 1 Sunset Revelry",
+  "sideboard: 1 The Eternal Wanderer",
+  "sideboard: 1 Memory Deluge",
+  "sideboard: 2 Knockout Blow",
+  "sideboard: 1 Hullbreaker Horror",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-2-4195212640141",
+   "date": "2026-12-05T03:10:56.007329949Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4199075649437",
+   "date": "2026-12-05T03:10:59.870655939Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4207817917724",
+   "date": "2026-12-05T03:11:08.613074333Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4210812272273",
+   "date": "2026-12-05T03:11:11.607248629Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4214532279629",
+   "date": "2026-12-05T03:11:15.327039673Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4217060971134",
+   "date": "2026-12-05T03:11:17.855669582Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4219912468178",
+   "date": "2026-12-05T03:11:20.707457281Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4221680321623",
+   "date": "2026-12-05T03:11:22.475005302Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4229081634977",
+   "date": "2026-12-05T03:11:29.876533180Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "5cc — Reid Duke (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4234501450313",
+   "date": "2026-12-05T03:11:35.296633395Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4238960396769",
+   "date": "2026-12-05T03:11:39.755559546Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4242360356803",
+   "date": "2026-12-05T03:11:43.155417502Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4245718141277",
+   "date": "2026-12-05T03:11:46.512925694Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4248611972842",
+   "date": "2026-12-05T03:11:49.407099598Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4251520534346",
+   "date": "2026-12-05T03:11:52.315473841Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4253564391748",
+   "date": "2026-12-05T03:11:54.359379486Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4255897973872",
+   "date": "2026-12-05T03:11:56.693073769Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4260961614548",
+   "date": "2026-12-05T03:12:01.756551285Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4264678312764",
+   "date": "2026-12-05T03:12:05.473374179Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4272760295096",
+   "date": "2026-12-05T03:12:13.555219421Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Monastery Swiftspear;Manifold Mouse;Heartfire Hero;Restless Ridgeline"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 3 creatures, 14 removal, 7 counterspells, average mana value 3.2).",
+   "created": "2026-12-05T03:10:56.010844551Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Lord Skitter, Sewer King;Atraxa, Grand Unifier;Monastery Swiftspear;Manifold Mouse",
+    "ALWAYS_COUNTER_DAMAGE_SPELLS": "false"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: ALWAYS_COUNTER_DAMAGE_SPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:15.334416986Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "82",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Dennick, Pious Apprentice;Lord Skitter, Sewer King;Atraxa, Grand Unifier;Samurai Token",
+    "ALWAYS_COUNTER_DAMAGE_SPELLS": "false"
+   },
+   "rationale": "v2 went 1-3. Building on v2 (best so far, 25% wins), trying: CHANCE_TO_COUNTER_CMC_2 60 → 82. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:29.880364958Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "39",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "82",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Monastery Swiftspear;Dennick, Pious Apprentice;Lord Skitter, Sewer King;Atraxa, Grand Unifier",
+    "ALWAYS_COUNTER_DAMAGE_SPELLS": "false"
+   },
+   "rationale": "v3 went 2-2. Building on v3 (best so far, 50% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 20 → 39. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:11:46.516593905Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "82",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Monastery Swiftspear;Samurai Token;Dennick, Pious Apprentice;Lord Skitter, Sewer King",
+    "ALWAYS_COUNTER_DAMAGE_SPELLS": "false"
+   },
+   "rationale": "Tuning v4 won 0 of 4 games, clearly worse than v3 (50%), so it was rolled back to v3.",
+   "created": "2026-12-05T03:11:56.701462019Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Leyline Binding": [
+   17,
+   6
+  ],
+  "Dissipate": [
+   6,
+   4
+  ],
+  "Up the Beanstalk": [
+   17,
+   5
+  ],
+  "Brokers Charm": [
+   11,
+   4
+  ],
+  "Horned Loch-Whale": [
+   9,
+   3
+  ],
+  "Sunfall": [
+   7,
+   1
+  ],
+  "Make Disappear": [
+   9,
+   3
+  ],
+  "The Wandering Emperor": [
+   15,
+   5
+  ],
+  "Negate": [
+   4,
+   1
+  ],
+  "Lay Down Arms": [
+   14,
+   6
+  ],
+  "Memory Deluge": [
+   6,
+   4
+  ],
+  "Syncopate": [
+   13,
+   5
+  ],
+  "March of Otherworldly Light": [
+   10,
+   3
+  ]
+ },
+ "threats": {
+  "Monastery Swiftspear": 58,
+  "Heartfire Hero": 26,
+  "Restless Ridgeline": 6,
+  "Manifold Mouse": 26,
+  "Citizen Token": 10,
+  "Atraxa, Grand Unifier": 28,
+  "Archangel of Wrath": 24,
+  "Phyrexian Mite Token": 2,
+  "Mishra's Foundry": 4,
+  "Glissa Sunslayer": 3,
+  "Restless Cottage": 10,
+  "Deep-Cavern Bat": 26,
+  "Duelist of the Mind": 18,
+  "Samurai Token": 40,
+  "Restless Anchorage": 24,
+  "Lord Skitter, Sewer King": 30,
+  "Rat Token": 4,
+  "Raffine, Scheming Seer": 6,
+  "Rona, Herald of Invasion": 2,
+  "Dennick, Pious Apprentice": 32,
+  "Restless Fortress": 12,
+  "Beast Token": 18,
+  "Voldaren Epicure": 8,
+  "Resolute Reinforcements": 6,
+  "Soldier Token": 6,
+  "Imodane's Recruiter": 6,
+  "Sanguine Evangelist": 4,
+  "Bat Token": 6,
+  "Knight-Errant of Eos": 8,
+  "Slickshot Show-Off": 14,
+  "Human Token": 20,
+  "Bramble Familiar": 12,
+  "Sentinel of Lost Lore": 24,
+  "Misery's Shadow": 22,
+  "Restless Reef": 4,
+  "Faerie Mastermind": 8,
+  "Aclazotz, Deepest Betrayal": 16
+ },
+ "builtinStarted": true
+}

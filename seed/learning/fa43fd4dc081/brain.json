@@ -1,0 +1,370 @@
+{
+ "key": "fa43fd4dc081",
+ "name": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Spirebluff Canal",
+  "4 Accumulate Wisdom",
+  "1 Agna Qel'a",
+  "4 Gran-Gran",
+  "4 Boomerang Basics",
+  "4 Artist's Talent",
+  "4 Monument to Endurance",
+  "3 Abandon Attachments",
+  "3 Mountain",
+  "4 Firebending Lesson",
+  "4 Combustion Technique",
+  "4 Multiversal Passage",
+  "4 Riverpyre Verge",
+  "4 Stormchaser's Talent",
+  "3 Iroh's Demonstration",
+  "6 Island",
+  "sideboard: 2 Soul-Guide Lantern",
+  "sideboard: 1 Pyroclasm",
+  "sideboard: 1 Spell Pierce",
+  "sideboard: 1 Spider-Sense",
+  "sideboard: 3 Quantum Riddler",
+  "sideboard: 2 Price of Freedom",
+  "sideboard: 1 Iroh's Demonstration",
+  "sideboard: 1 Annul",
+  "sideboard: 1 Torch the Tower",
+  "sideboard: 1 Broadside Barrage",
+  "sideboard: 1 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-0-4650280651236",
+   "date": "2026-12-05T03:18:31.075169803Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4653652162235",
+   "date": "2026-12-05T03:18:34.446752861Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Arne Huschenbeth (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4655068383478",
+   "date": "2026-12-05T03:18:35.863042845Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4658732194175",
+   "date": "2026-12-05T03:18:39.526941712Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4662016299346",
+   "date": "2026-12-05T03:18:42.810834564Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4663703333383",
+   "date": "2026-12-05T03:18:44.498180658Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4666365590233",
+   "date": "2026-12-05T03:18:47.166722556Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4669360222628",
+   "date": "2026-12-05T03:18:50.154903376Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4671727805229",
+   "date": "2026-12-05T03:18:52.522539742Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4673905271884",
+   "date": "2026-12-05T03:18:54.699948621Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4679472312878",
+   "date": "2026-12-05T03:19:00.267144179Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4684988304645",
+   "date": "2026-12-05T03:19:05.783110167Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4690955756390",
+   "date": "2026-12-05T03:19:11.750448560Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4695105527456",
+   "date": "2026-12-05T03:19:15.900487520Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Arne Huschenbeth (Magic World Championship 32, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4698431249250",
+   "date": "2026-12-05T03:19:19.225966660Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4702992426015",
+   "date": "2026-12-05T03:19:23.787145313Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4707219565520",
+   "date": "2026-12-05T03:19:28.014574681Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4711255737593",
+   "date": "2026-12-05T03:19:32.050411508Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4714531061303",
+   "date": "2026-12-05T03:19:35.325745905Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4718322727290",
+   "date": "2026-12-05T03:19:39.117492126Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 4 creatures, 7 removal, 0 counterspells, average mana value 1.7).",
+   "created": "2026-12-05T03:18:31.083381904Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "56",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 56, HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:18:42.813754060Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "15"
+   },
+   "rationale": "v1 went 2-3. Building on v1 (best so far, 40% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 15. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:18:54.704405325Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "35"
+   },
+   "rationale": "v3 went 1-3. Building on v1 (best so far, 40% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4, CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 35. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:19:15.905258946Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4"
+   },
+   "rationale": "v4 went 1-3. Building on v1 (best so far, 40% wins), trying: HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:19:32.059654051Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Accumulate Wisdom": [
+   10,
+   3
+  ],
+  "Iroh's Demonstration": [
+   9,
+   2
+  ],
+  "Gran-Gran": [
+   11,
+   3
+  ],
+  "Monument to Endurance": [
+   11,
+   3
+  ],
+  "Abandon Attachments": [
+   14,
+   3
+  ],
+  "Artist's Talent": [
+   17,
+   4
+  ],
+  "Stormchaser's Talent": [
+   10,
+   3
+  ],
+  "Firebending Lesson": [
+   8,
+   2
+  ],
+  "Combustion Technique": [
+   15,
+   3
+  ],
+  "Boomerang Basics": [
+   5,
+   2
+  ]
+ },
+ "threats": {
+  "Badgermole Cub": 42,
+  "Forest": 48,
+  "Gene Pollinator": 14,
+  "Slickshot Show-Off": 38,
+  "Elusive Otter": 16,
+  "Fear of Missing Out": 4,
+  "Manifold Mouse": 26,
+  "Screaming Nemesis": 12,
+  "Monastery Swiftspear": 15,
+  "Hired Claw": 4,
+  "Emberheart Challenger": 28,
+  "Magebane Lizard": 4,
+  "Wistfulness": 48,
+  "Roaming Throne": 8,
+  "Overlord of the Hauntwoods": 36,
+  "Insect Token": 24,
+  "Beast Token": 30,
+  "Llanowar Elves": 10,
+  "Hushwood Verge": 20,
+  "Aang, at the Crossroads": 20,
+  "Aang, Swift Savior": 4,
+  "Aang and La, Ocean's Fury": 12,
+  "Sage of the Skies": 24,
+  "The Wondrous Wasp": 6,
+  "Starfield Shepherd": 14,
+  "Doomsday Excruciator": 36,
+  "Illusion Token": 40,
+  "Zur, Eternal Schemer": 12,
+  "Overlord of the Mistmoors": 24,
+  "Keen-Eyed Curator": 6,
+  "Otter Token": 22,
+  "Summon: Esper Maduin": 8,
+  "Mightform Harmonizer": 12,
+  "Doc Aurlock, Grizzled Genius": 16,
+  "Bramble Familiar": 4
+ },
+ "builtinStarted": true
+}

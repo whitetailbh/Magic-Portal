@@ -1,0 +1,377 @@
+{
+ "key": "7e983190488d",
+ "name": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Spirebluff Canal",
+  "2 Hall of Storm Giants",
+  "1 Stormcarved Coast",
+  "4 Treasure Cruise",
+  "1 Chart a Course",
+  "4 Lightning Axe",
+  "1 Mountain",
+  "1 Jwari Disruption",
+  "4 Consider",
+  "1 Otawara, Soaring City",
+  "2 Spell Pierce",
+  "4 Steam Vents",
+  "4 Ledger Shredder",
+  "4 Opt",
+  "1 Temporal Trespass",
+  "4 Riverglide Pathway",
+  "4 Arclight Phoenix",
+  "4 Picklock Prankster",
+  "1 Galvanic Iteration",
+  "2 Island",
+  "4 Fiery Impulse",
+  "3 Sleight of Hand",
+  "sideboard: 2 Mystical Dispute",
+  "sideboard: 3 Crackling Drake",
+  "sideboard: 3 Young Pyromancer",
+  "sideboard: 1 Rending Volley",
+  "sideboard: 1 Test of Talents",
+  "sideboard: 2 Brotherhood's End",
+  "sideboard: 1 Aether Gust",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-1-3370156305136",
+   "date": "2026-12-05T02:57:10.951177144Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3372413793047",
+   "date": "2026-12-05T02:57:13.209101367Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3374920445558",
+   "date": "2026-12-05T02:57:15.715373877Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3377760250241",
+   "date": "2026-12-05T02:57:18.555437930Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3380464278113",
+   "date": "2026-12-05T02:57:21.259211103Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3383610068604",
+   "date": "2026-12-05T02:57:24.407051465Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3385468357102",
+   "date": "2026-12-05T02:57:26.263329162Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3391684264462",
+   "date": "2026-12-05T02:57:32.479215267Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3394415620455",
+   "date": "2026-12-05T02:57:35.211939075Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3396968423617",
+   "date": "2026-12-05T02:57:37.763352211Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3399416995211",
+   "date": "2026-12-05T02:57:40.211992277Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3405788396843",
+   "date": "2026-12-05T02:57:46.583442205Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3407670309685",
+   "date": "2026-12-05T02:57:48.465306891Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3414216838489",
+   "date": "2026-12-05T02:57:55.012747758Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3417040279033",
+   "date": "2026-12-05T02:57:57.835327251Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3419820356978",
+   "date": "2026-12-05T02:58:00.615824560Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3422444781242",
+   "date": "2026-12-05T02:58:03.239852048Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3425091161841",
+   "date": "2026-12-05T02:58:05.887074355Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3427768376385",
+   "date": "2026-12-05T02:58:08.565685222Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-3431264312233",
+   "date": "2026-12-05T02:58:12.061380972Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Den of the Bugbear;Sheoldred, the Apocalypse;Goblin Token"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 12 creatures, 8 removal, 3 counterspells, average mana value 2.5).",
+   "created": "2026-12-05T02:57:10.957802737Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Smuggler's Copter;Sheoldred, the Apocalypse;Den of the Bugbear;Lair of the Hydra",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "53"
+   },
+   "rationale": "v1 went 3-1. Building on v1 (best so far, 75% wins), trying: MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 30 → 53. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:57:21.264043419Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "26",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Smuggler's Copter;Sheoldred, the Apocalypse;Mutavault;Den of the Bugbear",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "53",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "66"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: TOKEN_GENERATION_ABILITY_CHANCE 80 → 66, CHANCE_TO_ATTACK_INTO_TRADE 45 → 26. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:57:35.219542184Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Shark Token;Mutavault;Recruitment Officer;Smuggler's Copter",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "53"
+   },
+   "rationale": "Tuning v3 won 2 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T02:57:48.470470590Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Gladecover Scout;Shark Token;Mutavault;Recruitment Officer",
+    "MIN_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "53"
+   },
+   "rationale": "Tuning v4 won 3 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T02:58:03.252373457Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Opt": [
+   16,
+   10
+  ],
+  "Consider": [
+   13,
+   10
+  ],
+  "Lightning Axe": [
+   15,
+   10
+  ],
+  "Chart a Course": [
+   9,
+   7
+  ],
+  "Fiery Impulse": [
+   12,
+   8
+  ],
+  "Arclight Phoenix": [
+   16,
+   10
+  ],
+  "Ledger Shredder": [
+   15,
+   12
+  ],
+  "Picklock Prankster": [
+   12,
+   9
+  ],
+  "Treasure Cruise": [
+   8,
+   7
+  ],
+  "Sleight of Hand": [
+   15,
+   11
+  ],
+  "Spell Pierce": [
+   2,
+   2
+  ],
+  "Galvanic Iteration": [
+   7,
+   5
+  ],
+  "Temporal Trespass": [
+   3,
+   2
+  ]
+ },
+ "threats": {
+  "Den of the Bugbear": 12,
+  "Sheoldred, the Apocalypse": 16,
+  "Goblin Token": 6,
+  "Lair of the Hydra": 8,
+  "Mutavault": 30,
+  "Preacher of the Schism": 4,
+  "Vampire Token": 2,
+  "Smuggler's Copter": 18,
+  "Hopeful Initiate": 10,
+  "Goblin Shaman Token": 8,
+  "Cenote Scout": 5,
+  "Amalia Benavides Aguirre": 2,
+  "Selfless Savior": 2,
+  "Shark Token": 68,
+  "Recruitment Officer": 24,
+  "Gladecover Scout": 82,
+  "Jegantha, the Wellspring": 12,
+  "Lier, Disciple of the Drowned": 4,
+  "Generous Visitor": 2,
+  "Light-Paws, Emperor's Voice": 2,
+  "Graveyard Glutton": 24,
+  "Bonecrusher Giant": 8,
+  "Misery's Shadow": 24
+ },
+ "builtinStarted": true
+}

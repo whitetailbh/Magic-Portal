@@ -1,0 +1,427 @@
+{
+ "key": "f1bffebf9f3a",
+ "name": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Spirebluff Canal",
+  "4 Accumulate Wisdom",
+  "2 Agna Qel'a",
+  "4 Gran-Gran",
+  "2 Boomerang Basics",
+  "4 Artist's Talent",
+  "2 Three Steps Ahead",
+  "4 Monument to Endurance",
+  "2 Abandon Attachments",
+  "2 Mountain",
+  "4 Firebending Lesson",
+  "1 Spell Pierce",
+  "4 Steam Vents",
+  "4 Combustion Technique",
+  "2 It'll Quench Ya!",
+  "3 Consult the Star Charts",
+  "4 Riverpyre Verge",
+  "2 Iroh's Demonstration",
+  "6 Island",
+  "sideboard: 1 Spell Pierce",
+  "sideboard: 1 Spell Snare",
+  "sideboard: 1 Boomerang Basics",
+  "sideboard: 2 Ral, Crackling Wit",
+  "sideboard: 2 Quantum Riddler",
+  "sideboard: 3 Flashfreeze",
+  "sideboard: 2 Stormchaser's Talent",
+  "sideboard: 1 Broadside Barrage",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-2-5060600504435",
+   "date": "2026-12-05T03:25:21.395304822Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5067044195458",
+   "date": "2026-12-05T03:25:27.838818026Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5069234769554",
+   "date": "2026-12-05T03:25:30.029705445Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5078101870811",
+   "date": "2026-12-05T03:25:38.896839655Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5080008301451",
+   "date": "2026-12-05T03:25:40.803045618Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5083217487556",
+   "date": "2026-12-05T03:25:44.012399048Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5086880416024",
+   "date": "2026-12-05T03:25:47.675088555Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5090212279645",
+   "date": "2026-12-05T03:25:51.012946901Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5095370254263",
+   "date": "2026-12-05T03:25:56.164981392Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Arne Huschenbeth (Magic World Championship 32, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5097188226370",
+   "date": "2026-12-05T03:25:57.984750293Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5104204277809",
+   "date": "2026-12-05T03:26:04.999362519Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5110136865418",
+   "date": "2026-12-05T03:26:10.931635754Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5113044252253",
+   "date": "2026-12-05T03:26:13.839192009Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5115703868217",
+   "date": "2026-12-05T03:26:16.498650299Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5117784256196",
+   "date": "2026-12-05T03:26:18.579219302Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5120107638324",
+   "date": "2026-12-05T03:26:20.902886218Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5123864453134",
+   "date": "2026-12-05T03:26:24.659190458Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5125673861035",
+   "date": "2026-12-05T03:26:26.468762945Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5130543030523",
+   "date": "2026-12-05T03:26:31.337729082Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-5133892313238",
+   "date": "2026-12-05T03:26:34.687090236Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Roaming Throne;Flamebraider;Sunderflock;Ashling, Rimebound"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 4 creatures, 6 removal, 5 counterspells, average mana value 1.8).",
+   "created": "2026-12-05T03:25:21.400225920Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "true",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Restless Reef;Surrak, Elusive Hunter;Screaming Nemesis;Roaming Throne",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "6"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: ALWAYS_COUNTER_REMOVAL_SPELLS false → true, HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 6. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:25:40.814048488Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Restless Reef;Restless Anchorage;Surrak, Elusive Hunter;Superior Spider-Man"
+   },
+   "rationale": "Tuning v2 won 0 of 4 games, clearly worse than v1 (25%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:25:56.190136273Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Forest;Restless Reef;Restless Anchorage;Surrak, Elusive Hunter"
+   },
+   "rationale": "v3 went 1-3. Building on v3 (best so far, 25% wins), trying: ALWAYS_COUNTER_OTHER_COUNTERSPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:13.843776165Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "34",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "false",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "55",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Forest;Otter Token;Restless Reef;Restless Anchorage"
+   },
+   "rationale": "v4 went 1-3. Building on v4 (best so far, 25% wins), trying: FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1 70 → 55, CHANCE_TO_ATTACK_INTO_TRADE 20 → 34. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:26:24.664595508Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Abandon Attachments": [
+   13,
+   3
+  ],
+  "Iroh's Demonstration": [
+   10,
+   3
+  ],
+  "Gran-Gran": [
+   13,
+   1
+  ],
+  "Consult the Star Charts": [
+   11,
+   3
+  ],
+  "Monument to Endurance": [
+   15,
+   3
+  ],
+  "Three Steps Ahead": [
+   9,
+   3
+  ],
+  "Combustion Technique": [
+   15,
+   3
+  ],
+  "Accumulate Wisdom": [
+   9,
+   3
+  ],
+  "Firebending Lesson": [
+   13,
+   1
+  ],
+  "Artist's Talent": [
+   17,
+   3
+  ],
+  "It'll Quench Ya!": [
+   6,
+   2
+  ],
+  "Boomerang Basics": [
+   4,
+   1
+  ],
+  "Spell Pierce": [
+   1,
+   0
+  ]
+ },
+ "threats": {
+  "Flamebraider": 12,
+  "Roaming Throne": 16,
+  "Sunderflock": 20,
+  "Ashling, Rimebound": 2,
+  "Restless Reef": 48,
+  "Doomsday Excruciator": 16,
+  "Michelangelo, Weirdness to 11": 6,
+  "Surrak, Elusive Hunter": 24,
+  "Bejeweled Warg": 12,
+  "Gene Pollinator": 2,
+  "Otter Token": 77,
+  "Thundertrap Trainer": 5,
+  "Rat Token": 9,
+  "Monastery Swiftspear": 2,
+  "Screaming Nemesis": 18,
+  "Magebane Lizard": 4,
+  "Superior Spider-Man": 32,
+  "Monk Token": 4,
+  "Drake Hatcher": 12,
+  "Vivi Ornitier": 6,
+  "Drake Token": 16,
+  "Smaug the Magnificent": 24,
+  "Umbral Collar Zealot": 6,
+  "Restless Anchorage": 40,
+  "Doc Aurlock, Grizzled Genius": 16,
+  "Badgermole Cub": 28,
+  "Breeding Pool": 6,
+  "Hushwood Verge": 6,
+  "Forest": 86,
+  "Summon: Esper Maduin": 8,
+  "Momo, Friendly Flier": 1,
+  "Captain James T. Kirk": 2,
+  "Hearth Elemental": 40,
+  "Oblivious Bookworm": 12,
+  "Bringer of the Last Gift": 12,
+  "Overlord of the Balemurk": 10,
+  "Broodspinner": 4,
+  "Botanical Sanctum": 6,
+  "Valley Floodcaller": 12
+ },
+ "builtinStarted": true
+}

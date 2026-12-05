@@ -1,0 +1,396 @@
+{
+ "key": "4cb16c4a5b43",
+ "name": "Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)",
+ "archetype": "Control",
+ "decklist": [
+  "4 Wooded Foothills",
+  "1 Otawara, Soaring City",
+  "4 Shardless Agent",
+  "4 Violent Outburst",
+  "2 Questing Beast",
+  "1 Breeding Pool",
+  "1 Steam Vents",
+  "4 Misty Rainforest",
+  "4 Lórien Revealed",
+  "4 Force of Negation",
+  "2 Subtlety",
+  "1 Ketria Triome",
+  "2 Island",
+  "1 Murktide Regent",
+  "4 Fire // Ice",
+  "2 Forest",
+  "4 Dead // Gone",
+  "1 Stomping Ground",
+  "2 Gemstone Caverns",
+  "1 Scalding Tarn",
+  "4 Mystical Dispute",
+  "2 Dismember",
+  "1 Boseiju, Who Endures",
+  "4 Crashing Footfalls",
+  "sideboard: 3 Flame of Anor",
+  "sideboard: 1 Boseiju, Who Endures",
+  "sideboard: 4 Endurance",
+  "sideboard: 1 Subtlety",
+  "sideboard: 1 Force of Vigor",
+  "sideboard: 1 Gemstone Caverns",
+  "sideboard: 2 Fury",
+  "sideboard: 2 Blood Moon"
+ ],
+ "games": [
+  {
+   "id": "train-0-3491118480975",
+   "date": "2026-12-05T02:59:11.920911643Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3493672353596",
+   "date": "2026-12-05T02:59:14.467243376Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3496084343049",
+   "date": "2026-12-05T02:59:16.879262311Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3510808724179",
+   "date": "2026-12-05T02:59:31.603749491Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3512706205379",
+   "date": "2026-12-05T02:59:33.501112846Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3514973503654",
+   "date": "2026-12-05T02:59:35.768447569Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3516585928601",
+   "date": "2026-12-05T02:59:37.380826130Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3518349387415",
+   "date": "2026-12-05T02:59:39.144147164Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3523223908979",
+   "date": "2026-12-05T02:59:44.018932751Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3524959563787",
+   "date": "2026-12-05T02:59:45.755254175Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3527641263468",
+   "date": "2026-12-05T02:59:48.436224466Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3530179913842",
+   "date": "2026-12-05T02:59:50.975024353Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3531800443573",
+   "date": "2026-12-05T02:59:52.595352400Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3533680292767",
+   "date": "2026-12-05T02:59:54.475081712Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3537590924697",
+   "date": "2026-12-05T02:59:58.385847782Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3539728297234",
+   "date": "2026-12-05T03:00:00.523253059Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3541723051850",
+   "date": "2026-12-05T03:00:02.520344243Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3545632608494",
+   "date": "2026-12-05T03:00:06.427600533Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3550848219733",
+   "date": "2026-12-05T03:00:11.643765648Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3553358635191",
+   "date": "2026-12-05T03:00:14.153624231Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "60",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Haywire Mite;Springheart Nantuko;Dryad Arbor"
+   },
+   "rationale": "Starting settings for a Control deck (detected from the list: 9 creatures, 6 removal, 8 counterspells, average mana value 3.3).",
+   "created": "2026-12-05T02:59:11.935297333Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "74",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Delighted Halfling;Nadu, Winged Wisdom;Rhino Token;Haywire Mite",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "94"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 60 → 74, MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 94. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:59:33.510929895Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "74",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "83",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Delighted Halfling;Nadu, Winged Wisdom;Rhino Token;Haywire Mite",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "94"
+   },
+   "rationale": "v2 went 4-0. Building on v2 (best so far, 100% wins), trying: CHANCE_TO_COUNTER_CMC_2 60 → 83. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:59:44.035182200Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "74",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rhino Token;Delighted Halfling;Nadu, Winged Wisdom;Haywire Mite",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "94"
+   },
+   "rationale": "Tuning v3 won 3 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T02:59:52.610235979Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "false",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "20",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "74",
+    "AI_IN_DANGER_THRESHOLD": "6",
+    "AI_IN_DANGER_MAX_THRESHOLD": "10",
+    "MIN_SPELL_CMC_TO_COUNTER": "2",
+    "CHANCE_TO_COUNTER_CMC_2": "60",
+    "CHANCE_TO_COUNTER_CMC_3": "90",
+    "ALWAYS_COUNTER_OTHER_COUNTERSPELLS": "true",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false",
+    "FLASH_CHANCE_TO_CAST_FOR_ETB_BEFORE_MAIN1": "70",
+    "FLASH_CHANCE_TO_RESPOND_TO_STACK_WITH_ETB": "40",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rhino Token;Delighted Halfling;Ulamog, the Ceaseless Hunger;Nadu, Winged Wisdom",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "94"
+   },
+   "rationale": "Tuning v4 won 3 of 4 games, clearly worse than v2 (100%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:00:02.525602197Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Dismember": [
+   4,
+   4
+  ],
+  "Violent Outburst": [
+   14,
+   13
+  ],
+  "Crashing Footfalls": [
+   19,
+   16
+  ],
+  "Murktide Regent": [
+   3,
+   3
+  ],
+  "Shardless Agent": [
+   13,
+   11
+  ],
+  "Lórien Revealed": [
+   3,
+   2
+  ],
+  "Questing Beast": [
+   7,
+   5
+  ],
+  "Force of Negation": [
+   7,
+   5
+  ],
+  "Subtlety": [
+   5,
+   3
+  ],
+  "Mystical Dispute": [
+   7,
+   6
+  ]
+ },
+ "threats": {
+  "Haywire Mite": 4,
+  "Springheart Nantuko": 8,
+  "Dryad Arbor": 2,
+  "Delighted Halfling": 36,
+  "Nadu, Winged Wisdom": 17,
+  "Orc Army Token": 2,
+  "Orcish Bowmasters": 1,
+  "Rhino Token": 38,
+  "Eldrazi Scion Token": 1,
+  "Dauthi Voidwalker": 6,
+  "Ulamog, the Ceaseless Hunger": 20,
+  "Insect Token": 1,
+  "Suncleanser": 6
+ },
+ "builtinStarted": true
+}

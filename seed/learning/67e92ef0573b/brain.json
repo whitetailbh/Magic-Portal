@@ -1,0 +1,369 @@
+{
+ "key": "67e92ef0573b",
+ "name": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+ "archetype": "Burn",
+ "decklist": [
+  "4 Hired Claw",
+  "4 Emberheart Challenger",
+  "4 Karplusan Forest",
+  "2 Questing Druid",
+  "5 Mountain",
+  "4 Torch the Tower",
+  "4 Copperline Gorge",
+  "3 Screaming Nemesis",
+  "2 Pawpatch Recruit",
+  "3 Innkeeper's Talent",
+  "2 Rockface Village",
+  "1 Witchstalker Frenzy",
+  "1 Burst Lightning",
+  "4 Monstrous Rage",
+  "1 Restless Ridgeline",
+  "2 Soulstone Sanctuary",
+  "4 Manifold Mouse",
+  "4 Heartfire Hero",
+  "1 Obliterating Bolt",
+  "1 Forest",
+  "4 Thornspire Verge",
+  "sideboard: 1 Witchstalker Frenzy",
+  "sideboard: 2 Sentinel of the Nameless City",
+  "sideboard: 2 Questing Druid",
+  "sideboard: 3 Lithomantic Barrage",
+  "sideboard: 2 Sunspine Lynx",
+  "sideboard: 3 Pawpatch Formation",
+  "sideboard: 1 Screaming Nemesis",
+  "sideboard: 1 Obliterating Bolt"
+ ],
+ "games": [
+  {
+   "id": "train-2-4477524212277",
+   "date": "2026-12-05T03:15:38.318750050Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4478641618631",
+   "date": "2026-12-05T03:15:39.436225925Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4480984204293",
+   "date": "2026-12-05T03:15:41.778802996Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4483855971021",
+   "date": "2026-12-05T03:15:44.650714845Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4484975080244",
+   "date": "2026-12-05T03:15:45.770025048Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4487360206567",
+   "date": "2026-12-05T03:15:48.154929153Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4492041696440",
+   "date": "2026-12-05T03:15:52.836465679Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4493324027695",
+   "date": "2026-12-05T03:15:54.118641529Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4498982144749",
+   "date": "2026-12-05T03:15:59.776809784Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4501078963399",
+   "date": "2026-12-05T03:16:01.874629899Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4503285475208",
+   "date": "2026-12-05T03:16:04.080174931Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4505581335767",
+   "date": "2026-12-05T03:16:06.376144404Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4507930240666",
+   "date": "2026-12-05T03:16:08.725016111Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4510078411441",
+   "date": "2026-12-05T03:16:10.873120399Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4511880187561",
+   "date": "2026-12-05T03:16:12.674975327Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4514047517438",
+   "date": "2026-12-05T03:16:14.842228456Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4515515463729",
+   "date": "2026-12-05T03:16:16.310125447Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4518044653413",
+   "date": "2026-12-05T03:16:18.839411957Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4519740208311",
+   "date": "2026-12-05T03:16:20.534912685Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4523597713878",
+   "date": "2026-12-05T03:16:24.392638548Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3"
+   },
+   "rationale": "Starting settings for a Burn deck (detected from the list: 23 creatures, 11 removal, 0 counterspells, average mana value 1.6).",
+   "created": "2026-12-05T03:15:38.323038080Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "4"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: AI_IN_DANGER_THRESHOLD 3 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:45.775996473Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "89",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 5-0. Building on v1 (best so far, 100% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 89, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:01.879621401Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 6-0. Building on v1 (best so far, 100% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 80, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:12.678647596Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "75",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "3",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "17"
+   },
+   "rationale": "v1 went 6-1. Building on v1 (best so far, 86% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 17. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:24.404583098Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Emberheart Challenger": [
+   16,
+   11
+  ],
+  "Manifold Mouse": [
+   11,
+   9
+  ],
+  "Hired Claw": [
+   12,
+   7
+  ],
+  "Innkeeper's Talent": [
+   8,
+   3
+  ],
+  "Heartfire Hero": [
+   13,
+   8
+  ],
+  "Screaming Nemesis": [
+   10,
+   7
+  ],
+  "Questing Druid": [
+   7,
+   6
+  ],
+  "Pawpatch Recruit": [
+   11,
+   6
+  ],
+  "Monstrous Rage": [
+   7,
+   7
+  ],
+  "Torch the Tower": [
+   10,
+   7
+  ],
+  "Burst Lightning": [
+   5,
+   4
+  ],
+  "Witchstalker Frenzy": [
+   4,
+   4
+  ],
+  "Obliterating Bolt": [
+   2,
+   1
+  ]
+ },
+ "threats": {
+  "Insect Token": 80,
+  "Overlord of the Mistmoors": 24,
+  "Beza, the Bounding Spring": 40,
+  "Spyglass Siren": 6,
+  "Overlord of the Hauntwoods": 48,
+  "Zur, Eternal Schemer": 10,
+  "Fish Token": 4,
+  "Otter Token": 3,
+  "Badgermole Cub": 4,
+  "Rona, Herald of Invasion": 5,
+  "Magebane Lizard": 4,
+  "Gnawing Vermin": 1,
+  "Sheoldred, the Apocalypse": 24,
+  "Mosswood Dreadknight": 3,
+  "Deep-Cavern Bat": 2,
+  "Restless Cottage": 48
+ },
+ "builtinStarted": true
+}

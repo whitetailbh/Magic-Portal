@@ -112,6 +112,27 @@ public final class Learning {
         try { JSON.writeValue(settingsFile, Map.of("learning", enabled, "engine", engine)); } catch (Exception ignored) { }
     }
 
+    /**
+     * Copies pre-trained deck brains shipped with the portal (seed/learning/{key}) into the data folder, for decks
+     * that have no brain yet. Existing brains (your own games) are never overwritten.
+     */
+    public void seed(File seedDir) {
+        File[] keys = seedDir.listFiles(File::isDirectory);
+        if (keys == null) return;
+        int n = 0;
+        for (File k : keys) {
+            File target = new File(dir, k.getName());
+            if (new File(target, "brain.json").exists()) continue;
+            target.mkdirs();
+            File[] files = k.listFiles();
+            if (files != null) for (File f : files) {
+                try { Files.copy(f.toPath(), new File(target, f.getName()).toPath()); } catch (Exception ignored) { }
+            }
+            n++;
+        }
+        if (n > 0) System.out.println("Installed pre-trained AI knowledge for " + n + " decks");
+    }
+
     /** Copies Forge's stock profiles into our own profile folder (where tuned ones are added) and loads them. */
     public void installProfiles() throws Exception {
         profilesDir.mkdirs();
@@ -125,6 +146,17 @@ public final class Learning {
     public static String key(Deck d) {
         List<String> lines = new ArrayList<>();
         for (var e : d.getMain()) lines.add(e.getValue() + " " + e.getKey().getName());
+        Collections.sort(lines);
+        try {
+            byte[] h = MessageDigest.getInstance("SHA-1").digest(String.join("\n", lines).getBytes(StandardCharsets.UTF_8));
+            return HexFormat.of().formatHex(h).substring(0, 12);
+        } catch (Exception e) { throw new IllegalStateException(e); }
+    }
+
+    /** Same as key(Deck), from name → count. */
+    static String keyOfList(Map<String, Integer> main) {
+        List<String> lines = new ArrayList<>();
+        main.forEach((k, v) -> lines.add(v + " " + k));
         Collections.sort(lines);
         try {
             byte[] h = MessageDigest.getInstance("SHA-1").digest(String.join("\n", lines).getBytes(StandardCharsets.UTF_8));
@@ -221,6 +253,59 @@ public final class Learning {
             save(b);
         }
         if (enabled) worker.execute(() -> study(aiDeck, gameRecord));
+    }
+
+    /** Same as afterGame, but learns right away on the calling thread (used by the offline Trainer). */
+    void afterGameNow(Deck aiDeck, Deck opponentDeck, boolean aiWon, String gameId, int tuningVersion, File gameRecord, String aiName) {
+        synchronized (this) {
+            ObjectNode b = load(aiDeck);
+            ObjectNode g = b.withArray("games").addObject();
+            g.put("id", gameId); g.put("date", Instant.now().toString()); g.put("won", aiWon);
+            g.put("difficulty", "TRAINING"); g.put("opponentDeck", opponentDeck.getName()); g.put("tuningVersion", tuningVersion);
+            g.put("aiName", aiName);
+            save(b);
+        }
+        studyLocal(aiDeck, gameRecord);
+    }
+
+    File brainDir(Deck d) { return brainFile(key(d)).getParentFile(); }
+
+    // ------------------------------------------------------------------ best-of-3 sideboarding
+
+    /** The plan the AI will try for its deck after seeing {@code oppSeen} (cards the opponent showed in earlier games). */
+    public synchronized SideboardPlanner.Plan sideboardPlan(Deck aiDeck, String opponentDeckName, Map<String, Integer> oppSeen, Random rnd) {
+        Map<String, Integer> main = SideboardPlanner.counts(aiDeck.getMain());
+        Map<String, Integer> side = SideboardPlanner.counts(aiDeck.has(forge.deck.DeckSection.Sideboard) ? aiDeck.get(forge.deck.DeckSection.Sideboard) : null);
+        SideboardPlanner.Plan h = SideboardPlanner.heuristic(main, side, oppSeen, SideboardPlanner.maxSwaps(main));
+        ObjectNode b = load(aiDeck);
+        return SideboardPlanner.choose(b.with("sideboard"), SideboardPlanner.keys(opponentDeckName, oppSeen), h, side, rnd);
+    }
+
+    /** The best plan the brain knows (used to advise a human playing this deck). */
+    public synchronized SideboardPlanner.Plan bestSideboardPlan(Deck deck, String opponentDeckName, Map<String, Integer> oppSeen, int[] stats) {
+        Map<String, Integer> main = SideboardPlanner.counts(deck.getMain());
+        Map<String, Integer> side = SideboardPlanner.counts(deck.has(forge.deck.DeckSection.Sideboard) ? deck.get(forge.deck.DeckSection.Sideboard) : null);
+        SideboardPlanner.Plan h = SideboardPlanner.heuristic(main, side, oppSeen, SideboardPlanner.maxSwaps(main));
+        File f = brainFile(key(deck));
+        if (!f.exists()) return h;
+        ObjectNode b = load(deck);
+        if (!b.has("sideboard")) return h;
+        return SideboardPlanner.best(b.with("sideboard"), SideboardPlanner.keys(opponentDeckName, oppSeen), h, stats);
+    }
+
+    /** Records how a sideboard plan did in a post-sideboard game. */
+    public synchronized void recordSideboard(Deck aiDeck, String opponentDeckName, Map<String, Integer> oppSeen, SideboardPlanner.Plan plan, boolean won) {
+        ObjectNode b = load(aiDeck);
+        SideboardPlanner.record(b.with("sideboard"), SideboardPlanner.keys(opponentDeckName, oppSeen), plan, won);
+        save(b);
+    }
+
+    /** Lines describing the best learned sideboard plans of a deck (for playbooks and the knowledge view). */
+    public synchronized List<String> sideboardSummary(Deck d) {
+        File f = brainFile(key(d));
+        if (!f.exists()) return List.of();
+        ObjectNode b = load(d);
+        return b.has("sideboard") ? SideboardPlanner.summary(b.with("sideboard")) : List.of();
     }
 
     /** Asks Claude to study a deck (and optionally its latest game) and update the playbook and tuning. */
@@ -466,12 +551,16 @@ public final class Learning {
         int games = b.withArray("games").size(), wins = 0;
         for (JsonNode g : b.withArray("games")) if (g.path("won").asBoolean()) wins++;
         m.put("aiGames", games);
+        int training = 0;
+        for (JsonNode g : b.withArray("games")) if ("TRAINING".equals(g.path("difficulty").asText())) training++;
+        m.put("trainingGames", training);
         m.put("aiWins", wins);
         ObjectNode cur = version(b, b.path("current").asInt(0));
         m.put("tuningVersion", cur.path("version").asInt());
         m.put("tuning", JSON.convertValue(cur.path("overrides"), Map.class));
         m.put("rationale", cur.path("rationale").asText());
         m.put("playbook", playbook(d));
+        m.put("sideboardPlans", b.has("sideboard") ? SideboardPlanner.summary(b.with("sideboard")) : List.of());
         m.put("status", status(d));
         m.put("learningEnabled", enabled);
         m.put("engine", useClaude() ? "claude" : "builtin");

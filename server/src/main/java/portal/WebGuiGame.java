@@ -342,7 +342,56 @@ public class WebGuiGame extends AbstractGuiGame {
 
     @Override
     public List<PaperCard> sideboard(CardPool sideboard, CardPool main, String message) {
-        return main.toFlatList(); // best-of-one for now: keep the main deck
+        if (session.bestOf() == 1 || sideboard == null || sideboard.isEmpty()) return main.toFlatList();
+        // the deck as it was registered (after the last game's changes) and the original list the advice is based on
+        Map<String, Integer> mainNow = SideboardPlanner.counts(main), sideNow = SideboardPlanner.counts(sideboard);
+        Map<String, Integer> all = new LinkedHashMap<>(mainNow);
+        sideNow.forEach((k, v) -> all.merge(k, v, Integer::sum));
+        Map<String, Object> q = new LinkedHashMap<>();
+        q.put("kind", "sideboard");
+        q.put("game", session.gamesDone() + 1);
+        q.put("score", session.matchScore());
+        q.put("main", cardRows(mainNow));
+        q.put("side", cardRows(sideNow));
+        q.put("original", session.originalMain());
+        q.put("mainSize", mainNow.values().stream().mapToInt(Integer::intValue).sum());
+        try { q.put("advice", session.humanSideboardAdvice(session.originalMain(), session.originalSide())); } catch (RuntimeException e) { e.printStackTrace(); }
+        JsonNode ans = ask(q);
+        if (ans == null || !ans.has("main")) return main.toFlatList();
+        // the answer is the new main deck as name -> count; keep only what the 75 actually holds
+        Map<String, Integer> want = new LinkedHashMap<>();
+        ans.path("main").fields().forEachRemaining(e -> want.put(e.getKey(), Math.max(0, e.getValue().asInt())));
+        CardPool pool = new CardPool(); pool.addAll(main); pool.addAll(sideboard);
+        List<PaperCard> out = new ArrayList<>();
+        Map<String, Integer> got = new LinkedHashMap<>();
+        for (var e : want.entrySet()) {
+            int n = Math.min(e.getValue(), all.getOrDefault(e.getKey(), 0));
+            PaperCard pc = SideboardPlanner.find(main, e.getKey());
+            if (pc == null) pc = SideboardPlanner.find(sideboard, e.getKey());
+            if (pc == null || n == 0) continue;
+            // prefer the exact printings already in the pools
+            for (var pe : pool) if (n > 0 && pe.getKey().getName().equals(e.getKey())) {
+                int take = Math.min(n, pe.getValue());
+                for (int i = 0; i < take; i++) out.add(pe.getKey());
+                n -= take;
+            }
+            got.merge(e.getKey(), Math.min(e.getValue(), all.getOrDefault(e.getKey(), 0)), Integer::sum);
+        }
+        session.humanSideboarded(got);
+        return out;
+    }
+
+    private static List<Map<String, Object>> cardRows(Map<String, Integer> m) {
+        List<Map<String, Object>> rows = new ArrayList<>();
+        m.forEach((k, v) -> {
+            CardInfo.Info ci = CardInfo.of(k);
+            Map<String, Object> r = new LinkedHashMap<>();
+            r.put("name", k); r.put("count", v); r.put("land", ci.land()); r.put("cmc", ci.cmc());
+            r.put("type", ci.land() ? "Land" : ci.creature() ? "Creature" : "Spell");
+            rows.add(r);
+        });
+        rows.sort(Comparator.comparing((Map<String, Object> r) -> (Boolean) r.get("land")).thenComparing(r -> (Integer) r.get("cmc")).thenComparing(r -> (String) r.get("name")));
+        return rows;
     }
 
     // ---------------------------------------------------------------- messages

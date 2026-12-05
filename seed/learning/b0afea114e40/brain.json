@@ -1,0 +1,401 @@
+{
+ "key": "b0afea114e40",
+ "name": "Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)",
+ "archetype": "Aggro",
+ "decklist": [
+  "4 Steamcore Scholar",
+  "4 Spirebluff Canal",
+  "4 Shivan Reef",
+  "2 Bitter Reunion",
+  "1 Bounce Off",
+  "4 Fear of Missing Out",
+  "1 Into the Flood Maw",
+  "4 Inspiring Vantage",
+  "4 Torch the Tower",
+  "2 Recommission",
+  "2 Spell Pierce",
+  "4 Abhorrent Oculus",
+  "2 Thundering Falls",
+  "2 Battlefield Forge",
+  "3 Inti, Seneschal of the Sun",
+  "2 Adarkar Wastes",
+  "3 Proft's Eidetic Memory",
+  "4 Helping Hand",
+  "4 Seachrome Coast",
+  "4 Spyglass Siren",
+  "sideboard: 3 Chandra, Spark Hunter",
+  "sideboard: 2 Pyroclasm",
+  "sideboard: 1 Ghost Vacuum",
+  "sideboard: 2 The Filigree Sylex",
+  "sideboard: 3 Destroy Evil",
+  "sideboard: 2 Brotherhood's End",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-2-4525125991876",
+   "date": "2026-12-05T03:16:25.920602529Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4526767723378",
+   "date": "2026-12-05T03:16:27.564618799Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4529461974019",
+   "date": "2026-12-05T03:16:30.256664891Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4535171488016",
+   "date": "2026-12-05T03:16:35.966369178Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4536910674797",
+   "date": "2026-12-05T03:16:37.705382723Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4540158646030",
+   "date": "2026-12-05T03:16:40.953519831Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4543399156059",
+   "date": "2026-12-05T03:16:44.193911820Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Control — Seth Manfield (World Championship 30, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4545111863823",
+   "date": "2026-12-05T03:16:45.911795175Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4547076933392",
+   "date": "2026-12-05T03:16:47.871654684Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4549188241964",
+   "date": "2026-12-05T03:16:49.983200995Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4552124790331",
+   "date": "2026-12-05T03:16:52.919488131Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4554305415297",
+   "date": "2026-12-05T03:16:55.100329338Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4557080270592",
+   "date": "2026-12-05T03:16:57.875276550Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4559072377639",
+   "date": "2026-12-05T03:16:59.867175340Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4560812205878",
+   "date": "2026-12-05T03:17:01.606929098Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4563096262847",
+   "date": "2026-12-05T03:17:03.890903587Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4564388341565",
+   "date": "2026-12-05T03:17:05.183053855Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4567804262121",
+   "date": "2026-12-05T03:17:08.598971763Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4580980315911",
+   "date": "2026-12-05T03:17:21.775083091Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4583484224643",
+   "date": "2026-12-05T03:17:24.279173309Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Quantum Riddler;Brightglass Gearhulk;Gene Pollinator;Llanowar Elves"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 19 creatures, 4 removal, 2 counterspells, average mana value 1.8).",
+   "created": "2026-12-05T03:16:25.925239238Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Emberheart Challenger;Quantum Riddler;Archangel of Wrath;Beast Token",
+    "CHANCE_TO_COUNTER_CMC_2": "100"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: CHANCE_TO_COUNTER_CMC_2 75 → 100. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:37.723593920Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Emberheart Challenger;Quantum Riddler;Archangel of Wrath;Beast Token",
+    "CHANCE_TO_COUNTER_CMC_2": "100",
+    "CHANCE_TO_COUNTER_CMC_1": "65"
+   },
+   "rationale": "v2 went 1-3. Building on v2 (best so far, 25% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 65. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:47.875772406Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "64",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Aang, at the Crossroads;Emberheart Challenger;Quantum Riddler;Archangel of Wrath",
+    "CHANCE_TO_COUNTER_CMC_2": "100",
+    "CHANCE_TO_COUNTER_CMC_1": "65",
+    "ALWAYS_COUNTER_REMOVAL_SPELLS": "false"
+   },
+   "rationale": "v3 went 3-1. Building on v3 (best so far, 75% wins), trying: CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS 50 → 64, ALWAYS_COUNTER_REMOVAL_SPELLS true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:57.882013209Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Rat Token;Aang, at the Crossroads;Emberheart Challenger;Quantum Riddler",
+    "CHANCE_TO_COUNTER_CMC_2": "100",
+    "CHANCE_TO_COUNTER_CMC_1": "65"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v3 (75%), so it was rolled back to v3.",
+   "created": "2026-12-05T03:17:05.186171587Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Into the Flood Maw": [
+   6,
+   3
+  ],
+  "Helping Hand": [
+   11,
+   3
+  ],
+  "Bitter Reunion": [
+   13,
+   4
+  ],
+  "Inti, Seneschal of the Sun": [
+   13,
+   4
+  ],
+  "Torch the Tower": [
+   5,
+   2
+  ],
+  "Steamcore Scholar": [
+   16,
+   7
+  ],
+  "Proft's Eidetic Memory": [
+   9,
+   4
+  ],
+  "Bounce Off": [
+   6,
+   4
+  ],
+  "Spyglass Siren": [
+   9,
+   4
+  ],
+  "Spell Pierce": [
+   3,
+   2
+  ],
+  "Abhorrent Oculus": [
+   6,
+   5
+  ],
+  "Fear of Missing Out": [
+   13,
+   5
+  ]
+ },
+ "threats": {
+  "Llanowar Elves": 12,
+  "Quantum Riddler": 24,
+  "Brightglass Gearhulk": 12,
+  "Gene Pollinator": 4,
+  "Explosive Prodigy": 2,
+  "Emberheart Challenger": 28,
+  "Hired Claw": 8,
+  "Manifold Mouse": 4,
+  "Archangel of Wrath": 24,
+  "Topiary Stomper": 16,
+  "Beast Token": 24,
+  "Nissa, Resurgent Animist": 6,
+  "Doc Aurlock, Grizzled Genius": 20,
+  "Aang, at the Crossroads": 30,
+  "Aang, Destined Savior": 8,
+  "Temple Garden": 4,
+  "Badgermole Cub": 20,
+  "Starting Town": 4,
+  "Broodspinner": 12,
+  "Overlord of the Balemurk": 20,
+  "Superior Spider-Man": 24,
+  "Oblivious Bookworm": 4,
+  "Glissa Sunslayer": 18,
+  "Overlord of the Hauntwoods": 36,
+  "Gran-Gran": 11,
+  "Otter Token": 64,
+  "Vivi Ornitier": 6,
+  "Aang, Swift Savior": 12,
+  "Wistfulness": 6,
+  "Molt Tender": 3,
+  "Gnawing Vermin": 1,
+  "Cenote Scout": 1,
+  "Rat Token": 42,
+  "Mountain": 6,
+  "Botanical Sanctum": 2,
+  "Spirit Token": 4,
+  "Avatar Kuruk": 8,
+  "Unstoppable Slasher": 8,
+  "Overlord of the Mistmoors": 12,
+  "Insect Token": 24,
+  "Zur, Eternal Schemer": 2
+ },
+ "builtinStarted": true
+}

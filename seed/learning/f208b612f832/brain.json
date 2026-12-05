@@ -1,0 +1,413 @@
+{
+ "key": "f208b612f832",
+ "name": "Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)",
+ "archetype": "Midrange",
+ "decklist": [
+  "1 Deputy of Detention",
+  "4 Bitter Reunion",
+  "2 Oath of Chandra",
+  "4 Sacred Foundry",
+  "1 Skyclave Apparition",
+  "1 Mountain",
+  "1 Hanged Executioner",
+  "4 Fable of the Mirror-Breaker",
+  "2 Glasspool Mimic",
+  "4 Enigmatic Incarnation",
+  "3 Breeding Pool",
+  "1 Archon of Sun's Grace",
+  "2 Wolfwillow Haven",
+  "4 Steam Vents",
+  "4 Fires of Invention",
+  "1 Elesh Norn, Mother of Machines",
+  "4 Chained to the Rocks",
+  "1 Knight of Autumn",
+  "1 Destiny Spinner",
+  "1 Tolsimir, Friend to Wolves",
+  "3 Jetmir's Garden",
+  "1 Agent of Treachery",
+  "4 Sunpetal Grove",
+  "4 Stomping Ground",
+  "4 Leyline Binding",
+  "1 Titan of Industry",
+  "1 Cavalier of Dawn",
+  "3 Savai Triome",
+  "3 Spara's Headquarters",
+  "1 Kenrith, the Returned King",
+  "1 Boseiju, Who Endures",
+  "2 Glacial Fortress",
+  "2 Moon-Blessed Cleric",
+  "4 Nylea's Presence",
+  "sideboard: 3 Mystical Dispute",
+  "sideboard: 4 Rending Volley",
+  "sideboard: 2 Rest in Peace",
+  "sideboard: 1 Archon of Emeria",
+  "sideboard: 1 Alpine Moon",
+  "sideboard: 1 Yorion, Sky Nomad",
+  "sideboard: 1 Portable Hole",
+  "sideboard: 2 Temporary Lockdown"
+ ],
+ "games": [
+  {
+   "id": "train-2-3152284382024",
+   "date": "2026-12-05T02:53:33.230427917Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3158812402587",
+   "date": "2026-12-05T02:53:39.608115127Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3165288868669",
+   "date": "2026-12-05T02:53:46.084206982Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3169340463318",
+   "date": "2026-12-05T02:53:50.136502468Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3183420227158",
+   "date": "2026-12-05T02:54:04.216636658Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3195921075064",
+   "date": "2026-12-05T02:54:16.716376845Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3201106421114",
+   "date": "2026-12-05T02:54:21.904484944Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3208021596130",
+   "date": "2026-12-05T02:54:28.816833967Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3222784638005",
+   "date": "2026-12-05T02:54:43.579874903Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3225443603517",
+   "date": "2026-12-05T02:54:46.238804927Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3231268338721",
+   "date": "2026-12-05T02:54:52.063872558Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3234439523137",
+   "date": "2026-12-05T02:54:55.234690181Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3236764419240",
+   "date": "2026-12-05T02:54:57.559829810Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3242692332190",
+   "date": "2026-12-05T02:55:03.488289347Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3245013784821",
+   "date": "2026-12-05T02:55:05.818278786Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3253400285546",
+   "date": "2026-12-05T02:55:14.195339506Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3275732536350",
+   "date": "2026-12-05T02:55:36.527918405Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3281975082702",
+   "date": "2026-12-05T02:55:42.779682163Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3284879085017",
+   "date": "2026-12-05T02:55:45.679187722Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-3287225935246",
+   "date": "2026-12-05T02:55:48.021369645Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 16 creatures, 14 removal, 0 counterspells, average mana value 3.3).",
+   "created": "2026-12-05T02:53:33.371576101Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:54:04.238511001Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "40"
+   },
+   "rationale": "v1 went 2-3. Building on v1 (best so far, 40% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 40. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:54:46.248497188Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "17"
+   },
+   "rationale": "v3 went 2-2. Building on v3 (best so far, 50% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 40 → 17. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:55:03.498865011Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "false",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "17",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "11"
+   },
+   "rationale": "v4 went 2-2. Building on v4 (best so far, 50% wins), trying: ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS true → false, CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 11. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:55:42.795562347Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Bitter Reunion": [
+   9,
+   3
+  ],
+  "Enigmatic Incarnation": [
+   9,
+   4
+  ],
+  "Fires of Invention": [
+   12,
+   6
+  ],
+  "Destiny Spinner": [
+   10,
+   4
+  ],
+  "Oath of Chandra": [
+   6,
+   1
+  ],
+  "Chained to the Rocks": [
+   11,
+   3
+  ],
+  "Moon-Blessed Cleric": [
+   7,
+   2
+  ],
+  "Leyline Binding": [
+   11,
+   5
+  ],
+  "Nylea's Presence": [
+   8,
+   2
+  ],
+  "Fable of the Mirror-Breaker": [
+   8,
+   6
+  ],
+  "Titan of Industry": [
+   2,
+   2
+  ],
+  "Archon of Sun's Grace": [
+   1,
+   1
+  ],
+  "Skyclave Apparition": [
+   2,
+   0
+  ],
+  "Wolfwillow Haven": [
+   5,
+   3
+  ],
+  "Hanged Executioner": [
+   4,
+   3
+  ],
+  "Glasspool Mimic": [
+   1,
+   0
+  ],
+  "Tolsimir, Friend to Wolves": [
+   2,
+   1
+  ],
+  "Elesh Norn, Mother of Machines": [
+   1,
+   0
+  ],
+  "Deputy of Detention": [
+   3,
+   0
+  ],
+  "Kenrith, the Returned King": [
+   1,
+   1
+  ]
+ },
+ "threats": {
+  "Reflection of Kiki-Jiki": 12,
+  "Mutavault": 52,
+  "Bloodtithe Harvester": 48,
+  "Hopeful Initiate": 14,
+  "Thalia's Lieutenant": 14,
+  "Human Token": 8,
+  "Adeline, Resplendent Cathar": 26,
+  "Luminarch Aspirant": 44,
+  "Kytheon, Hero of Akros": 4,
+  "Hive of the Eye Tyrant": 24,
+  "Lair of the Hydra": 7,
+  "Favored Hoplite": 34,
+  "Illuminator Virtuoso": 60,
+  "Picklock Prankster": 4,
+  "Arclight Phoenix": 24,
+  "Ledger Shredder": 64,
+  "Goblin Shaman Token": 36,
+  "Thalia, Guardian of Thraben": 22,
+  "Dauntless Bodyguard": 8,
+  "Lunarch Veteran": 8,
+  "Amalia Benavides Aguirre": 6,
+  "Selfless Savior": 2,
+  "Illusion Token": 8,
+  "Shark Token": 1,
+  "Tenth District Legionnaire": 36
+ },
+ "builtinStarted": true
+}

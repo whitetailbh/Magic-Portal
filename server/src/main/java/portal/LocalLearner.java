@@ -31,15 +31,24 @@ final class LocalLearner {
                    List<String> counterNames, List<String> drawNames, Set<String> names) {}
 
     static Profile analyse(Deck d) {
-        int cards = 0, lands = 0, creatures = 0, counters = 0, removal = 0, burn = 0, ramp = 0, draw = 0, spells = 0, cmc = 0;
-        List<CardInfo.Info> infos = new ArrayList<>();
-        Set<String> names = new HashSet<>();
+        Map<String, Integer> counts = new LinkedHashMap<>();
         for (var section : List.of(forge.deck.DeckSection.Main, forge.deck.DeckSection.Commander)) {
             var pool = d.get(section);
             if (pool == null) continue;
-            for (var e : pool) {
+            for (var e : pool) counts.merge(e.getKey().getName(), e.getValue(), Integer::sum);
+        }
+        boolean hasCommander = d.get(forge.deck.DeckSection.Commander) != null && !d.get(forge.deck.DeckSection.Commander).isEmpty();
+        return analyse(counts, hasCommander);
+    }
+
+    /** Same analysis from plain "card name → copies" (e.g. a decklist in a game record). */
+    static Profile analyse(Map<String, Integer> counts, boolean hasCommander) {
+        int cards = 0, lands = 0, creatures = 0, counters = 0, removal = 0, burn = 0, ramp = 0, draw = 0, spells = 0, cmc = 0;
+        List<CardInfo.Info> infos = new ArrayList<>();
+        Set<String> names = new HashSet<>();
+        for (var e : counts.entrySet()) {
                 int n = e.getValue();
-                CardInfo.Info ci = CardInfo.of(e.getKey().getName());
+                CardInfo.Info ci = CardInfo.of(e.getKey());
                 names.add(ci.name());
                 cards += n;
                 if (ci.land()) { lands += n; continue; }
@@ -51,9 +60,8 @@ final class LocalLearner {
                 if (ci.burn()) burn += n;
                 if (ci.ramp()) ramp += n;
                 if (ci.draw()) draw += n;
-            }
         }
-        boolean cmdr = cards >= 95 || d.get(forge.deck.DeckSection.Commander) != null && !d.get(forge.deck.DeckSection.Commander).isEmpty();
+        boolean cmdr = cards >= 95 || hasCommander;
         double avg = spells == 0 ? 0 : (double) cmc / spells;
         double sp = Math.max(1, spells);
         String arch;
@@ -73,7 +81,7 @@ final class LocalLearner {
         return new Profile(arch, cmdr, cards, lands, creatures, counters, removal, burn, ramp, draw, avg, early, threats, rem, ctr, drw, names);
     }
 
-    private static String base(Profile p) { return p.archetype().replace(" (Commander)", ""); }
+    static String base(Profile p) { return p.archetype().replace(" (Commander)", ""); }
 
     /** Starting Forge AI settings for an archetype. */
     static Map<String, String> preset(Profile p) {

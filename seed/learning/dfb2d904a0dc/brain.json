@@ -1,0 +1,398 @@
+{
+ "key": "dfb2d904a0dc",
+ "name": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+ "archetype": "Aggro",
+ "decklist": [
+  "3 Go for the Throat",
+  "1 Restless Cottage",
+  "2 Ertai Resurrected",
+  "2 Cavern of Souls",
+  "4 Relic of Legends",
+  "3 Honest Rutstein",
+  "4 Ziatora's Proving Ground",
+  "3 Darkslick Shores",
+  "4 Plaza of Heroes",
+  "2 Cut Down",
+  "4 Otawara, Soaring City",
+  "4 Slogurk, the Overslime",
+  "1 Vial Smasher, Gleeful Grenadier",
+  "1 Sunken Citadel",
+  "1 Swamp",
+  "4 Takenuma, Abandoned Mire",
+  "1 Xander's Lounge",
+  "4 Rona, Herald of Invasion",
+  "2 Titania, Voice of Gaea",
+  "3 Boseiju, Who Endures",
+  "1 Sulfurous Springs",
+  "4 Inti, Seneschal of the Sun",
+  "2 The Goose Mother",
+  "sideboard: 1 Ertai Resurrected",
+  "sideboard: 1 Path of Peril",
+  "sideboard: 1 Turn the Earth",
+  "sideboard: 2 Glistening Deluge",
+  "sideboard: 2 Liliana of the Veil",
+  "sideboard: 1 Jace, the Perfected Mind",
+  "sideboard: 1 Long Goodbye",
+  "sideboard: 3 Duress",
+  "sideboard: 1 Cut Down",
+  "sideboard: 1 Aclazotz, Deepest Betrayal",
+  "sideboard: 1 Sheoldred, the Apocalypse"
+ ],
+ "games": [
+  {
+   "id": "train-0-4123005640933",
+   "date": "2026-12-05T03:09:43.800311101Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4125112606716",
+   "date": "2026-12-05T03:09:45.907224189Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4126927534627",
+   "date": "2026-12-05T03:09:47.722393858Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4131672289806",
+   "date": "2026-12-05T03:09:52.467049534Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4135353225961",
+   "date": "2026-12-05T03:09:56.147961949Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4144351845750",
+   "date": "2026-12-05T03:10:05.148406069Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4146196072040",
+   "date": "2026-12-05T03:10:06.990958051Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4149184328370",
+   "date": "2026-12-05T03:10:09.979060683Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4152334016716",
+   "date": "2026-12-05T03:10:13.128651252Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4155823382085",
+   "date": "2026-12-05T03:10:16.618246208Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4157376312983",
+   "date": "2026-12-05T03:10:18.170972867Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4164456193705",
+   "date": "2026-12-05T03:10:25.250806095Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4169740697487",
+   "date": "2026-12-05T03:10:30.535584580Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4173541074473",
+   "date": "2026-12-05T03:10:34.336199607Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4175977254164",
+   "date": "2026-12-05T03:10:36.772873646Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4178409426604",
+   "date": "2026-12-05T03:10:39.204127403Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4180464243151",
+   "date": "2026-12-05T03:10:41.259004829Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4182462177860",
+   "date": "2026-12-05T03:10:43.257990520Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4185720382903",
+   "date": "2026-12-05T03:10:46.515089683Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4189162525628",
+   "date": "2026-12-05T03:10:49.957322868Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Misery's Shadow;Mishra's Foundry"
+   },
+   "rationale": "Starting settings for a Aggro deck (detected from the list: 22 creatures, 3 removal, 2 counterspells, average mana value 2.5).",
+   "created": "2026-12-05T03:09:43.807659014Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Huskburster Swarm;Recruitment Officer;Misery's Shadow;Hollow Marauder",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "83",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "19"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 83, RESERVE_MANA_FOR_MAIN2_CHANCE 0 → 19. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:09:56.150877941Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Huskburster Swarm;Recruitment Officer;Knight-Errant of Eos;Misery's Shadow",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "83",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "19",
+    "CHANCE_TO_COUNTER_CMC_2": "91"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: CHANCE_TO_COUNTER_CMC_2 75 → 91. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:10:13.133963539Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Huskburster Swarm;Knight-Errant of Eos;Human Token;Recruitment Officer",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "83",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "19"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v2 (75%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:10:30.539512370Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "PLAY_AGGRO": "true",
+    "CHANCE_TO_ATTACK_INTO_TRADE": "70",
+    "ATTACK_INTO_TRADE_WHEN_TAPPED_OUT": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "40",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "3",
+    "CHANCE_TO_CHAIN_TWO_DAMAGE_SPELLS": "50",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Huskburster Swarm;Raffine, Scheming Seer;Knight-Errant of Eos;Dennick, Pious Apparition",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "83",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "19"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v2 (75%), so it was rolled back to v2.",
+   "created": "2026-12-05T03:10:41.265116932Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Slogurk, the Overslime": [
+   16,
+   5
+  ],
+  "Inti, Seneschal of the Sun": [
+   16,
+   5
+  ],
+  "Go for the Throat": [
+   10,
+   4
+  ],
+  "Ertai Resurrected": [
+   12,
+   4
+  ],
+  "Cut Down": [
+   11,
+   3
+  ],
+  "Relic of Legends": [
+   11,
+   3
+  ],
+  "Rona, Herald of Invasion": [
+   13,
+   5
+  ],
+  "Honest Rutstein": [
+   10,
+   2
+  ],
+  "Titania, Voice of Gaea": [
+   8,
+   3
+  ],
+  "Vial Smasher, Gleeful Grenadier": [
+   1,
+   1
+  ],
+  "The Goose Mother": [
+   8,
+   3
+  ]
+ },
+ "threats": {
+  "Mishra's Foundry": 8,
+  "Misery's Shadow": 16,
+  "Recruitment Officer": 32,
+  "Resolute Reinforcements": 20,
+  "Soldier Token": 20,
+  "Yotian Frontliner": 8,
+  "Knight-Errant of Eos": 44,
+  "Gnawing Vermin": 12,
+  "Huskburster Swarm": 72,
+  "Hollow Marauder": 24,
+  "Restless Anchorage": 9,
+  "Zephyr Sentinel": 12,
+  "Human Token": 40,
+  "Voldaren Epicure": 3,
+  "Imodane's Recruiter": 3,
+  "Raffine, Scheming Seer": 48,
+  "Spyglass Siren": 18,
+  "Kaito, Bane of Nightmares": 24,
+  "Restless Reef": 16,
+  "Fish Token": 2,
+  "Regal Bunnicorn": 20,
+  "Werefox Bodyguard": 12,
+  "Sheoldred, the Apocalypse": 16,
+  "Dennick, Pious Apparition": 42,
+  "Molt Tender": 6,
+  "Chitin Gravestalker": 10,
+  "Skrelv, Defector Mite": 6,
+  "Faerie Mastermind": 16,
+  "Deep-Cavern Bat": 2,
+  "Archangel of Wrath": 48,
+  "Beast Token": 48,
+  "Atraxa, Grand Unifier": 14,
+  "Overlord of the Hauntwoods": 12,
+  "Beza, the Bounding Spring": 8
+ },
+ "builtinStarted": true
+}

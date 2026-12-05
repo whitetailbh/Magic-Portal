@@ -1,0 +1,378 @@
+{
+ "key": "d3920333ae00",
+ "name": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "3 Astrologian's Planisphere",
+  "4 Stock Up",
+  "4 Spirebluff Canal",
+  "4 Shivan Reef",
+  "4 Cori-Steel Cutter",
+  "3 Into the Flood Maw",
+  "2 This Town Ain't Big Enough",
+  "1 Roaring Furnace // Steaming Sauna",
+  "3 Mountain",
+  "4 Torch the Tower",
+  "1 Spell Pierce",
+  "2 Vivi Ornitier",
+  "4 Riverpyre Verge",
+  "4 Opt",
+  "2 Monstrous Rage",
+  "4 Stormchaser's Talent",
+  "1 Abrade",
+  "6 Island",
+  "4 Sleight of Hand",
+  "sideboard: 1 Soul-Guide Lantern",
+  "sideboard: 1 Fire Magic",
+  "sideboard: 1 Vivi Ornitier",
+  "sideboard: 1 Twinmaw Stormbrood",
+  "sideboard: 1 Ral, Crackling Wit",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 2 Unable to Scream",
+  "sideboard: 2 Lithomantic Barrage",
+  "sideboard: 1 Abrade",
+  "sideboard: 2 Enduring Curiosity",
+  "sideboard: 2 Get Out"
+ ],
+ "games": [
+  {
+   "id": "train-2-4630756266133",
+   "date": "2026-12-05T03:18:11.550826629Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4634916417260",
+   "date": "2026-12-05T03:18:15.711287934Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4638744355398",
+   "date": "2026-12-05T03:18:19.538987507Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4640911446475",
+   "date": "2026-12-05T03:18:21.706214429Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4648951401114",
+   "date": "2026-12-05T03:18:29.750980713Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4653462359516",
+   "date": "2026-12-05T03:18:34.257190040Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4655882043251",
+   "date": "2026-12-05T03:18:36.676734303Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4657640344353",
+   "date": "2026-12-05T03:18:38.435101319Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4659890305842",
+   "date": "2026-12-05T03:18:40.685055431Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4661938728582",
+   "date": "2026-12-05T03:18:42.733467957Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4664802125473",
+   "date": "2026-12-05T03:18:45.596845470Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4669860220986",
+   "date": "2026-12-05T03:18:50.654999274Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4671882151493",
+   "date": "2026-12-05T03:18:52.676755275Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4673368304362",
+   "date": "2026-12-05T03:18:54.163238660Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4679332362175",
+   "date": "2026-12-05T03:19:00.127094544Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4683831474402",
+   "date": "2026-12-05T03:19:04.626338976Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4686677606736",
+   "date": "2026-12-05T03:19:07.472260656Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4690876191855",
+   "date": "2026-12-05T03:19:11.671006241Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4693571222635",
+   "date": "2026-12-05T03:19:14.365830547Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-2-4696612248047",
+   "date": "2026-12-05T03:19:17.409115251Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Hired Claw;Heartfire Hero;Soulstone Sanctuary"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 2 creatures, 7 removal, 1 counterspells, average mana value 1.9).",
+   "created": "2026-12-05T03:18:11.554992421Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Overlord of the Hauntwoods;Insect Token;Hired Claw;Heartfire Hero",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "MIN_SPELL_CMC_TO_COUNTER": "1",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: AI_IN_DANGER_THRESHOLD 4 → 5, MIN_SPELL_CMC_TO_COUNTER 0 → 1. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:18:29.754562499Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Heartfire Hero;Overlord of the Hauntwoods;Otter Token;Restless Reef"
+   },
+   "rationale": "Tuning v2 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:18:40.694069118Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Heartfire Hero;Hired Claw;Overlord of the Hauntwoods;Otter Token"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:18:52.681604063Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Heartfire Hero;Restless Reef;Hired Claw;Badgermole Cub"
+   },
+   "rationale": "Tuning v4 won 1 of 4 games, clearly worse than v1 (50%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:19:07.494032874Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Cori-Steel Cutter": [
+   19,
+   7
+  ],
+  "Sleight of Hand": [
+   15,
+   6
+  ],
+  "Stormchaser's Talent": [
+   12,
+   3
+  ],
+  "Opt": [
+   9,
+   2
+  ],
+  "Abrade": [
+   6,
+   4
+  ],
+  "Stock Up": [
+   13,
+   7
+  ],
+  "Torch the Tower": [
+   7,
+   1
+  ],
+  "Vivi Ornitier": [
+   10,
+   6
+  ],
+  "Astrologian's Planisphere": [
+   12,
+   6
+  ],
+  "Spell Pierce": [
+   1,
+   0
+  ],
+  "This Town Ain't Big Enough": [
+   3,
+   1
+  ],
+  "Into the Flood Maw": [
+   7,
+   2
+  ],
+  "Monstrous Rage": [
+   4,
+   3
+  ]
+ },
+ "threats": {
+  "Hired Claw": 38,
+  "Heartfire Hero": 46,
+  "Soulstone Sanctuary": 6,
+  "Insect Token": 16,
+  "Overlord of the Hauntwoods": 24,
+  "Llanowar Elves": 3,
+  "Aang, Swift Savior": 4,
+  "Gran-Gran": 22,
+  "Otter Token": 39,
+  "Emberheart Challenger": 29,
+  "Deep-Cavern Bat": 12,
+  "Faerie Mastermind": 4,
+  "Restless Reef": 52,
+  "Sheoldred, the Apocalypse": 8,
+  "Magebane Lizard": 8,
+  "Screaming Nemesis": 18,
+  "Restless Ridgeline": 6,
+  "Badgermole Cub": 36,
+  "Dyadrine, Synthesis Amalgam": 4,
+  "Forest": 30,
+  "Plains": 8,
+  "Manifold Mouse": 4,
+  "Demon Token": 24,
+  "Monastery Swiftspear": 17,
+  "Monk Token": 32,
+  "Rat Token": 2
+ },
+ "builtinStarted": true
+}

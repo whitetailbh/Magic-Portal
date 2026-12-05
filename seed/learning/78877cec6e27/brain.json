@@ -1,0 +1,366 @@
+{
+ "key": "78877cec6e27",
+ "name": "Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "2 Harvester of Misery",
+  "3 Llanowar Wastes",
+  "4 Molt Tender",
+  "4 Hollow Marauder",
+  "4 Huskburster Swarm",
+  "4 Underground Mortuary",
+  "2 Chitin Gravestalker",
+  "4 Souls of the Lost",
+  "4 Swamp",
+  "4 Overlord of the Balemurk",
+  "4 Blooming Marsh",
+  "4 Overwhelming Remorse",
+  "4 Up the Beanstalk",
+  "4 Gnawing Vermin",
+  "4 Cenote Scout",
+  "4 Wastewood Verge",
+  "1 Forest",
+  "sideboard: 1 Harvester of Misery",
+  "sideboard: 2 Obstinate Baloth",
+  "sideboard: 1 Duress",
+  "sideboard: 1 Starving Revenant",
+  "sideboard: 2 Haywire Mite",
+  "sideboard: 4 Scrapshooter",
+  "sideboard: 1 Cut Down",
+  "sideboard: 3 Terror Tide"
+ ],
+ "games": [
+  {
+   "id": "train-0-4380324890693",
+   "date": "2026-12-05T03:14:01.119460400Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4382677029184",
+   "date": "2026-12-05T03:14:03.471627749Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4385268175816",
+   "date": "2026-12-05T03:14:06.062839856Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4387476181178",
+   "date": "2026-12-05T03:14:08.271477646Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4391047686682",
+   "date": "2026-12-05T03:14:11.842505467Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4393583135532",
+   "date": "2026-12-05T03:14:14.377855954Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4395968276386",
+   "date": "2026-12-05T03:14:16.762987280Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4398312136604",
+   "date": "2026-12-05T03:14:19.106858640Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4401883182636",
+   "date": "2026-12-05T03:14:22.677846166Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4409034712115",
+   "date": "2026-12-05T03:14:29.829568075Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4412190203747",
+   "date": "2026-12-05T03:14:32.985026073Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4416172474970",
+   "date": "2026-12-05T03:14:36.967120638Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4417922031126",
+   "date": "2026-12-05T03:14:38.716693986Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4421116180313",
+   "date": "2026-12-05T03:14:41.911041301Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4422672390343",
+   "date": "2026-12-05T03:14:43.467025538Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4425510694608",
+   "date": "2026-12-05T03:14:46.305412944Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4428292284818",
+   "date": "2026-12-05T03:14:49.087095750Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4431235404051",
+   "date": "2026-12-05T03:14:52.031185272Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4435808376267",
+   "date": "2026-12-05T03:14:56.606122893Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4439764217099",
+   "date": "2026-12-05T03:15:00.559096448Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 32 creatures, 6 removal, 0 counterspells, average mana value 3.8).",
+   "created": "2026-12-05T03:14:01.123907296Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA": "10"
+   },
+   "rationale": "v1 went 4-0. Building on v1 (best so far, 100% wins), trying: CHANCE_TO_ATKTRADE_WHEN_OPP_HAS_MANA 0 → 10. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:11.850976760Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "60",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "58"
+   },
+   "rationale": "v1 went 4-1. Building on v1 (best so far, 80% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 60, TOKEN_GENERATION_ABILITY_CHANCE 80 → 58. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:29.837600085Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v3 went 3-1. Building on v1 (best so far, 80% wins), trying: AI_IN_DANGER_THRESHOLD 4 → 5. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:41.914022208Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "90"
+   },
+   "rationale": "v4 went 3-1. Building on v1 (best so far, 80% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 90. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:14:52.035711777Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Molt Tender": [
+   17,
+   11
+  ],
+  "Gnawing Vermin": [
+   11,
+   6
+  ],
+  "Huskburster Swarm": [
+   12,
+   9
+  ],
+  "Cenote Scout": [
+   13,
+   9
+  ],
+  "Overlord of the Balemurk": [
+   13,
+   9
+  ],
+  "Souls of the Lost": [
+   16,
+   13
+  ],
+  "Overwhelming Remorse": [
+   11,
+   7
+  ],
+  "Harvester of Misery": [
+   2,
+   2
+  ],
+  "Up the Beanstalk": [
+   15,
+   11
+  ],
+  "Hollow Marauder": [
+   11,
+   9
+  ],
+  "Chitin Gravestalker": [
+   5,
+   4
+  ]
+ },
+ "threats": {
+  "Warden of the Inner Sky": 48,
+  "Slogurk, the Overslime": 10,
+  "Imodane's Recruiter": 7,
+  "Voldaren Epicure": 4,
+  "Soldier Token": 3,
+  "Rona, Herald of Invasion": 3,
+  "Gran-Gran": 2,
+  "Restless Reef": 4,
+  "Superior Spider-Man": 4,
+  "Glissa Sunslayer": 18,
+  "Restless Cottage": 16,
+  "Restless Anchorage": 64,
+  "Human Token": 4,
+  "Dennick, Pious Apprentice": 6,
+  "Dennick, Pious Apparition": 8,
+  "Bat Token": 1,
+  "Emberheart Challenger": 28,
+  "Manifold Mouse": 9,
+  "Heartfire Hero": 5,
+  "Monastery Swiftspear": 3,
+  "Spyglass Siren": 42,
+  "Kaito, Bane of Nightmares": 6,
+  "Hired Claw": 2,
+  "Phyrexian Token": 6,
+  "Rat Token": 1,
+  "Enduring Vitality": 6,
+  "Raffine, Scheming Seer": 6,
+  "Faerie Mastermind": 8,
+  "Phyrexian Mite Token": 1
+ },
+ "builtinStarted": true
+}

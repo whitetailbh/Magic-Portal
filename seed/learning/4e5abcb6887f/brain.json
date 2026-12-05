@@ -1,0 +1,394 @@
+{
+ "key": "4e5abcb6887f",
+ "name": "Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)",
+ "archetype": "Ramp",
+ "decklist": [
+  "4 Botanical Sanctum",
+  "2 Temple of Mystery",
+  "3 Emergent Ultimatum",
+  "4 Lotus Field",
+  "1 Hedge Maze",
+  "1 Omniscience",
+  "3 Bala Ged Recovery",
+  "1 Otawara, Soaring City",
+  "1 Behold the Beyond",
+  "1 Breeding Pool",
+  "1 Zagoth Triome",
+  "1 Lier, Disciple of the Drowned",
+  "1 Dark Petition",
+  "3 Arboreal Grazer",
+  "1 Forest",
+  "2 Voyaging Satyr",
+  "2 Impulse",
+  "1 Yavimaya Coast",
+  "1 Lair of the Hydra",
+  "4 Hidden Strings",
+  "4 Pore Over the Pages",
+  "1 Fae of Wishes",
+  "3 Thespian's Stage",
+  "4 Sylvan Scrying",
+  "4 Vizier of Tumbling Sands",
+  "3 Archdruid's Charm",
+  "3 Boseiju, Who Endures",
+  "sideboard: 1 Atraxa, Grand Unifier",
+  "sideboard: 1 Voyaging Satyr",
+  "sideboard: 1 Zacama, Primal Calamity",
+  "sideboard: 1 Emergent Ultimatum",
+  "sideboard: 1 Narset's Reversal",
+  "sideboard: 1 Dragonlord Dromoka",
+  "sideboard: 1 Elder Gargaroth",
+  "sideboard: 3 Temporary Lockdown",
+  "sideboard: 2 Mystical Dispute",
+  "sideboard: 1 Approach of the Second Sun",
+  "sideboard: 1 Sunfall",
+  "sideboard: 1 Leyline of Sanctity"
+ ],
+ "games": [
+  {
+   "id": "train-3-3284923821771",
+   "date": "2026-12-05T02:55:45.718639180Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3297827585014",
+   "date": "2026-12-05T02:55:58.630154403Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3302224381932",
+   "date": "2026-12-05T02:56:03.019564393Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3304972466026",
+   "date": "2026-12-05T02:56:05.767544287Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3306456294315",
+   "date": "2026-12-05T02:56:07.251275076Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3309675213131",
+   "date": "2026-12-05T02:56:10.470276213Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3312218669406",
+   "date": "2026-12-05T02:56:13.014186664Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3314588307708",
+   "date": "2026-12-05T02:56:15.383251561Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3316064273709",
+   "date": "2026-12-05T02:56:16.859417120Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3318092308844",
+   "date": "2026-12-05T02:56:18.887318245Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3321552323465",
+   "date": "2026-12-05T02:56:22.347441089Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Reid Duke (Pro Tour Phyrexia, 1)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3325084975644",
+   "date": "2026-12-05T02:56:25.880221727Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3326760289629",
+   "date": "2026-12-05T02:56:27.555246572Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3328504698807",
+   "date": "2026-12-05T02:56:29.299665579Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3331962817619",
+   "date": "2026-12-05T02:56:32.758190019Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3334712317610",
+   "date": "2026-12-05T02:56:35.507661967Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3336396360576",
+   "date": "2026-12-05T02:56:37.198021299Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3337784475137",
+   "date": "2026-12-05T02:56:38.579806275Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Auras — Benton Madsen (Pro Tour Phyrexia, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3339276577355",
+   "date": "2026-12-05T02:56:40.071977142Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-3348441989422",
+   "date": "2026-12-05T02:56:49.238144777Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Ramp deck (detected from the list: 11 creatures, 3 removal, 0 counterspells, average mana value 3.4).",
+   "created": "2026-12-05T02:55:45.723604956Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "42",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 20 → 42. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:56:07.263416787Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "88",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-3. Building on v1 (best so far, 40% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 88. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:56:18.895309380Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "42",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-4. Building on v1 (best so far, 33% wins), trying: CHANCE_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK 30 → 42. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:56:32.794871721Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "0",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-5. Building on v1 (best so far, 29% wins), trying: RESERVE_MANA_FOR_MAIN2_CHANCE 20 → 0. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T02:56:49.253190323Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Archdruid's Charm": [
+   11,
+   2
+  ],
+  "Lier, Disciple of the Drowned": [
+   9,
+   2
+  ],
+  "Impulse": [
+   10,
+   1
+  ],
+  "Dark Petition": [
+   3,
+   1
+  ],
+  "Fae of Wishes": [
+   8,
+   2
+  ],
+  "Hidden Strings": [
+   1,
+   1
+  ],
+  "Omniscience": [
+   3,
+   2
+  ],
+  "Voyaging Satyr": [
+   7,
+   1
+  ],
+  "Emergent Ultimatum": [
+   2,
+   1
+  ],
+  "Arboreal Grazer": [
+   13,
+   2
+  ],
+  "Sylvan Scrying": [
+   14,
+   2
+  ],
+  "Pore Over the Pages": [
+   4,
+   1
+  ],
+  "Bala Ged Recovery": [
+   3,
+   1
+  ]
+ },
+ "threats": {
+  "Gladecover Scout": 122,
+  "Sram, Senior Edificer": 4,
+  "Baral, Chief of Compliance": 6,
+  "Mutavault": 68,
+  "Goblin Shaman Token": 96,
+  "Luminarch Aspirant": 18,
+  "Adeline, Resplendent Cathar": 58,
+  "Human Token": 12,
+  "Brutal Cathar": 4,
+  "Dauntless Bodyguard": 4,
+  "Favored Hoplite": 46,
+  "Illuminator Virtuoso": 8,
+  "Jegantha, the Wellspring": 10,
+  "Arclight Phoenix": 78,
+  "Picklock Prankster": 14,
+  "Generous Visitor": 24,
+  "Light-Paws, Emperor's Voice": 16,
+  "Bloodtithe Harvester": 24,
+  "Dusk Legion Zealot": 6,
+  "Preacher of the Schism": 8,
+  "Cenote Scout": 4,
+  "Wildgrowth Walker": 4,
+  "Selfless Savior": 2,
+  "Prosperous Innkeeper": 4,
+  "Amalia Benavides Aguirre": 44,
+  "Shark Token": 4,
+  "Hope Tender": 20,
+  "Sphinx of the Final Word": 70,
+  "Reckoner Bankbuster": 16,
+  "Sheoldred, the Apocalypse": 32,
+  "Reflection of Kiki-Jiki": 20,
+  "Den of the Bugbear": 12,
+  "Goblin Token": 6,
+  "Hopeful Initiate": 32,
+  "Thalia, Guardian of Thraben": 4
+ },
+ "builtinStarted": true
+}

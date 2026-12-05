@@ -1,0 +1,389 @@
+{
+ "key": "ab04fbce1fba",
+ "name": "Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Stock Up",
+  "4 Spirebluff Canal",
+  "4 Shivan Reef",
+  "4 Cori-Steel Cutter",
+  "3 Into the Flood Maw",
+  "1 This Town Ain't Big Enough",
+  "1 Thundertrap Trainer",
+  "2 Mountain",
+  "4 Torch the Tower",
+  "1 Spell Pierce",
+  "2 Vivi Ornitier",
+  "4 Riverpyre Verge",
+  "4 Opt",
+  "3 Monstrous Rage",
+  "4 Stormchaser's Talent",
+  "4 Drake Hatcher",
+  "7 Island",
+  "4 Sleight of Hand",
+  "sideboard: 1 Spell Pierce",
+  "sideboard: 1 Soul-Guide Lantern",
+  "sideboard: 1 Vivi Ornitier",
+  "sideboard: 1 Twinmaw Stormbrood",
+  "sideboard: 1 This Town Ain't Big Enough",
+  "sideboard: 2 Ral, Crackling Wit",
+  "sideboard: 2 Disdainful Stroke",
+  "sideboard: 2 Unable to Scream",
+  "sideboard: 3 Lithomantic Barrage",
+  "sideboard: 1 Abrade"
+ ],
+ "games": [
+  {
+   "id": "train-3-4455492257215",
+   "date": "2026-12-05T03:15:16.286787770Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4457312401272",
+   "date": "2026-12-05T03:15:18.114341664Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Control — Javier Dominguez (World Championship 30, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4458848455172",
+   "date": "2026-12-05T03:15:19.643191688Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4469725680482",
+   "date": "2026-12-05T03:15:30.520501272Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4471183558667",
+   "date": "2026-12-05T03:15:31.978259266Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4476976287887",
+   "date": "2026-12-05T03:15:37.771215719Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4478939646107",
+   "date": "2026-12-05T03:15:39.734440875Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4486524219135",
+   "date": "2026-12-05T03:15:47.318926351Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4488680524149",
+   "date": "2026-12-05T03:15:49.476325315Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Midrange — Ha Pham (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4491136209247",
+   "date": "2026-12-05T03:15:51.930825858Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4495428206581",
+   "date": "2026-12-05T03:15:56.223015665Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4497952189198",
+   "date": "2026-12-05T03:15:58.746837207Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4499700144708",
+   "date": "2026-12-05T03:16:00.494835251Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4502948560785",
+   "date": "2026-12-05T03:16:03.743338671Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4505908454247",
+   "date": "2026-12-05T03:16:06.706293548Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4508616299407",
+   "date": "2026-12-05T03:16:09.410980990Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4512288302532",
+   "date": "2026-12-05T03:16:13.083234952Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4514072703915",
+   "date": "2026-12-05T03:16:14.867423271Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4519955167869",
+   "date": "2026-12-05T03:16:20.752146346Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-3-4523000200676",
+   "date": "2026-12-05T03:16:23.794935895Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Seth Manfield (World Championship 2025, 1)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Insect Token;Overlord of the Mistmoors"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 7 creatures, 6 removal, 1 counterspells, average mana value 1.6).",
+   "created": "2026-12-05T03:15:16.288801615Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Insect Token;Archfiend of the Dross;Quantum Riddler;Screaming Nemesis",
+    "MIN_SPELL_CMC_TO_COUNTER": "1",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4"
+   },
+   "rationale": "v1 went 1-3. Building on v1 (best so far, 25% wins), trying: MIN_SPELL_CMC_TO_COUNTER 0 → 1, HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:15:31.982613676Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Archfiend of the Dross;Rat Token;Insect Token;Emberheart Challenger"
+   },
+   "rationale": "Tuning v2 won 0 of 4 games, clearly worse than v1 (25%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:15:49.480094699Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Emberheart Challenger;Archfiend of the Dross;Faerie Mastermind;Rat Token"
+   },
+   "rationale": "Tuning v3 won 0 of 4 games, clearly worse than v1 (25%), so it was rolled back to v1.",
+   "created": "2026-12-05T03:16:00.503857592Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Insect Token;Emberheart Challenger;Archfiend of the Dross;Faerie Mastermind",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "56"
+   },
+   "rationale": "v4 went 1-3. Building on v4 (best so far, 25% wins), trying: TOKEN_GENERATION_ABILITY_CHANCE 80 → 56. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:16:13.088313408Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Cori-Steel Cutter": [
+   18,
+   3
+  ],
+  "Spell Pierce": [
+   2,
+   0
+  ],
+  "Drake Hatcher": [
+   16,
+   2
+  ],
+  "Opt": [
+   10,
+   1
+  ],
+  "Vivi Ornitier": [
+   7,
+   1
+  ],
+  "Sleight of Hand": [
+   13,
+   0
+  ],
+  "Stock Up": [
+   12,
+   3
+  ],
+  "Torch the Tower": [
+   8,
+   1
+  ],
+  "Thundertrap Trainer": [
+   5,
+   2
+  ],
+  "This Town Ain't Big Enough": [
+   4,
+   1
+  ],
+  "Stormchaser's Talent": [
+   12,
+   0
+  ],
+  "Monstrous Rage": [
+   5,
+   2
+  ],
+  "Into the Flood Maw": [
+   5,
+   0
+  ]
+ },
+ "threats": {
+  "Insect Token": 84,
+  "Overlord of the Mistmoors": 36,
+  "Faerie Mastermind": 40,
+  "Archfiend of the Dross": 48,
+  "Heartfire Hero": 20,
+  "Screaming Nemesis": 18,
+  "Magebane Lizard": 4,
+  "Duelist of the Mind": 10,
+  "Quantum Riddler": 24,
+  "Otter Token": 8,
+  "Rat Token": 36,
+  "Valley Floodcaller": 4,
+  "Emberheart Challenger": 50,
+  "Questing Druid": 14,
+  "Manifold Mouse": 30,
+  "Ertai Resurrected": 6,
+  "Preacher of the Schism": 28,
+  "Sheoldred, the Apocalypse": 8,
+  "Gix, Yawgmoth Praetor": 6,
+  "Kaito, Bane of Nightmares": 6,
+  "Bloodletter of Aclazotz": 4,
+  "Deep-Cavern Bat": 10,
+  "Llanowar Elves": 6,
+  "Sazh's Chocobo": 20,
+  "Badgermole Cub": 8,
+  "Forest": 4,
+  "Demon Token": 24,
+  "Hired Claw": 8,
+  "Soulstone Sanctuary": 6,
+  "Hero Token": 3,
+  "Monastery Swiftspear": 4,
+  "Overlord of the Hauntwoods": 12,
+  "Aang, at the Crossroads": 12,
+  "Aang and La, Ocean's Fury": 2,
+  "Aang, Destined Savior": 10,
+  "Appa, Steadfast Guardian": 8,
+  "Temple Garden": 2,
+  "Ally Token": 24,
+  "Gran-Gran": 2
+ },
+ "builtinStarted": true
+}

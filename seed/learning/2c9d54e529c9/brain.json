@@ -1,0 +1,389 @@
+{
+ "key": "2c9d54e529c9",
+ "name": "4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)",
+ "archetype": "Ramp",
+ "decklist": [
+  "2 Ossification",
+  "1 Mountain",
+  "4 Ziatora's Proving Ground",
+  "1 Nissa, Ascended Animist",
+  "4 Courier's Briefcase",
+  "1 Swamp",
+  "1 Mirrex",
+  "3 Invasion of Zendikar",
+  "1 Island",
+  "4 Sunfall",
+  "4 Forest",
+  "2 Atraxa, Grand Unifier",
+  "3 Jetmir's Garden",
+  "4 Topiary Stomper",
+  "2 Chrome Host Seedshark",
+  "4 Leyline Binding",
+  "1 Raffine's Tower",
+  "2 Virtue of Persistence",
+  "3 Herd Migration",
+  "4 Spara's Headquarters",
+  "1 Boseiju, Who Endures",
+  "1 Brushland",
+  "4 Archangel of Wrath",
+  "3 Plains",
+  "sideboard: 1 Go for the Throat",
+  "sideboard: 3 Disdainful Stroke",
+  "sideboard: 2 The Wandering Emperor",
+  "sideboard: 2 Sunset Revelry",
+  "sideboard: 2 Tranquil Frillback",
+  "sideboard: 1 Depopulate",
+  "sideboard: 2 Tyrranax Rex",
+  "sideboard: 2 Negate"
+ ],
+ "games": [
+  {
+   "id": "train-0-3972328234582",
+   "date": "2026-12-05T03:07:13.122877136Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3976045846102",
+   "date": "2026-12-05T03:07:16.840702042Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3979800273373",
+   "date": "2026-12-05T03:07:20.594891993Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3983151384715",
+   "date": "2026-12-05T03:07:23.946189162Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3986640221904",
+   "date": "2026-12-05T03:07:27.434870649Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3990160131106",
+   "date": "2026-12-05T03:07:30.955105466Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Max Rappaport (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3993755895064",
+   "date": "2026-12-05T03:07:34.550693563Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3997138359243",
+   "date": "2026-12-05T03:07:37.933018958Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-3999784457745",
+   "date": "2026-12-05T03:07:40.579237972Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4001516298751",
+   "date": "2026-12-05T03:07:42.310970693Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4006772352093",
+   "date": "2026-12-05T03:07:47.567122446Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4008528357041",
+   "date": "2026-12-05T03:07:49.323034038Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4011600234289",
+   "date": "2026-12-05T03:07:52.394888058Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4014564413032",
+   "date": "2026-12-05T03:07:55.359141251Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4020824724331",
+   "date": "2026-12-05T03:08:01.619540635Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Golgari Aggro — Marcio Carvalho (World Championship 30, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4023329453801",
+   "date": "2026-12-05T03:08:04.124105362Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4026616820588",
+   "date": "2026-12-05T03:08:07.416787424Z",
+   "won": true,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4031029869613",
+   "date": "2026-12-05T03:08:11.824683606Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4033509333438",
+   "date": "2026-12-05T03:08:14.304084178Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Dimir Aggro — Kai Budde (World Championship 30, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-0-4039060164150",
+   "date": "2026-12-05T03:08:19.855010978Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Ramp deck (detected from the list: 12 creatures, 15 removal, 0 counterspells, average mana value 4.5).",
+   "created": "2026-12-05T03:07:13.126735664Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v1 went 2-2. Building on v1 (best so far, 50% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false, HOLD_X_DAMAGE_SPELLS_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:07:27.442736241Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5",
+    "MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK": "50"
+   },
+   "rationale": "v2 went 3-1. Building on v2 (best so far, 75% wins), trying: MAX_CHANCE_TO_RANDOMLY_TRADE_ON_BLOCK 70 → 50. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:07:40.586032654Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "30",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "4",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v2 went 4-1. Building on v2 (best so far, 80% wins), trying: AI_IN_DANGER_THRESHOLD 5 → 4. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:07:55.526119722Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "20",
+    "AI_IN_DANGER_THRESHOLD": "5",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "80",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "HOLD_X_DAMAGE_SPELLS_THRESHOLD": "4",
+    "AI_IN_DANGER_MAX_THRESHOLD": "5"
+   },
+   "rationale": "v2 went 4-2. Building on v2 (best so far, 67% wins), trying: CHANCE_TO_ATTACK_INTO_TRADE 30 → 45, TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK false → true. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:08:14.313152237Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Archangel of Wrath": [
+   11,
+   4
+  ],
+  "Leyline Binding": [
+   10,
+   7
+  ],
+  "Atraxa, Grand Unifier": [
+   9,
+   7
+  ],
+  "Topiary Stomper": [
+   13,
+   7
+  ],
+  "Ossification": [
+   12,
+   6
+  ],
+  "Courier's Briefcase": [
+   15,
+   7
+  ],
+  "Chrome Host Seedshark": [
+   9,
+   7
+  ],
+  "Invasion of Zendikar": [
+   9,
+   5
+  ],
+  "Virtue of Persistence": [
+   3,
+   2
+  ],
+  "Herd Migration": [
+   4,
+   3
+  ],
+  "Sunfall": [
+   4,
+   1
+  ],
+  "Nissa, Ascended Animist": [
+   1,
+   0
+  ]
+ },
+ "threats": {
+  "Emberheart Challenger": 2,
+  "Screaming Nemesis": 3,
+  "Manifold Mouse": 4,
+  "Restless Cottage": 12,
+  "Ertai Resurrected": 9,
+  "Warden of the Inner Sky": 1,
+  "Knight-Errant of Eos": 12,
+  "Caustic Bronco": 16,
+  "Recruitment Officer": 28,
+  "Yotian Frontliner": 8,
+  "Luminous Phantom": 2,
+  "Harbin, Vanguard Aviator": 6,
+  "Resolute Reinforcements": 11,
+  "Soldier Token": 13,
+  "Zephyr Sentinel": 6,
+  "Lunarch Veteran": 2,
+  "Deep-Cavern Bat": 26,
+  "Gix, Yawgmoth Praetor": 12,
+  "Faerie Mastermind": 20,
+  "Raffine, Scheming Seer": 12,
+  "Glissa Sunslayer": 3,
+  "Archfiend of the Dross": 12,
+  "Imodane's Recruiter": 6,
+  "Voldaren Epicure": 6,
+  "Sheoldred, the Apocalypse": 26,
+  "Knight Token": 4,
+  "Inti, Seneschal of the Sun": 2,
+  "Mosswood Dreadknight": 12,
+  "Beast Token": 90,
+  "Restless Fortress": 4,
+  "Dennick, Pious Apprentice": 6,
+  "Human Token": 24,
+  "Samurai Token": 10,
+  "Kaito, Bane of Nightmares": 18,
+  "Spyglass Siren": 2,
+  "Phyrexian Mite Token": 8,
+  "Restless Anchorage": 48,
+  "Spirit Token": 4
+ },
+ "builtinStarted": true
+}

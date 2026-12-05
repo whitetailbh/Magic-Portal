@@ -1,0 +1,397 @@
+{
+ "key": "959254168477",
+ "name": "Izzet Lesson — Akira Shibata (World Championship 2025, 2)",
+ "archetype": "Midrange",
+ "decklist": [
+  "4 Spirebluff Canal",
+  "4 Accumulate Wisdom",
+  "1 Agna Qel'a",
+  "3 Gran-Gran",
+  "4 Boomerang Basics",
+  "4 Artist's Talent",
+  "1 Roaring Furnace // Steaming Sauna",
+  "4 Monument to Endurance",
+  "2 Abandon Attachments",
+  "2 Mountain",
+  "1 Torch the Tower",
+  "3 Firebending Lesson",
+  "4 Combustion Technique",
+  "2 It'll Quench Ya!",
+  "4 Multiversal Passage",
+  "4 Riverpyre Verge",
+  "2 Opt",
+  "4 Stormchaser's Talent",
+  "1 Iroh's Demonstration",
+  "6 Island",
+  "sideboard: 2 Ghost Vacuum",
+  "sideboard: 1 Soul-Guide Lantern",
+  "sideboard: 1 Spell Pierce",
+  "sideboard: 2 Fire Magic",
+  "sideboard: 2 Torpor Orb",
+  "sideboard: 1 Ral, Crackling Wit",
+  "sideboard: 1 Disdainful Stroke",
+  "sideboard: 2 Annul",
+  "sideboard: 1 The Legend of Kuruk",
+  "sideboard: 2 Essence Scatter"
+ ],
+ "games": [
+  {
+   "id": "train-1-4727199568955",
+   "date": "2026-12-05T03:19:47.994216720Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)",
+   "tuningVersion": 0,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4728895948496",
+   "date": "2026-12-05T03:19:49.690535345Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4730498292584",
+   "date": "2026-12-05T03:19:51.292925348Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4733028171243",
+   "date": "2026-12-05T03:19:53.822790190Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4736403788463",
+   "date": "2026-12-05T03:19:57.198449649Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 1,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4738121214121",
+   "date": "2026-12-05T03:19:58.915842879Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4739412244601",
+   "date": "2026-12-05T03:20:00.206854931Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4741564268305",
+   "date": "2026-12-05T03:20:02.358772451Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4742663468750",
+   "date": "2026-12-05T03:20:03.458187746Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)",
+   "tuningVersion": 2,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4744687528284",
+   "date": "2026-12-05T03:20:05.482357872Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4746522236138",
+   "date": "2026-12-05T03:20:07.317690639Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4749840329618",
+   "date": "2026-12-05T03:20:10.635046990Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4753437584508",
+   "date": "2026-12-05T03:20:14.232278200Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)",
+   "tuningVersion": 3,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4762481002035",
+   "date": "2026-12-05T03:20:23.275964902Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Temur Otters — Shaun Henry (World Championship 2025, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4764597483784",
+   "date": "2026-12-05T03:20:25.392192049Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4766091206234",
+   "date": "2026-12-05T03:20:26.886169122Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4767652229281",
+   "date": "2026-12-05T03:20:28.446957191Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)",
+   "tuningVersion": 4,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4769558297561",
+   "date": "2026-12-05T03:20:30.353078684Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4771499642777",
+   "date": "2026-12-05T03:20:32.297517600Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  },
+  {
+   "id": "train-1-4773944178760",
+   "date": "2026-12-05T03:20:34.738898404Z",
+   "won": false,
+   "difficulty": "TRAINING",
+   "opponentDeck": "Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)",
+   "tuningVersion": 5,
+   "aiName": "Learner"
+  }
+ ],
+ "tunings": [
+  {
+   "version": 0,
+   "overrides": {},
+   "rationale": "Forge's stock settings for the chosen difficulty."
+  },
+  {
+   "version": 1,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true"
+   },
+   "rationale": "Starting settings for a Midrange deck (detected from the list: 3 creatures, 5 removal, 2 counterspells, average mana value 1.8).",
+   "created": "2026-12-05T03:19:47.997726077Z"
+  },
+  {
+   "version": 2,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "67",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Roaming Throne;Beza, the Bounding Spring;Overlord of the Hauntwoods;Otter Token"
+   },
+   "rationale": "v1 went 0-4. Building on v1 (best so far, 0% wins), trying: TOKEN_GENERATION_ABILITY_CHANCE 80 → 67. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:19:57.203372302Z"
+  },
+  {
+   "version": 3,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "true",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "67",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sazh's Chocobo;Emberheart Challenger;Roaming Throne;Screaming Nemesis",
+    "CHANCE_TO_COUNTER_CMC_1": "68"
+   },
+   "rationale": "v2 went 0-4. Building on v2 (best so far, 0% wins), trying: CHANCE_TO_COUNTER_CMC_1 50 → 68. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:03.461545048Z"
+  },
+  {
+   "version": 4,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "67",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Sazh's Chocobo;Overlord of the Hauntwoods;Emberheart Challenger;Hearth Elemental",
+    "CHANCE_TO_COUNTER_CMC_1": "68",
+    "CHANCE_TO_COUNTER_CMC_3": "85"
+   },
+   "rationale": "v3 went 0-4. Building on v3 (best so far, 0% wins), trying: TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK true → false, CHANCE_TO_COUNTER_CMC_3 100 → 85. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:14.235893267Z"
+  },
+  {
+   "version": 5,
+   "overrides": {
+    "CHANCE_TO_ATTACK_INTO_TRADE": "45",
+    "TRY_TO_HOLD_COMBAT_TRICKS_UNTIL_BLOCK": "true",
+    "RESERVE_MANA_FOR_MAIN2_CHANCE": "30",
+    "ACTIVELY_DESTROY_ARTS_AND_NONAURA_ENCHS": "true",
+    "TRY_TO_AVOID_ATTACKING_INTO_CERTAIN_BLOCK": "false",
+    "TOKEN_GENERATION_ABILITY_CHANCE": "67",
+    "ALWAYS_COUNTER_SPELLS_FROM_NAMED_CARDS": "Otter Token;Screaming Nemesis;Emberheart Challenger;Sazh's Chocobo",
+    "CHANCE_TO_COUNTER_CMC_1": "68",
+    "CHANCE_TO_COUNTER_CMC_3": "68"
+   },
+   "rationale": "v4 went 0-4. Building on v4 (best so far, 0% wins), trying: CHANCE_TO_COUNTER_CMC_3 85 → 68. After 4 games it is kept if it does at least as well.",
+   "created": "2026-12-05T03:20:28.454594357Z"
+  }
+ ],
+ "current": 5,
+ "cardStats": {
+  "Accumulate Wisdom": [
+   10,
+   0
+  ],
+  "Abandon Attachments": [
+   10,
+   0
+  ],
+  "It'll Quench Ya!": [
+   6,
+   0
+  ],
+  "Monument to Endurance": [
+   13,
+   0
+  ],
+  "Boomerang Basics": [
+   6,
+   0
+  ],
+  "Artist's Talent": [
+   14,
+   0
+  ],
+  "Stormchaser's Talent": [
+   11,
+   0
+  ],
+  "Gran-Gran": [
+   7,
+   0
+  ],
+  "Firebending Lesson": [
+   8,
+   0
+  ],
+  "Combustion Technique": [
+   9,
+   0
+  ],
+  "Opt": [
+   6,
+   0
+  ],
+  "Torch the Tower": [
+   4,
+   0
+  ],
+  "Iroh's Demonstration": [
+   2,
+   0
+  ]
+ },
+ "threats": {
+  "Beza, the Bounding Spring": 24,
+  "Overlord of the Hauntwoods": 36,
+  "Zur, Eternal Schemer": 6,
+  "Magebane Lizard": 18,
+  "Emberheart Challenger": 62,
+  "Roaming Throne": 32,
+  "Ashling, Rimebound": 2,
+  "Otter Token": 104,
+  "Monastery Swiftspear": 18,
+  "Monk Token": 24,
+  "Sazh's Chocobo": 38,
+  "Summon: Esper Maduin": 8,
+  "Forest": 8,
+  "Badgermole Cub": 50,
+  "Tersa Lightshatter": 6,
+  "Screaming Nemesis": 78,
+  "Guiding Hydra": 20,
+  "Sage of the Skies": 28,
+  "Captain James T. Kirk": 4,
+  "Hired Claw": 6,
+  "Duelist of the Mind": 18,
+  "Fear of Missing Out": 12,
+  "Tiger-Seal": 18,
+  "Hearth Elemental": 34,
+  "Sunderflock": 12,
+  "Vivi Ornitier": 14,
+  "Overlord of the Mistmoors": 24,
+  "Insect Token": 16,
+  "Llanowar Elves": 26,
+  "Mightform Harmonizer": 32,
+  "Surrak, Elusive Hunter": 8,
+  "Soulstone Sanctuary": 6,
+  "Quantum Riddler": 40,
+  "Spider Manifestation": 8,
+  "Formidable Speaker": 20,
+  "Keen-Eyed Curator": 18,
+  "Gene Pollinator": 6,
+  "Breeding Pool": 2,
+  "Starting Town": 4,
+  "Craterhoof Behemoth": 16
+ },
+ "builtinStarted": true
+}
