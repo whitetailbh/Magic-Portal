@@ -25,7 +25,7 @@ public final class Stats {
                 String winner = n.path("winner").asText("");
                 if (winner.isEmpty() || "null".equals(winner)) continue; // unfinished / draw
                 out.add(new Game(n.path("playerDeck").path("name").asText(), archetype(n.path("opponentDeck").path("name").asText()),
-                        n.path("difficulty").asText(), n.path("format").asText(), "You".equals(winner), n.path("turns").asInt(), n.path("id").asText()));
+                        n.path("difficulty").asText(), n.path("format").asText() + (n.path("players").asInt(2) > 2 ? " (" + n.path("players").asInt() + "-player)" : ""), "You".equals(winner), n.path("turns").asInt(), n.path("id").asText()));
             } catch (Exception ignored) { }
         }
         out.sort(Comparator.comparing(Game::id));

@@ -40,7 +40,11 @@ public class GameSession {
     public final String id;
     private final WebGuiGame gui = new WebGuiGame(this);
     private HostedMatch match;
-    private final Deck myDeck, aiDeck;
+    private final Deck myDeck;
+    private final List<Deck> aiDecks;          // one per AI opponent (up to 3 in Commander)
+    private final List<String> aiNames = new ArrayList<>();
+    private final List<Learning.Assignment> assignments = new ArrayList<>();
+    private volatile boolean humanEliminated = false;
     private final String format;
     private final Difficulty difficulty;
     private final File gamesDir;
@@ -55,9 +59,13 @@ public class GameSession {
     private Learning.Assignment assignment = new Learning.Assignment("Default", 0);
 
     public GameSession(Deck myDeck, Deck aiDeck, String format, Difficulty difficulty, File gamesDir, Learning learning) {
+        this(myDeck, List.of(aiDeck), format, difficulty, gamesDir, learning);
+    }
+
+    public GameSession(Deck myDeck, List<Deck> aiDecks, String format, Difficulty difficulty, File gamesDir, Learning learning) {
         this.learning = learning;
         this.id = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss").withZone(ZoneId.systemDefault()).format(Instant.now());
-        this.myDeck = myDeck; this.aiDeck = aiDeck; this.format = format; this.difficulty = difficulty; this.gamesDir = gamesDir;
+        this.myDeck = myDeck; this.aiDecks = List.copyOf(aiDecks); this.format = format; this.difficulty = difficulty; this.gamesDir = gamesDir;
     }
 
     public WebGuiGame gui() { return gui; }
@@ -76,14 +84,34 @@ public class GameSession {
 
         RegisteredPlayer human = commander ? RegisteredPlayer.forCommander(myDeck) : new RegisteredPlayer(myDeck);
         human.setPlayer(GamePlayerUtil.getGuiPlayer("You", 0, 0, false));
-        RegisteredPlayer ai = commander ? RegisteredPlayer.forCommander(aiDeck) : new RegisteredPlayer(aiDeck);
-        // the difficulty's stock profile, plus whatever the AI has learned about piloting this deck (not on Easy)
-        assignment = learning == null ? new Learning.Assignment(difficulty.profile, 0)
-                : learning.profileFor(aiDeck, difficulty.profile, difficulty != Difficulty.easy);
-        ai.setPlayer(GamePlayerUtil.createAiPlayer("Opponent (" + difficulty + ")", 1, assignment.profile()));
+        List<RegisteredPlayer> players = new ArrayList<>(List.of(human));
+        for (int i = 0; i < aiDecks.size(); i++) {
+            Deck aiDeck = aiDecks.get(i);
+            RegisteredPlayer ai = commander ? RegisteredPlayer.forCommander(aiDeck) : new RegisteredPlayer(aiDeck);
+            // the difficulty's stock profile, plus whatever the AI has learned about piloting this deck (not on Easy)
+            Learning.Assignment a = learning == null ? new Learning.Assignment(difficulty.profile, 0)
+                    : learning.profileFor(aiDeck, difficulty.profile, difficulty != Difficulty.easy);
+            assignments.add(a);
+            String name = aiDecks.size() == 1 ? "Opponent (" + difficulty + ")" : "Opponent " + (i + 1) + " (" + difficulty + ")";
+            aiNames.add(name);
+            ai.setPlayer(GamePlayerUtil.createAiPlayer(name, i + 1, a.profile()));
+            players.add(ai);
+        }
+        assignment = assignments.get(0);
 
         match = new HostedMatch();
-        match.startMatch(rules, null, List.of(human, ai), human, gui);
+        match.startMatch(rules, null, players, human, gui);
+    }
+
+    /** Multiplayer: once you're knocked out, end the game rather than making you watch the AIs finish it. */
+    void checkEliminated() {
+        if (humanEliminated || finished || match == null || aiDecks.size() < 2) return;
+        PlayerView me = gui.me;
+        if (me == null || !me.getHasLost()) return;
+        forge.game.Game game = match.getGame();
+        if (game == null || game.isGameOver()) return;
+        humanEliminated = true;
+        game.getAction().invoke(() -> game.setGameOver(forge.game.GameEndReason.AllHumansLost));
     }
 
     // ------------------------------------------------------------------ browser actions
@@ -250,10 +278,27 @@ public class GameSession {
             rec.put("format", format);
             rec.put("difficulty", difficulty.name());
             rec.put("aiProfile", assignment.profile());
+            rec.put("players", aiDecks.size() + 1);
             rec.put("playerDeck", deckList(myDeck));
-            rec.put("opponentDeck", deckList(aiDeck));
+            if (aiDecks.size() == 1) rec.put("opponentDeck", deckList(aiDecks.get(0)));
+            else {
+                // several opponents: a combined name for the records, plus every opponent's list
+                rec.put("opponentDeck", Map.of("name", String.join(" + ", aiDecks.stream().map(Deck::getName).toList())));
+                List<Map<String, Object>> opp = new ArrayList<>();
+                for (int i = 0; i < aiDecks.size(); i++) {
+                    Map<String, Object> d = deckList(aiDecks.get(i));
+                    d.put("player", i < aiNames.size() ? aiNames.get(i) : "Opponent " + (i + 1));
+                    opp.add(d);
+                }
+                rec.put("opponentDecks", opp);
+            }
             if (g != null) {
-                rec.put("winner", g.getWinningPlayerName());
+                String w = g.getWinningPlayerName();
+                // knocked out of a multiplayer game: a loss, even though the AIs never finished it
+                // (Forge then names an arbitrary surviving AI as the winner, so override it)
+                if (aiDecks.size() > 1 && (humanEliminated || (gui.me != null && gui.me.getHasLost()))) w = "Opponents (you were knocked out)";
+                else if (w == null && humanEliminated) w = "Opponents (you were knocked out)";
+                rec.put("winner", w);
                 rec.put("turns", g.getTurn());
                 List<String> log = new ArrayList<>();
                 if (g.getGameLog() != null) {
@@ -269,13 +314,27 @@ public class GameSession {
             JSON.writeValue(new File(gamesDir, id + ".json"), rec);
             result = Map.of("id", id, "winner", String.valueOf(rec.get("winner")), "turns", rec.getOrDefault("turns", 0));
             gui.send(Map.of("type", "gameOver", "result", result));
-            if (learning != null && g != null && g.getWinningPlayerName() != null) {
-                boolean aiWon = !"You".equals(g.getWinningPlayerName());
-                learning.afterGame(aiDeck, myDeck, aiWon, id, difficulty.name(), assignment.version(), new File(gamesDir, id + ".json"));
+            Object winner = rec.get("winner");
+            if (learning != null && g != null && winner != null) {
+                String w = String.valueOf(winner);
+                boolean knockedOut = w.startsWith("Opponents (");
+                for (int i = 0; i < aiDecks.size(); i++) {
+                    // knocked out: every AI still in the game counts as having beaten you
+                    boolean aiWon = aiDecks.size() == 1 ? !"You".equals(w)
+                            : knockedOut ? !aiLost(aiNames.get(i)) : aiNames.get(i).equals(w);
+                    learning.afterGame(aiDecks.get(i), myDeck, aiWon, id, difficulty.name(), assignments.get(i).version(), new File(gamesDir, id + ".json"));
+                }
             }
         } catch (Exception e) {
             e.printStackTrace();
         }
+    }
+
+    private boolean aiLost(String name) {
+        var g = match == null ? null : match.getGame();
+        if (g == null) return false;
+        for (var p : g.getRegisteredPlayers()) if (p.getName().equals(name)) return p.hasLost();
+        return false;
     }
 
     static Map<String, Object> deckList(Deck d) {

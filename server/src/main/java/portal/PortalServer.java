@@ -251,20 +251,34 @@ public final class PortalServer {
             String format = body.path("format").asText("Casual");
             Deck mine = decks.load(body.path("deck").asText());
             if (mine == null) { ctx.status(400).json(Map.of("error", "Pick one of your decks first")); return; }
-            Deck theirs;
-            try { theirs = opponentDeck(body.path("opponent").asText("generated"), format); }
-            catch (Exception e) { ctx.status(400).json(Map.of("error", "Could not build the opponent's deck: " + e.getMessage())); return; }
+            // "opponents": [spec, ...] for multiplayer Commander (up to 3 AIs); "opponent": spec for a normal 1-on-1
+            List<String> specs = new ArrayList<>();
+            if (body.path("opponents").isArray()) body.path("opponents").forEach(n -> specs.add(n.asText("generated")));
+            if (specs.isEmpty()) specs.add(body.path("opponent").asText("generated"));
+            if (specs.size() > 3) { ctx.status(400).json(Map.of("error", "At most 3 opponents")); return; }
+            if (specs.size() > 1 && !"Commander".equals(format)) { ctx.status(400).json(Map.of("error", "Multiplayer games are for Commander")); return; }
+            List<Deck> opponents = new ArrayList<>();
+            for (String spec : specs) {
+                try {
+                    Deck d = opponentDeck(spec, format);
+                    if (d == null) throw new IllegalStateException("no deck");
+                    // the same precon twice would share a name; tell them apart
+                    if (opponents.stream().anyMatch(o -> o.getName().equals(d.getName()))) { Deck c = new Deck(d, d.getName() + " #" + (opponents.size() + 1)); opponents.add(c); }
+                    else opponents.add(d);
+                } catch (Exception e) { ctx.status(400).json(Map.of("error", "Could not build an opponent's deck: " + e.getMessage())); return; }
+            }
+            Deck theirs = opponents.get(0);
             GameSession.Difficulty diff = GameSession.Difficulty.valueOf(body.path("difficulty").asText("medium"));
 
             GameSession old = session;
             if (old != null) old.close();
-            GameSession s = new GameSession(mine, theirs, format, diff, gamesDir, learning);
-            images.prefetch(mine); images.prefetch(theirs);
+            GameSession s = new GameSession(mine, opponents, format, diff, gamesDir, learning);
+            images.prefetch(mine); opponents.forEach(images::prefetch);
             s.gui().setOutbox(this::broadcast);
             session = s;
             GuiBase.getInterface().invokeInEdtLater(s::start);
             var learned = learning.summary(theirs);
-            ctx.json(Map.of("id", s.id, "opponentDeck", theirs.getName(), "difficulty", diff.name(),
+            ctx.json(Map.of("id", s.id, "opponentDeck", String.join(" + ", opponents.stream().map(Deck::getName).toList()), "difficulty", diff.name(),
                     "aiGamesWithDeck", learned.get("aiGames"), "tuningVersion", learned.get("tuningVersion")));
         });
 

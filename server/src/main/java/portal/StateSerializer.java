@@ -57,6 +57,7 @@ public final class StateSerializer {
                 m.put("attackerId", a.getId());
                 GameEntityView d = combat.getDefender(a);
                 m.put("defender", d == null ? null : d.toString());
+                m.put("defenderId", d == null ? null : d.getId());
                 List<Integer> bl = new ArrayList<>();
                 var blockers = combat.getBlockers(a);
                 if (blockers != null) for (CardView b : blockers) bl.add(b.getId());
@@ -116,6 +117,7 @@ public final class StateSerializer {
         m.put("name", p.getName());
         m.put("life", p.getLife());
         m.put("isMe", isMe);
+        m.put("lost", p.getHasLost());
         m.put("hasPriority", p.getHasPriority());
         m.put("poison", p.getCounters(CounterType.getType("POISON")));
         Map<String, Integer> pool = new LinkedHashMap<>();

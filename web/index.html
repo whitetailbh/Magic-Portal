@@ -66,7 +66,15 @@
       <div class="setupgrid">
         <label>Format <select id="selFormat"></select></label>
         <label>Your deck <select id="selDeck"></select></label>
-        <label>Opponent deck <select id="selOpp"></select></label>
+        <label id="playersLbl" class="hidden">Players
+          <select id="selPlayers">
+            <option value="2">2 — you vs 1 AI</option>
+            <option value="3">3 — you vs 2 AIs</option>
+            <option value="4">4 — you vs 3 AIs (classic Commander pod)</option>
+          </select>
+        </label>
+        <label><span id="oppLbl">Opponent deck</span> <select id="selOpp"></select></label>
+        <div id="extraOpps" class="extraopps"></div>
         <label>Difficulty
           <select id="selDiff">
             <option value="easy">Easy — cautious, no lookahead</option>
@@ -89,6 +97,7 @@
           <div class="stack" id="stack"></div>
           <div class="promptbar">
             <div id="promptText" class="prompttext"></div>
+            <div id="promptPlayers" class="promptplayers"></div>
             <div class="buttons">
               <button id="btnOk" class="primary"></button>
               <button id="btnCancel"></button>

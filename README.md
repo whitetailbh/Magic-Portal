@@ -21,6 +21,7 @@ project adds a web front end, deck management, game recording and an AI coach on
 | Game records: rules log, a board snapshot every turn, every decision you made | ✅ |
 | Post-game coach (Claude reviews your last game) | ✅ needs Anthropic credentials (see below) |
 | **Commander** games: 40 life, command zone with commander tax, commander damage (21 to lose), 100-card singleton decks; opponents can be any of Forge's ~180 official Commander precons, a Forge-generated Commander deck, or one of your decks | ✅ |
+| **Multiplayer Commander** (3 or 4 players): you against 2 or 3 AI opponents, each with its own deck (mix precons, generated decks and your own). Free-for-all: tap an opponent's life total to choose whom your attackers go after. If you're knocked out, the game ends as a loss; your record shows it as "Commander (4-player)" | ✅ |
 | Win/loss record per deck: on every deck row, plus a breakdown by difficulty, opponent deck and format, and your last games | ✅ |
 | Play from an iPhone/iPad/Android phone: touch layout, long-press to read a card, Home Screen icon, optional password | ✅ |
 | Best-of-three with sideboarding | ⏳ planned |
@@ -72,6 +73,7 @@ Forge may warn "AI can't play these cards well" when a deck has cards its AI has
 ## How to play
 
 - **Decks tab:** paste a list or a deck link, then import. For Commander decks, put the commander under a `Commander` heading (Moxfield and Archidekt exports already do this). Legality for each format is shown as coloured pills.
+- **Play tab, Commander:** choose **Players: 2, 3 or 4**. Each extra opponent gets its own deck picker. During a multiplayer game, attacking creatures show which player they're attacking, and players who are out are greyed out.
   Each deck shows your win-loss record. Open a deck for a breakdown by difficulty, opponent deck and format.
 - **Play tab:** choose a format, your deck, the opponent's deck and a difficulty.
   - Click cards to play them. Green cards are playable right now.

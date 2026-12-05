@@ -208,3 +208,21 @@ main { padding: 12px 16px; }
 .cmdcard .tax { font-size: 11px; color: #e8c66a; }
 .cmdrdmg { font-size: 12px; padding: 1px 6px; border-radius: 8px; background: #3a2a1a; color: #f0c080; }
 .cmdrdmg.danger { background: #5a1a1a; color: #ff9a9a; }
+
+/* Multiplayer Commander */
+.extraopps { display: contents; }
+#oppArea.multi { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px; padding: 0; background: none; border: none; overflow: visible;
+  --card-w: 58px; --card-h: 81px; }
+#oppArea.multi .card { font-size: 8px; }
+.oppbox { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 6px; display: flex; flex-direction: column; gap: 4px; min-height: 0; overflow: auto; position: relative; }
+.oppbox.targetable { outline: 2px solid var(--accent2); cursor: pointer; }
+.oppbox.lost { opacity: .45; }
+.lostbadge { position: absolute; top: 6px; right: 8px; font-size: 11px; color: #ff9a9a; }
+.atktag { position: absolute; left: 2px; right: 2px; bottom: 16px; background: rgba(160,30,30,.85); color: #fff; font-size: 9px; text-align: center; border-radius: 3px; padding: 1px 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.promptplayers { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0; }
+.promptplayers:empty { display:none; }
+.pickplayer { border-color: var(--accent, #c9a227); }
+
+/* rows keep their height (the area scrolls) instead of squashing the land row out of view */
+.playerarea > *, .oppbox > * { flex-shrink: 0; }

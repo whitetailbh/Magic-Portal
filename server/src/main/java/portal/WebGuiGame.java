@@ -83,6 +83,7 @@ public class WebGuiGame extends AbstractGuiGame {
             for (int attempt = 0; attempt < 3; attempt++) {
                 try {
                     send(Map.of("type", "state", "state", StateSerializer.serialize(this)));
+                    session.checkEliminated();
                     return;
                 } catch (ConcurrentModificationException | NullPointerException e) {
                     // the game thread changed something mid-read; try again

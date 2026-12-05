@@ -237,7 +237,25 @@ async function loadSetup() {
     decks.forEach(d => g2.append(el("option", { value: "deck:" + d.name, selected: "deck:" + d.name === keepO }, d.name)));
     so.append(g2);
   };
-  sf.onchange = fill; await fill();
+  // Commander: 2-4 players, one deck choice per AI opponent
+  const syncPlayers = () => {
+    const cmdr = sf.value === "Commander";
+    $("#playersLbl").classList.toggle("hidden", !cmdr);
+    const n = cmdr ? Number($("#selPlayers").value) : 2;
+    $("#oppLbl").textContent = n > 2 ? "Opponent 1 deck" : "Opponent deck";
+    const box = $("#extraOpps");
+    const keep = [...box.querySelectorAll("select")].map(x => x.value);
+    box.innerHTML = "";
+    for (let i = 2; i < n; i++) {
+      const sel = el("select", { class: "extraOpp" });
+      sel.innerHTML = so.innerHTML;
+      sel.value = keep[i - 2] || so.value;
+      box.append(el("label", {}, `Opponent ${i} deck `, sel));
+    }
+  };
+  sf.onchange = async () => { await fill(); syncPlayers(); };
+  $("#selPlayers").onchange = syncPlayers;
+  await fill(); syncPlayers();
 }
 $("#learnToggle").addEventListener("change", e => api("/api/settings", { method: "POST", body: JSON.stringify({ learning: e.target.checked }) }));
 $("#startBtn").addEventListener("click", async () => {
@@ -245,8 +263,9 @@ $("#startBtn").addEventListener("click", async () => {
   msg.className = "msg"; msg.textContent = "Starting…";
   try {
     const r = await api("/api/game/start", { method: "POST", body: JSON.stringify({
-      format: $("#selFormat").value, deck: $("#selDeck").value, opponent: $("#selOpp").value, difficulty: $("#selDiff").value }) });
-    msg.textContent = `Opponent is playing: ${r.opponentDeck} (${r.difficulty})` +
+      format: $("#selFormat").value, deck: $("#selDeck").value, opponent: $("#selOpp").value, difficulty: $("#selDiff").value,
+      opponents: [$("#selOpp").value, ...[...document.querySelectorAll("#extraOpps select")].map(x => x.value)] }) });
+    msg.textContent = `${r.opponentDeck.includes(" + ") ? "Opponents are playing" : "Opponent is playing"}: ${r.opponentDeck} (${r.difficulty})` +
       (r.aiGamesWithDeck ? ` — the AI has ${r.aiGamesWithDeck} game(s) of experience with it (tuning v${r.tuningVersion}).` : "");
     $("#table").classList.remove("hidden");
     $("#setup").classList.add("hidden");
@@ -295,7 +314,7 @@ document.addEventListener("keydown", e => {
 function gameOver(result) {
   $("#gameOverBanner")?.remove();
   const b = el("div", { class: "banner", id: "gameOverBanner" },
-    el("b", {}, `Game over — ${result.winner ? result.winner + " won" : "draw"} after ${result.turns} turns.`),
+    el("b", {}, `Game over — ${result.winner ? (result.winner.startsWith("Opponents (") ? "you were knocked out" : result.winner + " won") : "draw"} after ${result.turns} turns.`),
     el("button", { class: "primary", onclick: () => { showTab("history"); openGame(result.id); } }, "Review this game"),
     el("button", { onclick: () => { $("#table").classList.add("hidden"); $("#setup").classList.remove("hidden"); b.remove(); } }, "New game"));
   $("#tab-play").prepend(b);
@@ -314,6 +333,7 @@ function cardEl(c, st, opts = {}) {
   if (p.chosen.includes(c.id)) cls.push("chosen");
   if (c.attacking) cls.push("attacking");
   if (c.blocking) cls.push("blocking");
+  const fight = c.attacking && st.players && st.players.length > 2 ? (st.combat || []).find(f => f.attackerId === c.id) : null;
   const d = el("div", { class: cls.join(" "), title: c.name, onclick: () => send({ type: "card", id: c.id }), onmouseenter: () => preview(c) },
     el("div", { class: "cn" }, c.name),
     el("div", { class: "cc" }, c.manaCost || ""),
@@ -323,6 +343,7 @@ function cardEl(c, st, opts = {}) {
     c.counters ? el("div", { class: "ctr" }, Object.entries(c.counters).map(([k, v]) => `${v}×${k}`).join(" ")) : null);
   applyImage(d, c);
   addLongPress(d, c);
+  if (fight && fight.defender) d.append(el("div", { class: "atktag" }, "→ " + fight.defender.replace(/\s*\((easy|medium|hard|expert)\)$/, "")));
   return d;
 }
 
@@ -413,13 +434,28 @@ function playerArea(pl, st) {
 function render(st) {
   if (!st.players) return;
   const me = st.players.find(p => p.isMe) || st.players[0];
-  const opp = st.players.find(p => p !== me);
-  for (const [box, pl] of [[$("#oppArea"), opp], [$("#meArea"), me]]) {
-    box.innerHTML = "";
-    if (!pl) continue;
-    const { area, targetable } = playerArea(pl, st);
-    box.classList.toggle("targetable", targetable);
-    box.append(area);
+  const opps = st.players.filter(p => p !== me);
+  const multi = opps.length > 1;
+  const oa = $("#oppArea");
+  oa.classList.toggle("multi", multi);
+  if (!multi) {
+    for (const [box, pl] of [[oa, opps[0]], [$("#meArea"), me]]) {
+      box.innerHTML = "";
+      if (!pl) continue;
+      const { area, targetable } = playerArea(pl, st);
+      box.classList.toggle("targetable", targetable);
+      box.append(area);
+    }
+  } else {
+    // multiplayer: one box per opponent, side by side (stacked on a phone)
+    oa.innerHTML = ""; oa.classList.remove("targetable");
+    for (const pl of opps) {
+      const { area, targetable } = playerArea(pl, st);
+      oa.append(el("div", { class: "oppbox" + (targetable ? " targetable" : "") + (pl.lost ? " lost" : "") }, pl.lost ? el("div", { class: "lostbadge" }, "Out of the game") : null, area));
+    }
+    const mb = $("#meArea"); mb.innerHTML = "";
+    const { area, targetable } = playerArea(me, st);
+    mb.classList.toggle("targetable", targetable); mb.append(area);
   }
   const off = st.prompt.offscreen || [];
   $("#tray").classList.toggle("hidden", !off.length);
@@ -451,7 +487,13 @@ function render(st) {
     class: "stackitem" + (st.prompt.playerTargets.includes(si.id) ? " targetable" : ""),
     onclick: () => send({ type: "stack", id: si.id }), onmouseenter: () => si.card && preview(si.card) }, si.text)));
 
-  $("#promptText").textContent = st.prompt.text || "";
+  $("#promptText").textContent = (st.prompt.text || "").replace(/\(Click on the portrait\.\)/i, "(Tap a player below.)") +
+    (st.players.length > 2 && /attack/i.test(st.prompt.text || "") && /declare|select/i.test(st.prompt.text || "") ? "\n(Tap an opponent's life total to choose whom your next attackers go after.)" : "");
+  // when the engine wants a player picked (who starts, target player...), offer one button per player:
+  // Forge's own text says "click on the portrait", which this layout doesn't have
+  const pc = $("#promptPlayers"); pc.innerHTML = "";
+  st.players.filter(pl => st.prompt.playerTargets.includes(pl.id)).forEach(pl =>
+    pc.append(el("button", { class: "pickplayer", onclick: () => send({ type: "player", id: pl.id }) }, pl.isMe ? "You" : pl.name)));
   const ok = $("#btnOk"), cancel = $("#btnCancel");
   ok.textContent = st.prompt.ok.label || "OK"; ok.disabled = !st.prompt.ok.enabled;
   cancel.textContent = st.prompt.cancel.label || "Cancel"; cancel.disabled = !st.prompt.cancel.enabled;
