@@ -26,6 +26,9 @@ project adds a web front end, deck management, game recording and an AI coach on
 
 ## Setup (your computer)
 
+> **On Windows?** Use the Windows installer instead. It sets everything up as an always-on home server.
+> See **[WINDOWS.md](WINDOWS.md)**. The steps below are for Linux and macOS.
+
 You need git, a Java 21+ JDK and Maven 3.9+.
 
 ```bash
@@ -81,6 +84,7 @@ Forge may warn "AI can't play these cards well" when a deck has cards its AI has
 To play without your home computer, run the portal on a small cloud server, about €4–5 a month at Hetzner or free on Oracle Cloud.
 `deploy/install.sh` sets up everything on a fresh Ubuntu server: Java, the Forge build, a service that starts on boot, a password, and HTTPS.
 **See [DEPLOY.md](DEPLOY.md) for step-by-step instructions.**
+To use a spare Windows PC at home instead, see [WINDOWS.md](WINDOWS.md).
 
 ## Playing on your iPhone
 
@@ -90,7 +94,7 @@ The server runs on your computer and the phone uses Safari, so there's nothing t
    ```bash
    PORTAL_PASSWORD='pick-something' ./run.sh
    ```
-   (Windows PowerShell: `$env:PORTAL_PASSWORD='pick-something'; ./run.sh` from Git Bash or WSL.)
+   On Windows, the [Windows installer](WINDOWS.md) asks for the password instead.
 2. **Find the address.** On startup the server prints lines like
    `on your phone (same Wi-Fi / Tailscale): http://192.168.1.23:7070`.
 3. **Open it on the phone** (same Wi-Fi as the computer) in Safari and log in. You stay logged in for a year.
@@ -102,7 +106,7 @@ Then use the `100.x.y.z` address the server prints, from anywhere. That's the si
 Cloudflare Tunnel also works if you want a public web address, but only do that with `PORTAL_PASSWORD` set.
 Don't port-forward 7070 on your router.
 
-**If it won't load:** your computer's firewall may be blocking port 7070. On macOS, allow incoming connections for Java when asked. On Windows, allow Java on private networks.
+**If it won't load:** your computer's firewall may be blocking port 7070. On macOS, allow incoming connections for Java when asked. On Windows, the installer adds the firewall rule. Also make sure your home network is set to *Private*.
 
 **Playing on the phone:**
 - Tap a card to play or select it, the same as clicking.
