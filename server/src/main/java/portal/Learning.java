@@ -119,10 +119,23 @@ public final class Learning {
     public void seed(File seedDir) {
         File[] keys = seedDir.listFiles(File::isDirectory);
         if (keys == null) return;
-        int n = 0;
+        int n = 0, upgraded = 0;
         for (File k : keys) {
             File target = new File(dir, k.getName());
-            if (new File(target, "brain.json").exists()) continue;
+            File existing = new File(target, "brain.json");
+            if (existing.exists()) {
+                // already installed: add sideboard plans learned in later training, without touching your own games
+                try {
+                    JsonNode seedBrain = JSON.readTree(new File(k, "brain.json"));
+                    ObjectNode mine = (ObjectNode) JSON.readTree(existing);
+                    if (seedBrain.has("sideboard") && !mine.has("sideboard")) {
+                        mine.set("sideboard", seedBrain.get("sideboard"));
+                        JSON.writeValue(existing, mine);
+                        upgraded++;
+                    }
+                } catch (Exception ignored) { }
+                continue;
+            }
             target.mkdirs();
             File[] files = k.listFiles();
             if (files != null) for (File f : files) {
@@ -131,6 +144,7 @@ public final class Learning {
             n++;
         }
         if (n > 0) System.out.println("Installed pre-trained AI knowledge for " + n + " decks");
+        if (upgraded > 0) System.out.println("Added learned sideboard plans to " + upgraded + " decks");
     }
 
     /** Copies Forge's stock profiles into our own profile folder (where tuned ones are added) and loads them. */
