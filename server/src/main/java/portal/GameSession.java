@@ -322,7 +322,7 @@ public class GameSession {
                     // knocked out: every AI still in the game counts as having beaten you
                     boolean aiWon = aiDecks.size() == 1 ? !"You".equals(w)
                             : knockedOut ? !aiLost(aiNames.get(i)) : aiNames.get(i).equals(w);
-                    learning.afterGame(aiDecks.get(i), myDeck, aiWon, id, difficulty.name(), assignments.get(i).version(), new File(gamesDir, id + ".json"));
+                    learning.afterGame(aiDecks.get(i), myDeck, aiWon, id, difficulty.name(), assignments.get(i).version(), new File(gamesDir, id + ".json"), aiNames.get(i));
                 }
             }
         } catch (Exception e) {

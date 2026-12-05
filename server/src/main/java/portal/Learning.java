@@ -78,6 +78,9 @@ public final class Learning {
         Thread t = new Thread(r, "learning"); t.setDaemon(true); return t;
     });
     private volatile boolean enabled = true;
+    /** "builtin" (free, runs locally) or "claude" (uses the Anthropic API). */
+    private volatile String engine = "builtin";
+    private final File settingsFile;
     private final Map<String, String> status = Collections.synchronizedMap(new HashMap<>());
 
     public Learning(File dataDir, File forgeGuiDir) {
@@ -85,14 +88,28 @@ public final class Learning {
         this.profilesDir = new File(dataDir, "ai-profiles");
         this.forgeAiDir = new File(forgeGuiDir, "res/ai");
         dir.mkdirs();
-        File settings = new File(dataDir, "settings.json");
-        try { if (settings.exists()) enabled = JSON.readTree(settings).path("learning").asBoolean(true); } catch (Exception ignored) { }
+        settingsFile = new File(dataDir, "settings.json");
+        try {
+            if (settingsFile.exists()) {
+                JsonNode st = JSON.readTree(settingsFile);
+                enabled = st.path("learning").asBoolean(true);
+                engine = "claude".equals(st.path("engine").asText()) ? "claude" : "builtin";
+            }
+        } catch (Exception ignored) { }
     }
 
     public boolean isEnabled() { return enabled; }
-    public void setEnabled(boolean on, File dataDir) {
-        enabled = on;
-        try { JSON.writeValue(new File(dataDir, "settings.json"), Map.of("learning", on)); } catch (Exception ignored) { }
+    public void setEnabled(boolean on, File dataDir) { enabled = on; saveSettings(); }
+    public String engine() { return engine; }
+    public void setEngine(String e) { engine = "claude".equals(e) ? "claude" : "builtin"; saveSettings(); }
+    /** True when an Anthropic API key is configured, so the Claude engine can be offered. */
+    public static boolean hasApiKey() {
+        String k = System.getenv("ANTHROPIC_API_KEY");
+        return k != null && !k.isBlank();
+    }
+    public boolean useClaude() { return "claude".equals(engine) && hasApiKey(); }
+    private void saveSettings() {
+        try { JSON.writeValue(settingsFile, Map.of("learning", enabled, "engine", engine)); } catch (Exception ignored) { }
     }
 
     /** Copies Forge's stock profiles into our own profile folder (where tuned ones are added) and loads them. */
@@ -191,11 +208,16 @@ public final class Learning {
 
     /** Records a finished game for a deck the AI piloted, then (if enabled) lets Claude update the playbook and tuning. */
     public void afterGame(Deck aiDeck, Deck opponentDeck, boolean aiWon, String gameId, String difficulty, int tuningVersion, File gameRecord) {
+        afterGame(aiDeck, opponentDeck, aiWon, gameId, difficulty, tuningVersion, gameRecord, null);
+    }
+
+    public void afterGame(Deck aiDeck, Deck opponentDeck, boolean aiWon, String gameId, String difficulty, int tuningVersion, File gameRecord, String aiName) {
         synchronized (this) {
             ObjectNode b = load(aiDeck);
             ObjectNode g = b.withArray("games").addObject();
             g.put("id", gameId); g.put("date", Instant.now().toString()); g.put("won", aiWon);
             g.put("difficulty", difficulty); g.put("opponentDeck", opponentDeck.getName()); g.put("tuningVersion", tuningVersion);
+            if (aiName != null) g.put("aiName", aiName);
             save(b);
         }
         if (enabled) worker.execute(() -> study(aiDeck, gameRecord));
@@ -207,6 +229,7 @@ public final class Learning {
     public String status(Deck d) { return status.get(key(d)); }
 
     private void study(Deck d, File gameRecord) {
+        if (!useClaude()) { studyLocal(d, gameRecord); return; }
         String key = key(d);
         status.put(key, "studying");
         try {
@@ -244,6 +267,36 @@ public final class Learning {
         } catch (Exception e) {
             System.err.println("Deck study failed: " + e);
             status.put(key, "error: " + ClaudeClient.friendlyError(e));
+        }
+    }
+
+    /** The free, built-in engine: see {@link LocalLearner}. */
+    private void studyLocal(Deck d, File gameRecord) {
+        String key = key(d);
+        status.put(key, "studying");
+        try {
+            ObjectNode out;
+            synchronized (this) {
+                ObjectNode b = load(d);
+                String rollback = maybeRollBack(b);
+                LocalLearner.Profile p = LocalLearner.analyse(d);
+                if (gameRecord != null && gameRecord.exists()) LocalLearner.absorbGame(b, JSON.readTree(gameRecord), p);
+                Map<Integer, int[]> rec = new HashMap<>();
+                for (JsonNode g : b.withArray("games")) {
+                    int[] r = rec.computeIfAbsent(g.path("tuningVersion").asInt(0), k -> new int[2]);
+                    r[0]++; if (g.path("won").asBoolean()) r[1]++;
+                }
+                int cur = b.path("current").asInt(0);
+                Map<String, String> curOverrides = new LinkedHashMap<>();
+                version(b, cur).path("overrides").fields().forEachRemaining(f -> curOverrides.put(f.getKey(), f.getValue().asText()));
+                out = LocalLearner.decide(b, p, rollback, KNOB_BY_NAME, rec, cur, curOverrides, new Random());
+                save(b);
+            }
+            apply(d, out);
+            status.put(key, "updated " + Instant.now());
+        } catch (Exception e) {
+            e.printStackTrace();
+            status.put(key, "error: " + e.getMessage());
         }
     }
 
@@ -421,6 +474,7 @@ public final class Learning {
         m.put("playbook", playbook(d));
         m.put("status", status(d));
         m.put("learningEnabled", enabled);
+        m.put("engine", useClaude() ? "claude" : "builtin");
         return m;
     }
 }

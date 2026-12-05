@@ -174,7 +174,7 @@ while (-not $cfg['PORTAL_PASSWORD']) {
 if ($ApiKey) { $cfg['ANTHROPIC_API_KEY'] = $ApiKey }
 elseif (-not $cfg.Contains('ANTHROPIC_API_KEY')) {
   Write-Host ""
-  Write-Host "Optional: an Anthropic API key turns on the coach and AI deck learning (console.anthropic.com > API keys)."
+  Write-Host "Optional: the coach and AI learning are free and built in. An Anthropic API key adds the deeper Claude engine (console.anthropic.com > API keys)."
   $k = ReadSecret "Paste it here, or just press Enter to skip"
   $cfg['ANTHROPIC_API_KEY'] = $k
 }
@@ -258,7 +258,7 @@ Write-Host "    On this PC:            http://localhost:$Port"
 foreach ($ip in $lan) { Write-Host "    iPhone on home Wi-Fi:  http://${ip}:$Port" }
 if ($tsip) { Write-Host "    iPhone anywhere:       http://${tsip}:$Port   (Tailscale app on the iPhone, same account)" }
 elseif (Test-Path $ts) { Write-Host "    iPhone anywhere:       sign in to Tailscale (system tray icon), then run this script again to see the address" }
-Write-Host "    Coach / AI learning:   $(if ($cfg['ANTHROPIC_API_KEY']) { 'on' } else { 'off (run again with -ApiKey to add one)' })"
+Write-Host "    Coach / AI learning:   built in (free)$(if ($cfg['ANTHROPIC_API_KEY']) { '; Claude engine available' } else { '' })"
 Write-Host ""
 Write-Host "  In Safari on the iPhone: log in, then Share > Add to Home Screen."
 Write-Host "  Logs: $Base\logs    Settings: $Settings    Your data: $App\data"

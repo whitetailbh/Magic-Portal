@@ -84,7 +84,13 @@
           </select>
         </label>
       </div>
-      <label class="check"><input type="checkbox" id="learnToggle"> AI learns from each game (Claude updates the deck's playbook and AI tuning after every game)</label>
+      <label class="check"><input type="checkbox" id="learnToggle"> AI learns from each game (updates each deck's playbook and AI settings after every game)</label>
+      <label class="check">Coach &amp; learning engine:
+        <select id="selEngine">
+          <option value="builtin">Built-in (free)</option>
+          <option value="claude">Claude (API key, paid)</option>
+        </select>
+      </label>
       <button id="startBtn" class="primary">Start game</button>
       <div id="startMsg" class="msg"></div>
     </div>

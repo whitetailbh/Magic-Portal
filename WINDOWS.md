@@ -30,8 +30,8 @@ The portal uses about 0.6–1 GB of memory while you play. The AI thinks on one 
    - Downloads its own copy of Java 21 and Maven, plus the Forge source code. All of it goes in `C:\MTGPortal`; nothing else is installed system-wide.
    - Builds Forge and the portal. On a mini PC this takes about **15–30 minutes** the first time. Updates later take under a minute.
    - Asks you to **choose a password** for the portal.
-   - Asks for an **Anthropic API key** (optional). It turns on the coach and AI deck learning.
-     Create one at [console.anthropic.com](https://console.anthropic.com), or just press Enter to skip.
+   - Asks for an **Anthropic API key** (optional). The coach and AI deck learning are free and built in without it;
+     a key adds the deeper Claude engine. Press Enter to skip, or create one at [console.anthropic.com](https://console.anthropic.com).
    - Creates a scheduled task, **MTG Portal**, that starts the portal whenever Windows starts. Nobody needs to be logged in.
    - Opens port 7070 in Windows Firewall, for your **home network and Tailscale only**.
    - Turns off **sleep while plugged in**, so the portal stays reachable. Add `-KeepSleep` to the command to skip this.

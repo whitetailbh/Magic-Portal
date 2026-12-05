@@ -60,7 +60,7 @@ sudo mtg-portal/deploy/install.sh
 
 It asks for two things:
 - **A password for the portal.** Pick a real one, because the portal is on the internet.
-- **An Anthropic API key (optional).** This turns on the post-game coach and AI deck learning.
+- **An Anthropic API key (optional).** The coach and AI deck learning are free and built in; a key adds the deeper Claude engine.
   - Create one at [console.anthropic.com](https://console.anthropic.com) → API Keys.
   - Press Enter to skip. You can add it later by running the installer again.
 
@@ -109,7 +109,7 @@ Where things live:
   - On a 1 GB server it may simply be out of memory. Use 2 GB or more.
 - **Slow AI on Hard/Expert.** Those levels simulate many lines of play and use all the CPU they get. A 4-core server makes them noticeably quicker.
 - **Costs.** The server is a flat monthly price, or free on Oracle.
-  - Coach reviews and AI deck learning are billed by Anthropic per use.
+  - Only if you choose the Claude engine (or click "Deeper review with Claude"): those requests are billed by Anthropic per use. The built-in engine is free.
   - Leave "AI learns from each game" off on the Play tab if you don't want a call after every game.
 
 ## How it's set up (for the curious)

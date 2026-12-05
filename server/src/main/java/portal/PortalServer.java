@@ -185,6 +185,18 @@ public final class PortalServer {
             boolean regenerate = "true".equals(ctx.queryParam("regenerate"));
             ctx.future(() -> java.util.concurrent.CompletableFuture.supplyAsync(() -> {
                 try {
+                    // built-in coach unless Claude is chosen (in settings, or for this one review) and a key is set
+                    String eng = ctx.queryParam("engine");
+                    boolean claude = Learning.hasApiKey() && ("claude".equals(eng) || (eng == null && learning.useClaude()));
+                    if (!claude) {
+                        File rec = new File(gamesDir, Decks.safe(id) + ".json");
+                        if (!rec.exists()) throw new IllegalArgumentException("No such game: " + id);
+                        File out = Coach.reviewFile(gamesDir, id);
+                        if (out.exists() && !regenerate) return Map.of("review", Files.readString(out.toPath()));
+                        String md = new LocalCoach(gamesDir).review(JSON.readTree(rec));
+                        Files.writeString(out.toPath(), md);
+                        return Map.of("review", md);
+                    }
                     return Map.of("review", coach.review(gamesDir, id, regenerate, playerPlaybook(id)));
                 } catch (Exception e) {
                     return Map.of("error", ClaudeClient.friendlyError(e));
@@ -239,11 +251,12 @@ public final class PortalServer {
             learning.studyAsync(d);
             ctx.json(Map.of("started", true));
         });
-        app.get("/api/settings", ctx -> ctx.json(Map.of("learning", learning.isEnabled())));
+        app.get("/api/settings", ctx -> ctx.json(settingsJson()));
         app.post("/api/settings", ctx -> {
             JsonNode body = JSON.readTree(ctx.body());
             if (body.has("learning")) learning.setEnabled(body.get("learning").asBoolean(), dataDir);
-            ctx.json(Map.of("learning", learning.isEnabled()));
+            if (body.has("engine")) learning.setEngine(body.get("engine").asText());
+            ctx.json(settingsJson());
         });
 
         app.post("/api/game/start", ctx -> {
@@ -322,6 +335,10 @@ public final class PortalServer {
         if (spec == null || spec.isEmpty()) return null;
         if (spec.startsWith("meta:")) { var m = meta.find(format, spec.substring(5)); return m == null ? null : m.deck(); }
         return decks.load(spec.startsWith("deck:") ? spec.substring(5) : spec);
+    }
+
+    private Map<String, Object> settingsJson() {
+        return Map.of("learning", learning.isEnabled(), "engine", learning.engine(), "hasApiKey", Learning.hasApiKey());
     }
 
     /** The playbook for the deck the human used in a game, if the AI has ever studied that deck. */

@@ -17,9 +17,9 @@ project adds a web front end, deck management, game recording and an AI coach on
 | Opponent deck: one of your decks, a deck Forge builds for the format, or a **recent tournament deck** | ✅ |
 | Tournament decks: top finishers of the latest MTGO Challenges/events (Standard, Pioneer, Modern, Pauper, Legacy, Vintage) from Forge's deck archive, re-checked daily; browse, save, or let the AI pick a random top-8 list | ✅ |
 | Card images: downloaded once from Scryfall by the server and cached in `data/images` | ✅ |
-| AI learns each deck: after every game Claude updates the deck's playbook and tunes its Forge AI profile; tunings are versioned with their own records and a clearly worse one is rolled back | ✅ needs Anthropic credentials |
+| AI learns each deck: detects the archetype, starts from matching AI settings, then experiments and keeps what wins; learns key cards and the opposing cards that hurt it; writes a playbook. Free and built in (optional Claude engine) | ✅ |
 | Game records: rules log, a board snapshot every turn, every decision you made | ✅ |
-| Post-game coach (Claude reviews your last game) | ✅ needs Anthropic credentials (see below) |
+| Post-game coach: free built-in review (land drops, mana use, missed attacks, screw/flood, damage sources, deck notes, card performance); optional deeper Claude review | ✅ |
 | **Commander** games: 40 life, command zone with commander tax, commander damage (21 to lose), 100-card singleton decks; opponents can be any of Forge's ~180 official Commander precons, a Forge-generated Commander deck, or one of your decks | ✅ |
 | **Multiplayer Commander** (3 or 4 players): you against 2 or 3 AI opponents, each with its own deck (mix precons, generated decks and your own). Free-for-all: tap an opponent's life total to choose whom your attackers go after. If you're knocked out, the game ends as a loss; your record shows it as "Commander (4-player)" | ✅ |
 | Win/loss record per deck: on every deck row, plus a breakdown by difficulty, opponent deck and format, and your last games | ✅ |
@@ -40,7 +40,11 @@ You need git, a Java 21+ JDK and Maven 3.9+.
 
 Then open http://localhost:7070.
 
-**Coach credentials:** run `ant auth login` (Anthropic's CLI, browser sign-in), or set `ANTHROPIC_API_KEY` before
+**Coach and learning engine:** both run **free and built in** by default; no API key needed. The setup screen's
+"Coach & learning engine" lets you switch to **Claude** for deeper, written-out reviews and playbooks; with a key set,
+each game review also offers a one-off "Deeper review with Claude" button.
+
+**Claude credentials (optional):** run `ant auth login` (Anthropic's CLI, browser sign-in), or set `ANTHROPIC_API_KEY` before
 `./run.sh`. The coach uses the `claude-opus-5-5` model at high effort. Each review is saved, so you only pay once per
 game unless you click "Regenerate".
 
@@ -55,18 +59,25 @@ Untick "Card images" for text-only cards.
 ## How the AI learns
 
 For every deck the AI pilots, `data/learning/<deck>/` holds its results, a playbook and a tuning history. After each
-game (if "AI learns from each game" is ticked), Claude reads the game record and:
+game (if "AI learns from each game" is ticked) it updates them. Changes apply from the next game, on top of the
+difficulty's stock profile (not on Easy).
 
-1. updates the deck's **playbook** (game plan, mulligans, key cards and sequencing, matchup notes), which you can read
-   under "AI knowledge" and which the coach uses when you play that deck yourself;
-2. picks values for about 30 whitelisted **Forge AI profile settings** (attack into trades, hold combat tricks,
-   what and when to counter, which named threats to always counter, burn chaining, mulligan threshold…). They are
-   applied on top of the difficulty's stock profile from the next game on (not on Easy).
+**Built-in engine (default, free).**
+1. Reads the deck list and works out its **archetype** (aggro, burn, control, ramp or midrange) from the cards' types,
+   mana values and rules text.
+2. Starts the AI on **preset Forge AI settings** for that archetype. Examples: aggro attacks into trades and chains
+   burn; control counters spells of mana value 2 and up, holds flash creatures and plays defensively.
+3. **Experiments.** Once a settings version has 4 games, it takes the best version so far, nudges one or two settings
+   and tries that. A version that does 15+ points worse than an earlier one is rolled back.
+4. Learns from the game logs which of its own cards it wins with, and which **opposing cards hurt it most**. Decks with
+   counterspells are told to always counter those.
+5. Writes a **playbook**: game plan, mulligans, key cards, matchup record.
 
-Each tuning is a numbered version with its own win/loss record. If the current version has done 15+ points worse
-than an earlier one over at least 4 games each, it is rolled back before Claude proposes the next change. You can also
-click "Study this deck" to have Claude set a deck up before its first game. Each study is one Claude request
-(medium effort).
+**Claude engine (optional, needs an API key).** Claude reads the full game record, writes a prose playbook and picks
+the settings itself. Each study is one Claude request (medium effort).
+
+Each tuning is a numbered version with its own win/loss record, shown under "AI knowledge" with the reason for the
+change. "Study this deck" sets a deck up before its first game.
 
 Forge may warn "AI can't play these cards well" when a deck has cards its AI has no logic for; the game still runs.
 
@@ -129,7 +140,10 @@ mtg-portal/
     StateSerializer.java  GameView -> JSON, hiding cards you are not allowed to see
     GameSession.java      match setup, AI difficulty, browser actions, game recording
     Decks.java            .dck storage, list parsing, URL import, legality
-    Coach.java            post-game review with Claude
+    Coach.java            post-game review with Claude (optional)
+    LocalCoach.java       built-in post-game review (free)
+    LocalLearner.java     built-in deck learning: archetype, presets, experiments, playbook
+    CardInfo.java         card roles (land, creature, removal, counter, burn, ramp...) from Forge's card data
     Learning.java         per-deck playbooks and AI profile tuning
     MetaDecks.java        recent tournament decks from Forge's archive
     ImageCache.java       Scryfall image download + cache

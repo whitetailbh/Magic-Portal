@@ -1,4 +1,5 @@
 "use strict";
+let portalSettings = { engine: "builtin", hasApiKey: false }; // from /api/settings
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const el = (tag, attrs = {}, ...kids) => {
@@ -214,6 +215,11 @@ async function loadSetup() {
   const [formats, decks, settings] = await Promise.all([api("/api/formats"), api("/api/decks"), api("/api/settings")]);
   decksCache = decks;
   $("#learnToggle").checked = settings.learning;
+  portalSettings = settings;
+  const se = $("#selEngine");
+  se.value = settings.engine;
+  se.querySelector('option[value="claude"]').disabled = !settings.hasApiKey;
+  if (!settings.hasApiKey) { se.value = "builtin"; se.title = "Add an Anthropic API key in the installer to enable the Claude engine."; }
   const sf = $("#selFormat"), sd = $("#selDeck"), so = $("#selOpp");
   const keepF = sf.value || "Modern";
   sf.innerHTML = ""; formats.forEach(f => sf.append(el("option", { value: f, selected: f === keepF }, f)));
@@ -257,6 +263,7 @@ async function loadSetup() {
   $("#selPlayers").onchange = syncPlayers;
   await fill(); syncPlayers();
 }
+$("#selEngine").addEventListener("change", async e => { portalSettings = await api("/api/settings", { method: "POST", body: JSON.stringify({ engine: e.target.value }) }); });
 $("#learnToggle").addEventListener("change", e => api("/api/settings", { method: "POST", body: JSON.stringify({ learning: e.target.checked }) }));
 $("#startBtn").addEventListener("click", async () => {
   const msg = $("#startMsg");
@@ -684,21 +691,29 @@ function coachBox(id) {
   const box = el("div", { class: "coach" });
   const body = el("div", { class: "coachbody" });
   const btn = el("button", { class: "primary" }, "Coach me on this game");
-  const run = async (regenerate) => {
-    btn.disabled = true;
-    body.innerHTML = ""; body.append(el("p", { class: "muted" }, "The coach is reviewing your game… this can take a minute or two."));
+  // when the built-in coach is the default but an API key is set, offer a one-off deeper Claude review
+  const deep = el("button", { class: "hidden" }, "Deeper review with Claude (uses API)");
+  if (portalSettings.hasApiKey && portalSettings.engine !== "claude") deep.classList.remove("hidden");
+  const run = async (regenerate, engine) => {
+    btn.disabled = deep.disabled = true;
+    body.innerHTML = ""; body.append(el("p", { class: "muted" }, engine === "claude" || portalSettings.engine === "claude" && portalSettings.hasApiKey
+      ? "Claude is reviewing your game… this can take a minute or two." : "Reviewing your game…"));
     try {
-      const r = await api(`/api/games/${encodeURIComponent(id)}/coach${regenerate ? "?regenerate=true" : ""}`, { method: "POST" });
+      const qs = new URLSearchParams();
+      if (regenerate) qs.set("regenerate", "true");
+      if (engine) qs.set("engine", engine);
+      const r = await api(`/api/games/${encodeURIComponent(id)}/coach${qs.toString() ? "?" + qs : ""}`, { method: "POST" });
       show(r.review);
     } catch (e) { body.innerHTML = ""; body.append(el("p", { class: "msg err" }, e.message)); }
-    btn.disabled = false;
+    btn.disabled = deep.disabled = false;
   };
   const show = md => {
     body.innerHTML = markdown(md);
     btn.textContent = "Regenerate review"; btn.onclick = () => run(true);
   };
   btn.onclick = () => run(false);
-  box.append(el("div", { class: "mbtns", style: "justify-content:flex-start" }, btn), body);
+  deep.onclick = () => run(true, "claude");
+  box.append(el("div", { class: "mbtns", style: "justify-content:flex-start" }, btn, deep), body);
   api(`/api/games/${encodeURIComponent(id)}/coach`).then(r => show(r.review)).catch(() => {});
   return box;
 }

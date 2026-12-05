@@ -108,7 +108,7 @@ fi
 APIKEY="${ANTHROPIC_API_KEY:-$(getval ANTHROPIC_API_KEY)}"
 if [ -z "$APIKEY" ] && [ -t 0 ]; then
   echo
-  echo "Optional: an Anthropic API key turns on the coach and AI deck learning (console.anthropic.com > API keys)."
+  echo "Optional: the coach and AI learning are free and built in. An Anthropic API key adds the deeper Claude engine (console.anthropic.com > API keys)."
   read -rsp "Paste it here, or just press Enter to skip: " APIKEY; echo
 fi
 
