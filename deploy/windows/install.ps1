@@ -44,8 +44,19 @@ function Run($exe, $argList) {   # run a program and stop if it fails
   if ($LASTEXITCODE -ne 0) { Fail "$exe $($argList -join ' ') failed (exit code $LASTEXITCODE)" }
 }
 
-net session *> $null
-if ($LASTEXITCODE -ne 0) { Fail "please run this from an administrator PowerShell (right-click PowerShell > Run as administrator)" }
+# Needs administrator rights (scheduled task, firewall). If this window doesn't have them, ask Windows for them
+# (a "Do you want to allow…" prompt) and continue in a new administrator window.
+if (-not ((whoami /groups) -match 'S-1-16-12288')) {
+  Write-Host "This needs administrator rights - Windows will ask you to allow it. The install continues in a new window." -ForegroundColor Yellow
+  $argStr = "-NoProfile -NoExit -ExecutionPolicy Bypass -File `"$PSCommandPath`""
+  foreach ($kv in $PSBoundParameters.GetEnumerator()) {
+    if ($kv.Value -is [switch]) { if ($kv.Value) { $argStr += " -$($kv.Key)" } }
+    else { $argStr += " -$($kv.Key) `"$($kv.Value)`"" }
+  }
+  try { Start-Process powershell.exe -Verb RunAs -ArgumentList $argStr }
+  catch { Fail "administrator rights weren't granted. Open PowerShell with right-click > Run as administrator and try again." }
+  exit
+}
 
 $Src      = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $Base     = 'C:\MTGPortal'

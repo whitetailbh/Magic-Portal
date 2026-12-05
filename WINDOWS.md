@@ -21,11 +21,10 @@ The portal uses about 0.6–1 GB of memory while you play. The AI thinks on one 
 
 ## 2. Run the installer
 
-1. Click Start, type **PowerShell**, right-click **Windows PowerShell** and choose **Run as administrator**.
-2. Run these two lines, adjusting the path if you extracted somewhere else:
+1. Click Start, type **PowerShell**, right-click **Windows PowerShell** and choose **Run as administrator**. The tab should say "Administrator: Windows PowerShell". If you forget, the installer asks Windows for permission itself.
+2. Paste this as **one line**, adjusting the path if you extracted somewhere else:
    ```powershell
-   cd $HOME\Downloads\mtg-portal
-   powershell -ExecutionPolicy Bypass -File .\deploy\windows\install.ps1
+   cd $HOME\Downloads\mtg-portal; powershell -ExecutionPolicy Bypass -File .\deploy\windows\install.ps1
    ```
 3. The installer:
    - Downloads its own copy of Java 21 and Maven, plus the Forge source code. All of it goes in `C:\MTGPortal`; nothing else is installed system-wide.

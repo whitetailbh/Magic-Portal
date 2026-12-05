@@ -5,8 +5,7 @@
   unless you add -DeleteEverything. The sleep setting and Tailscale are not changed back.
 #>
 param([switch]$DeleteEverything)
-net session *> $null
-if ($LASTEXITCODE -ne 0) { Write-Host "Please run this from an administrator PowerShell." -ForegroundColor Red; exit 1 }
+if (-not ((whoami /groups) -match 'S-1-16-12288')) { Write-Host "Please run this from an administrator PowerShell (right-click > Run as administrator)." -ForegroundColor Red; exit 1 }
 
 Stop-ScheduledTask -TaskName 'MTG Portal' -ErrorAction SilentlyContinue
 Unregister-ScheduledTask -TaskName 'MTG Portal' -Confirm:$false -ErrorAction SilentlyContinue
