@@ -85,7 +85,7 @@ async function loadDecks() {
       el("span", { class: "nm" }, d.name),
       el("span", { class: "pill" }, d.colors),
       recordPill(d.record),
-      el("span", { class: "pill" }, `${d.mainCount} + ${d.sideCount}`),
+      el("span", { class: "pill", title: d.commander ? "Commander: " + d.commander : "main + sideboard" }, d.commander ? `Cmdr + ${d.mainCount}` : `${d.mainCount} + ${d.sideCount}`),
       el("span", { class: "pill yes" }, legal.filter(f => f !== "Casual").slice(0, 3).join(", ") || "casual only")));
   }
 }
@@ -174,9 +174,9 @@ async function loadMeta(refresh = false) {
   if (!r.decks.length) { list.append(el("p", { class: "muted" }, "No decks available.")); return; }
   let lastEvent = null;
   for (const m of r.decks) {
-    if (m.event !== lastEvent) { list.append(el("h3", {}, `${m.date} — ${m.event}`)); lastEvent = m.event; }
+    if (m.event !== lastEvent) { list.append(el("h3", {}, m.place === 0 ? m.event : `${m.date} — ${m.event}`)); lastEvent = m.event; }
     list.append(el("div", { class: "deckrow", onclick: e => showMeta(f, m.id, e.currentTarget) },
-      el("span", { class: "pill" }, m.place < 99 ? "#" + m.place : "—"),
+      el("span", { class: "pill" }, m.place === 0 ? "precon" : m.place < 99 ? "#" + m.place : "—"),
       el("span", { class: "nm" }, m.label), el("span", { class: "pill" }, m.colors || "C")));
   }
 }
@@ -224,10 +224,12 @@ async function loadSetup() {
     decks.forEach(d => sd.append(el("option", { value: d.name, selected: d.name === keepD },
       d.name + (d.record && d.record.games ? `  [${d.record.wins}-${d.record.losses}]` : "") + (d.legal[f] ? "" : "  (not legal in " + f + ")"))));
     const meta = await api(`/api/meta/${f}`).catch(() => ({ supported: false, decks: [] }));
-    if (meta.supported && meta.decks.length) so.append(el("option", { value: "meta:random", selected: keepO === "meta:random" || !keepO }, "Online meta deck — AI picks a recent top-8 list"));
-    so.append(el("option", { value: "generated", selected: keepO === "generated" }, "AI builds a deck for this format"));
+    const cmdr = f === "Commander";
+    if (meta.supported && meta.decks.length) so.append(el("option", { value: "meta:random", selected: keepO === "meta:random" || !keepO },
+      cmdr ? "Commander precon — AI picks one of the official precons" : "Online meta deck — AI picks a recent top-8 list"));
+    so.append(el("option", { value: "generated", selected: keepO === "generated" }, cmdr ? "AI builds a Commander deck (random commander)" : "AI builds a deck for this format"));
     if (meta.supported && meta.decks.length) {
-      const g = el("optgroup", { label: "Recent tournament decks" });
+      const g = el("optgroup", { label: cmdr ? "Official Commander precons" : "Recent tournament decks" });
       meta.decks.forEach(m => g.append(el("option", { value: "meta:" + m.id, selected: keepO === "meta:" + m.id }, m.name)));
       so.append(g);
     }
@@ -376,7 +378,9 @@ function playerArea(pl, st) {
       el("span", { class: "zl", onclick: () => zoneDialog(pl.name + " — graveyard", pl.graveyard, st) }, `Graveyard ${pl.graveyard.length}`),
       el("span", { class: "zl", onclick: () => zoneDialog(pl.name + " — exile", pl.exile, st) }, `Exile ${pl.exile.length}`),
       pl.command.length ? el("span", { class: "zl", onclick: () => zoneDialog(pl.name + " — command zone", pl.command, st) }, `Command ${pl.command.length}`) : null,
-      pl.poison ? el("span", {}, `Poison ${pl.poison}`) : null)));
+      pl.poison ? el("span", {}, `Poison ${pl.poison}`) : null),
+    ...(pl.commanderDamage || []).map(d => el("span", { class: "cmdrdmg" + (d.damage >= 15 ? " danger" : ""), title: "Commander damage taken (21 from one commander loses the game)" },
+      `${d.commander}: ${d.damage}/21`))));
   const bf = pl.battlefield.filter(c => !c.attachedTo);
   const attachments = pl.battlefield.filter(c => c.attachedTo);
   const lands = bf.filter(c => c.isLand && !c.isCreature);
@@ -392,6 +396,16 @@ function playerArea(pl, st) {
   const rows = pl.isMe
     ? [el("div", { class: "row" }, creatures.map(withAtt)), el("div", { class: "row" }, [...noncreatures, ...orphans].map(withAtt)), el("div", { class: "row lands" }, lands.map(withAtt))]
     : [el("div", { class: "row lands" }, lands.map(withAtt)), el("div", { class: "row" }, [...noncreatures, ...orphans].map(withAtt)), el("div", { class: "row" }, creatures.map(withAtt))];
+  // Commander: the command zone sits on the table so the commander can be cast from it (tap/click it when it's highlighted)
+  if (pl.command.length) {
+    const taxOf = c => (pl.commanders || []).find(x => x.id === c.id);
+    const row = el("div", { class: "row command" }, el("span", { class: "rowlabel" }, "Command zone"),
+      ...pl.command.map(c => {
+        const t = taxOf(c);
+        return el("div", { class: "cmdcard" }, cardEl(c, st, { small: true }), t ? el("div", { class: "tax" }, t.tax ? `Tax +${t.tax}` : "No tax yet") : null);
+      }));
+    rows.unshift(row);
+  }
   area.append(...rows);
   return { area, targetable };
 }

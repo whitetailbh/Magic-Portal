@@ -341,7 +341,7 @@ public final class PortalServer {
             return d;
         }
         GameFormat gf = Decks.gameFormat(format);
-        if ("Commander".equals(format)) return DeckgenUtil.getCommanderDeck();
+        if ("Commander".equals(format)) return DeckgenUtil.generateCommanderDeck(true, forge.game.GameType.Commander);
         Deck d = null;
         if (gf != null) {
             try { d = DeckgenUtil.buildLDACArchetypeDeck(gf, true); } catch (Exception e) { System.err.println("Archetype deck generation failed: " + e); }

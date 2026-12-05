@@ -47,7 +47,35 @@ public final class MetaDecks {
         this.dir = dir; this.forgeLists = new File(forgeGuiDir, "res/lists"); this.decks = decks; dir.mkdirs();
     }
 
-    public static boolean supports(String format) { return ARCHIVES.containsKey(format); }
+    public static boolean supports(String format) { return ARCHIVES.containsKey(format) || "Commander".equals(format); }
+
+    private static final Pattern PRECON = Pattern.compile("^(.*?)\\s*\\[([A-Z0-9]+)\\]\\s*\\[(\\d{4})\\]$");
+
+    /** Commander has no tournament archive: use the official preconstructed Commander decks that ship with Forge (~160). */
+    private List<MetaDeck> commanderPrecons() {
+        List<MetaDeck> out = new ArrayList<>();
+        File[] files = new File(forgeLists.getParentFile(), "quest/commanderprecons").listFiles((x, n) -> n.endsWith(".dck"));
+        if (files == null) return out;
+        for (File f : files) {
+            try {
+                Deck d = DeckSerializer.fromFile(f);
+                if (d == null || !d.has(forge.deck.DeckSection.Commander) || d.get(forge.deck.DeckSection.Commander).isEmpty()) continue;
+                if (decks.legality(d, "Commander") != null) continue; // e.g. holds a card banned since it was printed
+                String raw = d.getName() == null ? f.getName().replace(".dck", "") : d.getName();
+                Matcher m = PRECON.matcher(raw);
+                String deckName = m.matches() ? m.group(1) : raw, set = m.matches() ? m.group(2) : "", year = m.matches() ? m.group(3) : "";
+                String commanders = String.join(" & ", d.get(forge.deck.DeckSection.Commander).toFlatList().stream().map(c -> c.getName()).toList());
+                String label = commanders + " \u2014 " + deckName;
+                d.setName(label + (set.isEmpty() ? "" : " (" + set + " precon)"));
+                out.add(new MetaDeck(Integer.toHexString(f.getName().hashCode()), "Commander",
+                        year.isEmpty() ? "Commander precons" : year + " Commander precons", year, 0, label, colors(d), d));
+            } catch (Exception e) {
+                System.err.println("Could not read precon " + f.getName() + ": " + e.getMessage());
+            }
+        }
+        out.sort(Comparator.comparing(MetaDeck::date).reversed().thenComparing(MetaDeck::label));
+        return out;
+    }
 
     /** The most recent events for a format; refreshes the event list from GitHub at most once a day. */
     List<Event> recentEvents(String format) throws IOException {
@@ -80,6 +108,7 @@ public final class MetaDecks {
     /** Decks from the most recent events, legal in the format today. Downloads what isn't cached yet. */
     public synchronized List<MetaDeck> list(String format, boolean refresh) throws IOException {
         if (!refresh && cache.containsKey(format)) return cache.get(format);
+        if ("Commander".equals(format)) { List<MetaDeck> p = commanderPrecons(); cache.put(format, p); return p; }
         List<MetaDeck> out = new ArrayList<>();
         for (Event ev : recentEvents(format)) {
             File zip = new File(dir, format.toLowerCase(Locale.ROOT) + "/" + Decks.safe(ev.url().substring(ev.url().lastIndexOf('/') + 1)));
@@ -132,7 +161,7 @@ public final class MetaDecks {
     /** A random strong deck: a top-8 finish from a recent event, so popular archetypes come up as often as they do in the real metagame. */
     public MetaDeck random(String format) throws IOException {
         List<MetaDeck> all = list(format, false);
-        List<MetaDeck> top = all.stream().filter(m -> m.place() <= 8).toList();
+        List<MetaDeck> top = all.stream().filter(m -> m.place() >= 1 && m.place() <= 8).toList();
         List<MetaDeck> pool = top.isEmpty() ? all : top;
         if (pool.isEmpty()) throw new IOException("No recent " + format + " decks could be downloaded");
         return pool.get(new Random().nextInt(pool.size()));
@@ -169,7 +198,11 @@ public final class MetaDecks {
     static String colors(Deck d) {
         StringBuilder sb = new StringBuilder();
         Set<Character> seen = new HashSet<>();
-        for (var e : d.getMain()) {
+        if (d.has(forge.deck.DeckSection.Commander) && !d.get(forge.deck.DeckSection.Commander).isEmpty()) {
+            // Commander: the deck's colours are its commander's colour identity
+            for (var e : d.get(forge.deck.DeckSection.Commander))
+                for (char ch : e.getKey().getRules().getColorIdentity().toString().toCharArray()) seen.add(ch);
+        } else for (var e : d.getMain()) {
             if (e.getKey().getRules().getType().isLand()) continue;
             String c = e.getKey().getRules().getColor().toString();
             for (char ch : c.toCharArray()) seen.add(ch);

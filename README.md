@@ -20,6 +20,7 @@ project adds a web front end, deck management, game recording and an AI coach on
 | AI learns each deck: after every game Claude updates the deck's playbook and tunes its Forge AI profile; tunings are versioned with their own records and a clearly worse one is rolled back | ✅ needs Anthropic credentials |
 | Game records: rules log, a board snapshot every turn, every decision you made | ✅ |
 | Post-game coach (Claude reviews your last game) | ✅ needs Anthropic credentials (see below) |
+| **Commander** games: 40 life, command zone with commander tax, commander damage (21 to lose), 100-card singleton decks; opponents can be any of Forge's ~180 official Commander precons, a Forge-generated Commander deck, or one of your decks | ✅ |
 | Win/loss record per deck: on every deck row, plus a breakdown by difficulty, opponent deck and format, and your last games | ✅ |
 | Play from an iPhone/iPad/Android phone: touch layout, long-press to read a card, Home Screen icon, optional password | ✅ |
 | Best-of-three with sideboarding | ⏳ planned |
@@ -70,7 +71,7 @@ Forge may warn "AI can't play these cards well" when a deck has cards its AI has
 
 ## How to play
 
-- **Decks tab:** paste a list or a deck link, then import. Legality for each format is shown as coloured pills.
+- **Decks tab:** paste a list or a deck link, then import. For Commander decks, put the commander under a `Commander` heading (Moxfield and Archidekt exports already do this). Legality for each format is shown as coloured pills.
   Each deck shows your win-loss record. Open a deck for a breakdown by difficulty, opponent deck and format.
 - **Play tab:** choose a format, your deck, the opponent's deck and a difficulty.
   - Click cards to play them. Green cards are playable right now.

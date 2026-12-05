@@ -111,6 +111,8 @@ public final class Decks {
         Map<String, Object> m = new LinkedHashMap<>();
         m.put("name", d.getName());
         m.put("mainCount", d.getMain().countAll());
+        if (d.has(DeckSection.Commander) && !d.get(DeckSection.Commander).isEmpty())
+            m.put("commander", String.join(" & ", d.get(DeckSection.Commander).toFlatList().stream().map(c -> c.getName()).toList()));
         m.put("sideCount", d.has(DeckSection.Sideboard) ? d.get(DeckSection.Sideboard).countAll() : 0);
         m.put("colors", colors(d));
         Map<String, Object> legal = new LinkedHashMap<>();

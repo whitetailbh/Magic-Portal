@@ -131,6 +131,24 @@ public final class StateSerializer {
         m.put("graveyard", cards(gui, p.getGraveyard(), true));
         m.put("exile", cards(gui, p.getExile(), true));
         m.put("command", cards(gui, p.getCommand(), true));
+        // Commander: each commander's cast count (tax = 2 per earlier cast) and the commander damage this player has taken
+        List<Map<String, Object>> cmdrs = new ArrayList<>();
+        if (p.getCommanders() != null) for (CardView c : p.getCommanders()) {
+            int casts = p.getCommanderCast(c);
+            cmdrs.add(Map.of("id", c.getId(), "name", c.getName(), "casts", casts, "tax", 2 * casts));
+        }
+        m.put("commanders", cmdrs);
+        List<Map<String, Object>> taken = new ArrayList<>();
+        List<PlayerView> everyone = new ArrayList<>(); everyone.add(p);
+        if (p.getOpponents() != null) everyone.addAll(p.getOpponents());
+        for (PlayerView o : everyone) {
+            if (o.getCommanders() == null) continue;
+            for (CardView c : o.getCommanders()) {
+                int dmg = p.getCommanderDamage(c);
+                if (dmg > 0) taken.add(Map.of("commander", c.getName(), "damage", dmg));
+            }
+        }
+        m.put("commanderDamage", taken);
         return m;
     }
 
