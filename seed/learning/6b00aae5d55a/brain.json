@@ -376,5 +376,306 @@
   "Fish Token": 4,
   "Spyglass Siren": 10
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1|out:Spell Pierce*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Abrade*1|out:Spell Pierce*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 5,
+     "wins": 3
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Soul-Guide Lantern*1,Spell Pierce*1|out:Torch the Tower*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Soul-Guide Lantern": 1,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Soul-Guide Lantern*1|out:Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Soul-Guide Lantern*1,Spell Pierce*1|out:Torch the Tower*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Soul-Guide Lantern": 1,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Soul-Guide Lantern*1|out:Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Torch the Tower*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1|out:Spell Pierce*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Torch the Tower*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1|out:Spell Pierce*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1|out:Spell Pierce*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Spell Pierce*1|out:Torch the Tower*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Abrade": 1
+     },
+     "out": {
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)",
+      "+Abrade for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Spell Pierce*1|out:Torch the Tower*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Abrade": 1
+     },
+     "out": {
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)",
+      "+Abrade for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

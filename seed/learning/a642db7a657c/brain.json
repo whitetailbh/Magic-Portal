@@ -342,5 +342,348 @@
   "Summon: Esper Maduin": 8,
   "Monk Token": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*2|out:Dragon Sniper*1,Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Dragon Sniper": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Dragon Sniper (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*2|out:Dragon Sniper*1,Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Dragon Sniper": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Dragon Sniper (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mightform Harmonizer*1,Pawpatch Formation*1,Soul-Guide Lantern*2|out:Esper Origins*4",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Pawpatch Formation": 1,
+      "Mightform Harmonizer": 1
+     },
+     "out": {
+      "Esper Origins": 4
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Esper Origins (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Esper Origins (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Soul-Guide Lantern for Esper Origins (graveyard hate: they use their graveyard)",
+      "+Mightform Harmonizer for Esper Origins (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Mightform Harmonizer*1,Pawpatch Formation*1,Soul-Guide Lantern*2|out:Esper Origins*4",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Pawpatch Formation": 1,
+      "Mightform Harmonizer": 1
+     },
+     "out": {
+      "Esper Origins": 4
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Esper Origins (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Esper Origins (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Soul-Guide Lantern for Esper Origins (graveyard hate: they use their graveyard)",
+      "+Mightform Harmonizer for Esper Origins (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Mightform Harmonizer*1,Royal Treatment*2,Sapling Nursery*1|out:Esper Origins*4",
+     "in": {
+      "Mightform Harmonizer": 1,
+      "Royal Treatment": 2,
+      "Sapling Nursery": 1
+     },
+     "out": {
+      "Esper Origins": 4
+     },
+     "reasons": [
+      "+Mightform Harmonizer for Esper Origins (better in this matchup)",
+      "+Royal Treatment for Esper Origins (better in this matchup)",
+      "+Royal Treatment for Esper Origins (better in this matchup)",
+      "+Sapling Nursery for Esper Origins (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Soul-Guide Lantern*2|out:Sazh's Chocobo*3",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Sazh's Chocobo (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Sazh's Chocobo (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Sazh's Chocobo (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*2|out:Dragon Sniper*1,Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Dragon Sniper": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Dragon Sniper (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mightform Harmonizer*1,Royal Treatment*2,Sapling Nursery*1|out:Esper Origins*4",
+     "in": {
+      "Mightform Harmonizer": 1,
+      "Royal Treatment": 2,
+      "Sapling Nursery": 1
+     },
+     "out": {
+      "Esper Origins": 4
+     },
+     "reasons": [
+      "+Mightform Harmonizer for Esper Origins (better in this matchup)",
+      "+Royal Treatment for Esper Origins (better in this matchup)",
+      "+Royal Treatment for Esper Origins (better in this matchup)",
+      "+Sapling Nursery for Esper Origins (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sazh's Chocobo (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Earthbender Ascension*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Earthbender Ascension": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Earthbender Ascension (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Soul-Guide Lantern*2|out:Sazh's Chocobo*3",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Sazh's Chocobo (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Sazh's Chocobo (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Sazh's Chocobo (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Earthbender Ascension*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Earthbender Ascension": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Earthbender Ascension (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

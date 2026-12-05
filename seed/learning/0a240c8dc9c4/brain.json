@@ -346,5 +346,307 @@
   "Sheoldred, the Apocalypse": 8,
   "Picklock Prankster": 1
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1|out:Duress*1",
+     "in": {
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1|out:Duress*1",
+     "in": {
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Damping Sphere*3,Kalitas, Traitor of Ghet*1,Leyline of the Void*3|out:Bitter Triumph*1,Fatal Push*2,Sorin, Imperious Bloodlord*4",
+     "in": {
+      "Kalitas, Traitor of Ghet": 1,
+      "Damping Sphere": 3,
+      "Leyline of the Void": 3
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 4,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Kalitas, Traitor of Ghet for Bitter Triumph (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Damping Sphere*3,Kalitas, Traitor of Ghet*1,Leyline of the Void*3|out:Bitter Triumph*1,Fatal Push*2,Sorin, Imperious Bloodlord*4",
+     "in": {
+      "Kalitas, Traitor of Ghet": 1,
+      "Damping Sphere": 3,
+      "Leyline of the Void": 3
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 4,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Kalitas, Traitor of Ghet for Bitter Triumph (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Kalitas, Traitor of Ghet*1,Sheoldred, the Apocalypse*1|out:Bitter Triumph*1,Sorin, Imperious Bloodlord*2",
+     "in": {
+      "Duress": 1,
+      "Kalitas, Traitor of Ghet": 1,
+      "Sheoldred, the Apocalypse": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 2
+     },
+     "reasons": [
+      "+Duress for Bitter Triumph (hand disruption: they're a slower deck with key cards)",
+      "+Kalitas, Traitor of Ghet for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Sorin, Imperious Bloodlord (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Kalitas, Traitor of Ghet*1,Sheoldred, the Apocalypse*1|out:Bitter Triumph*1,Sorin, Imperious Bloodlord*2",
+     "in": {
+      "Duress": 1,
+      "Kalitas, Traitor of Ghet": 1,
+      "Sheoldred, the Apocalypse": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 2
+     },
+     "reasons": [
+      "+Duress for Bitter Triumph (hand disruption: they're a slower deck with key cards)",
+      "+Kalitas, Traitor of Ghet for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Sorin, Imperious Bloodlord (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Damping Sphere*3,Duress*1,Kalitas, Traitor of Ghet*1,Leyline of the Void*1,Sheoldred, the Apocalypse*1|out:Bitter Triumph*1,Fatal Push*2,Sorin, Imperious Bloodlord*4",
+     "in": {
+      "Duress": 1,
+      "Kalitas, Traitor of Ghet": 1,
+      "Sheoldred, the Apocalypse": 1,
+      "Damping Sphere": 3,
+      "Leyline of the Void": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 4,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Duress for Bitter Triumph (hand disruption: they're a slower deck with key cards)",
+      "+Kalitas, Traitor of Ghet for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1|out:Duress*1",
+     "in": {
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Path of Peril*2|out:Duress*1,Vein Ripper*2",
+     "in": {
+      "Path of Peril": 2,
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1,
+      "Vein Ripper": 2
+     },
+     "reasons": [
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)",
+      "+Path of Peril for Vein Ripper (sweeper: they go wide with creatures)",
+      "+Bitter Triumph for Vein Ripper (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Path of Peril*2|out:Duress*1,Vein Ripper*2",
+     "in": {
+      "Path of Peril": 2,
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1,
+      "Vein Ripper": 2
+     },
+     "reasons": [
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)",
+      "+Path of Peril for Vein Ripper (sweeper: they go wide with creatures)",
+      "+Bitter Triumph for Vein Ripper (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*3,Duress*1,Kalitas, Traitor of Ghet*1,Leyline of the Void*1,Sheoldred, the Apocalypse*1|out:Bitter Triumph*1,Fatal Push*2,Sorin, Imperious Bloodlord*4",
+     "in": {
+      "Duress": 1,
+      "Kalitas, Traitor of Ghet": 1,
+      "Sheoldred, the Apocalypse": 1,
+      "Damping Sphere": 3,
+      "Leyline of the Void": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 4,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Duress for Bitter Triumph (hand disruption: they're a slower deck with key cards)",
+      "+Kalitas, Traitor of Ghet for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

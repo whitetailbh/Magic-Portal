@@ -426,5 +426,485 @@
   "Mightform Harmonizer": 16,
   "Lumbering Worldwagon": 22
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Spell Snare*1|out:Fire Magic*1,Torch the Tower*1",
+     "in": {
+      "Spell Snare": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Spell Snare*1|out:Fire Magic*1,Torch the Tower*1",
+     "in": {
+      "Spell Snare": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Bothersome Noisemaker*3,Flashfreeze*1,Ghost Vacuum*1,Spell Snare*1|out:Burst Lightning*1,Fire Magic*1,Impractical Joke*1,Sear*1,Torch the Tower*2",
+     "in": {
+      "Spell Snare": 1,
+      "Flashfreeze": 1,
+      "Ghost Vacuum": 1,
+      "Bothersome Noisemaker": 3
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 2,
+      "Burst Lightning": 1,
+      "Impractical Joke": 1,
+      "Sear": 1
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)",
+      "+Flashfreeze for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Bothersome Noisemaker for Burst Lightning (better in this matchup)",
+      "+Bothersome Noisemaker for Impractical Joke (better in this matchup)",
+      "+Bothersome Noisemaker for Sear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Flashfreeze*1,Ghost Vacuum*1,Spell Snare*1|out:Fire Magic*1,Torch the Tower*2",
+     "in": {
+      "Spell Snare": 1,
+      "Flashfreeze": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)",
+      "+Flashfreeze for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Essence Burn*2,Fire Magic*1|out:Long River's Pull*1,Spell Pierce*2",
+     "in": {
+      "Essence Burn": 2,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 1
+     },
+     "reasons": [
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Long River's Pull (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Essence Burn*1,Fire Magic*1|out:Spell Pierce*2",
+     "in": {
+      "Essence Burn": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Spell Pierce": 2
+     },
+     "reasons": [
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Essence Burn*2,Fire Magic*1|out:Long River's Pull*1,Spell Pierce*2",
+     "in": {
+      "Essence Burn": 2,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 1
+     },
+     "reasons": [
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Long River's Pull (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Essence Burn*1,Fire Magic*1|out:Spell Pierce*2",
+     "in": {
+      "Essence Burn": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Spell Pierce": 2
+     },
+     "reasons": [
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Snare*1|out:Fire Magic*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Fire Magic": 1
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Flashfreeze*1,Ghost Vacuum*1,Spell Snare*1|out:Fire Magic*1,Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Snare": 1,
+      "Flashfreeze": 1
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Fire Magic (graveyard hate: they use their graveyard)",
+      "+Spell Snare for Torch the Tower (counterspell: they rely on key spells)",
+      "+Flashfreeze for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Snare*1|out:Fire Magic*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Fire Magic": 1
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bothersome Noisemaker*3,Flashfreeze*1,Ghost Vacuum*1,Spell Snare*1|out:Burst Lightning*1,Fire Magic*1,Impractical Joke*1,Sear*1,Torch the Tower*2",
+     "in": {
+      "Spell Snare": 1,
+      "Flashfreeze": 1,
+      "Ghost Vacuum": 1,
+      "Bothersome Noisemaker": 3
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 2,
+      "Burst Lightning": 1,
+      "Impractical Joke": 1,
+      "Sear": 1
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)",
+      "+Flashfreeze for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Bothersome Noisemaker for Burst Lightning (better in this matchup)",
+      "+Bothersome Noisemaker for Impractical Joke (better in this matchup)",
+      "+Bothersome Noisemaker for Sear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bothersome Noisemaker*3,Essence Burn*1,Fire Magic*1,Stock Up*1|out:Long River's Pull*2,Spell Pierce*2,Spell Snare*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 1,
+      "Bothersome Noisemaker": 3,
+      "Stock Up": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)",
+      "+Stock Up for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Bothersome Noisemaker*3,Essence Burn*2,Fire Magic*1|out:Long River's Pull*2,Spell Pierce*2,Spell Snare*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 2,
+      "Bothersome Noisemaker": 3
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Essence Burn for Long River's Pull (creature removal: they play many creatures)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Bothersome Noisemaker*3,Essence Burn*1,Fire Magic*1,Stock Up*1|out:Long River's Pull*2,Spell Pierce*2,Spell Snare*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 1,
+      "Bothersome Noisemaker": 3,
+      "Stock Up": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)",
+      "+Stock Up for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Bothersome Noisemaker*3,Essence Burn*2,Fire Magic*1|out:Long River's Pull*2,Spell Pierce*2,Spell Snare*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 2,
+      "Bothersome Noisemaker": 3
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Essence Burn for Long River's Pull (creature removal: they play many creatures)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Essence Burn*2,Fire Magic*1|out:Long River's Pull*1,Spell Pierce*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 2
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 1
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Essence Burn for Long River's Pull (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Bothersome Noisemaker*3,Essence Burn*1,Fire Magic*1|out:Long River's Pull*2,Spell Pierce*2,Spell Snare*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 1,
+      "Annul": 1,
+      "Bothersome Noisemaker": 3
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Annul for Long River's Pull (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:Essence Burn*2,Fire Magic*1|out:Long River's Pull*1,Spell Pierce*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 2
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 1
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Essence Burn for Long River's Pull (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Bothersome Noisemaker*3,Essence Burn*1,Fire Magic*1|out:Long River's Pull*2,Spell Pierce*2,Spell Snare*2",
+     "in": {
+      "Fire Magic": 1,
+      "Essence Burn": 1,
+      "Annul": 1,
+      "Bothersome Noisemaker": 3
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Long River's Pull": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Essence Burn for Spell Pierce (creature removal: they play many creatures)",
+      "+Annul for Long River's Pull (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Bothersome Noisemaker for Long River's Pull (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)",
+      "+Bothersome Noisemaker for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Flashfreeze*1,Ghost Vacuum*1,Spell Snare*1|out:Fire Magic*1,Torch the Tower*2",
+     "in": {
+      "Spell Snare": 1,
+      "Flashfreeze": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Fire Magic": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Spell Snare for Fire Magic (counterspell: they rely on key spells)",
+      "+Flashfreeze for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-3",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

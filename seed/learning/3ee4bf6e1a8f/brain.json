@@ -367,5 +367,273 @@
   "Atraxa, Grand Unifier": 7,
   "Vial Smasher, Gleeful Grenadier": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*2|out:Ertai Resurrected*1,Make Disappear*1",
+     "in": {
+      "Cut Down": 2
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Ertai Resurrected": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)",
+      "+Cut Down for Ertai Resurrected (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1|out:Make Disappear*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Cut Down*2|out:Ertai Resurrected*1,Make Disappear*1",
+     "in": {
+      "Cut Down": 2
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Ertai Resurrected": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)",
+      "+Cut Down for Ertai Resurrected (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1|out:Make Disappear*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 4,
+     "wins": 4
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 3
+    }
+   ]
+  },
+  "vs:Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1|out:Make Disappear*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Kai Budde (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Lord Skitter, Sewer King*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Lord Skitter, Sewer King*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1|out:Make Disappear*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Control — Javier Dominguez (World Championship 30, 1)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1|out:Make Disappear*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Cut Down for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*2|out:Lord Skitter, Sewer King*2",
+     "in": {
+      "Disdainful Stroke": 2
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*2|out:Lord Skitter, Sewer King*2",
+     "in": {
+      "Disdainful Stroke": 2
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

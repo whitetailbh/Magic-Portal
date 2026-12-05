@@ -357,5 +357,335 @@
   "Monk Token": 2,
   "Atraxa, Grand Unifier": 7
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:High Noon*1|out:Galvanic Discharge*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+High Noon for Galvanic Discharge (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:High Noon*1|out:Galvanic Discharge*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+High Noon for Galvanic Discharge (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:High Noon*1|out:Guide of Souls*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Blood Moon*1,Obsidian Charmaw*2,Orim's Chant*2,Vexing Bauble*2|out:Goblin Bombardment*3,Lightning Bolt*1,Thraben Charm*3",
+     "in": {
+      "Orim's Chant": 2,
+      "Vexing Bauble": 2,
+      "Obsidian Charmaw": 2,
+      "Blood Moon": 1
+     },
+     "out": {
+      "Lightning Bolt": 1,
+      "Goblin Bombardment": 3,
+      "Thraben Charm": 3
+     },
+     "reasons": [
+      "+Orim's Chant for Lightning Bolt (better in this matchup)",
+      "+Orim's Chant for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Obsidian Charmaw for Thraben Charm (better in this matchup)",
+      "+Obsidian Charmaw for Thraben Charm (better in this matchup)",
+      "+Blood Moon for Thraben Charm (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Blood Moon*1,Obsidian Charmaw*2,Orim's Chant*2,Vexing Bauble*2|out:Goblin Bombardment*3,Lightning Bolt*1,Thraben Charm*3",
+     "in": {
+      "Orim's Chant": 2,
+      "Vexing Bauble": 2,
+      "Obsidian Charmaw": 2,
+      "Blood Moon": 1
+     },
+     "out": {
+      "Lightning Bolt": 1,
+      "Goblin Bombardment": 3,
+      "Thraben Charm": 3
+     },
+     "reasons": [
+      "+Orim's Chant for Lightning Bolt (better in this matchup)",
+      "+Orim's Chant for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Obsidian Charmaw for Thraben Charm (better in this matchup)",
+      "+Obsidian Charmaw for Thraben Charm (better in this matchup)",
+      "+Blood Moon for Thraben Charm (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:High Noon*1|out:Guide of Souls*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Orim's Chant*1,Wear // Tear*1,Wrath of the Skies*2|out:Goblin Bombardment*3,Lightning Bolt*1",
+     "in": {
+      "Wrath of the Skies": 2,
+      "Wear // Tear": 1,
+      "Orim's Chant": 1
+     },
+     "out": {
+      "Lightning Bolt": 1,
+      "Goblin Bombardment": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Lightning Bolt (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Wear // Tear for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Orim's Chant for Goblin Bombardment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:High Noon*2|out:Galvanic Discharge*1,Guide of Souls*1",
+     "in": {
+      "High Noon": 2
+     },
+     "out": {
+      "Galvanic Discharge": 1,
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Galvanic Discharge (creature removal: they play many creatures)",
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:High Noon*1|out:Guide of Souls*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:High Noon*1|out:Guide of Souls*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:High Noon*1|out:Guide of Souls*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Orim's Chant*1,Wear // Tear*1,Wrath of the Skies*2|out:Goblin Bombardment*3,Lightning Bolt*1",
+     "in": {
+      "Wrath of the Skies": 2,
+      "Wear // Tear": 1,
+      "Orim's Chant": 1
+     },
+     "out": {
+      "Lightning Bolt": 1,
+      "Goblin Bombardment": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Lightning Bolt (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Wear // Tear for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Orim's Chant for Goblin Bombardment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:High Noon*2|out:Galvanic Discharge*1,Guide of Souls*1",
+     "in": {
+      "High Noon": 2
+     },
+     "out": {
+      "Galvanic Discharge": 1,
+      "Guide of Souls": 1
+     },
+     "reasons": [
+      "+High Noon for Galvanic Discharge (creature removal: they play many creatures)",
+      "+High Noon for Guide of Souls (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

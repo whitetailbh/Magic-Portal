@@ -344,5 +344,210 @@
   "Preacher of the Schism": 20,
   "Hive of the Eye Tyrant": 18
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Guardian of Faith*2,Sword of Forge and Frontier*2|out:Ossification*4",
+     "in": {
+      "Guardian of Faith": 2,
+      "Sword of Forge and Frontier": 2
+     },
+     "out": {
+      "Ossification": 4
+     },
+     "reasons": [
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Sword of Forge and Frontier for Ossification (better in this matchup)",
+      "+Sword of Forge and Frontier for Ossification (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Guardian of Faith*2|out:Ossification*2",
+     "in": {
+      "Guardian of Faith": 2
+     },
+     "out": {
+      "Ossification": 2
+     },
+     "reasons": [
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Guardian of Faith for Ossification (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Guardian of Faith*2,Sword of Forge and Frontier*2|out:Ossification*4",
+     "in": {
+      "Guardian of Faith": 2,
+      "Sword of Forge and Frontier": 2
+     },
+     "out": {
+      "Ossification": 4
+     },
+     "reasons": [
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Sword of Forge and Frontier for Ossification (better in this matchup)",
+      "+Sword of Forge and Frontier for Ossification (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 4,
+     "wins": 4
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Guardian of Faith*2,Sword of Forge and Frontier*2|out:Ossification*4",
+     "in": {
+      "Guardian of Faith": 2,
+      "Sword of Forge and Frontier": 2
+     },
+     "out": {
+      "Ossification": 4
+     },
+     "reasons": [
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Sword of Forge and Frontier for Ossification (better in this matchup)",
+      "+Sword of Forge and Frontier for Ossification (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Guardian of Faith*2|out:Ossification*2",
+     "in": {
+      "Guardian of Faith": 2
+     },
+     "out": {
+      "Ossification": 2
+     },
+     "reasons": [
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Guardian of Faith for Ossification (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Guardian of Faith*2|out:Ossification*2",
+     "in": {
+      "Guardian of Faith": 2
+     },
+     "out": {
+      "Ossification": 2
+     },
+     "reasons": [
+      "+Guardian of Faith for Ossification (better in this matchup)",
+      "+Guardian of Faith for Ossification (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

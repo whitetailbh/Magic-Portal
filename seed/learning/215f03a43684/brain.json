@@ -360,5 +360,273 @@
   "Construct Token": 6,
   "Delighted Halfling": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Kroxa, Titan of Death's Hunger*1,Sheoldred, the Apocalypse*2|out:Fatal Push*1,Terminate*2",
+     "in": {
+      "Kroxa, Titan of Death's Hunger": 1,
+      "Sheoldred, the Apocalypse": 2
+     },
+     "out": {
+      "Terminate": 2,
+      "Fatal Push": 1
+     },
+     "reasons": [
+      "+Kroxa, Titan of Death's Hunger for Terminate (hand disruption: they're a slower deck with key cards)",
+      "+Sheoldred, the Apocalypse for Terminate (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Engineered Explosives*2,Kroxa, Titan of Death's Hunger*1,Pithing Needle*1|out:Fatal Push*2,Terminate*2",
+     "in": {
+      "Kroxa, Titan of Death's Hunger": 1,
+      "Pithing Needle": 1,
+      "Engineered Explosives": 2
+     },
+     "out": {
+      "Terminate": 2,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Kroxa, Titan of Death's Hunger for Terminate (better in this matchup)",
+      "+Pithing Needle for Terminate (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Kroxa, Titan of Death's Hunger*1,Sheoldred, the Apocalypse*2|out:Fatal Push*1,Terminate*2",
+     "in": {
+      "Kroxa, Titan of Death's Hunger": 1,
+      "Sheoldred, the Apocalypse": 2
+     },
+     "out": {
+      "Terminate": 2,
+      "Fatal Push": 1
+     },
+     "reasons": [
+      "+Kroxa, Titan of Death's Hunger for Terminate (hand disruption: they're a slower deck with key cards)",
+      "+Sheoldred, the Apocalypse for Terminate (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Lightning Bolt*1|out:Thoughtseize*1",
+     "in": {
+      "Lightning Bolt": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Lightning Bolt for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Lightning Bolt*1|out:Thoughtseize*1",
+     "in": {
+      "Lightning Bolt": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Lightning Bolt for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Engineered Explosives*2,Kroxa, Titan of Death's Hunger*1,Pithing Needle*1|out:Fatal Push*2,Terminate*2",
+     "in": {
+      "Kroxa, Titan of Death's Hunger": 1,
+      "Pithing Needle": 1,
+      "Engineered Explosives": 2
+     },
+     "out": {
+      "Terminate": 2,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Kroxa, Titan of Death's Hunger for Terminate (better in this matchup)",
+      "+Pithing Needle for Terminate (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Engineered Explosives*2,Kroxa, Titan of Death's Hunger*1,Pithing Needle*1|out:Fatal Push*2,Terminate*2",
+     "in": {
+      "Kroxa, Titan of Death's Hunger": 1,
+      "Pithing Needle": 1,
+      "Engineered Explosives": 2
+     },
+     "out": {
+      "Terminate": 2,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Kroxa, Titan of Death's Hunger for Terminate (better in this matchup)",
+      "+Pithing Needle for Terminate (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Lightning Bolt*1|out:Thoughtseize*1",
+     "in": {
+      "Lightning Bolt": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Lightning Bolt for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Lightning Bolt*1|out:Thoughtseize*1",
+     "in": {
+      "Lightning Bolt": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Lightning Bolt for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Lightning Bolt*1|out:Thoughtseize*1",
+     "in": {
+      "Lightning Bolt": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Lightning Bolt for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Engineered Explosives*2,Kroxa, Titan of Death's Hunger*1,Pithing Needle*1|out:Fatal Push*2,Terminate*2",
+     "in": {
+      "Kroxa, Titan of Death's Hunger": 1,
+      "Pithing Needle": 1,
+      "Engineered Explosives": 2
+     },
+     "out": {
+      "Terminate": 2,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Kroxa, Titan of Death's Hunger for Terminate (better in this matchup)",
+      "+Pithing Needle for Terminate (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)",
+      "+Engineered Explosives for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

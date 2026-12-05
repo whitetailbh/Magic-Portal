@@ -353,5 +353,394 @@
   "Adeline, Resplendent Cathar": 7,
   "Vampire Token": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Krenko's Buzzcrusher*1,Path of Peril*1|out:Duress*2,Thoughtseize*1",
+     "in": {
+      "Krenko's Buzzcrusher": 1,
+      "Bitter Triumph": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Duress": 2,
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Krenko's Buzzcrusher for Duress (answers flyers: they attack in the air)",
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Path of Peril for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Krenko's Buzzcrusher*1,Path of Peril*1|out:Duress*2,Thoughtseize*1",
+     "in": {
+      "Krenko's Buzzcrusher": 1,
+      "Bitter Triumph": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Duress": 2,
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Krenko's Buzzcrusher for Duress (answers flyers: they attack in the air)",
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Path of Peril for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Bitter Triumph*1,Krenko's Buzzcrusher*1,Path of Peril*2|out:Duress*2,Thoughtseize*2",
+     "in": {
+      "Krenko's Buzzcrusher": 1,
+      "Path of Peril": 2,
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 2,
+      "Thoughtseize": 2
+     },
+     "reasons": [
+      "+Krenko's Buzzcrusher for Duress (answers flyers: they attack in the air)",
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)",
+      "+Bitter Triumph for Thoughtseize (creature removal: they play many creatures)",
+      "+Path of Peril for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Bitter Triumph*1,Path of Peril*1|out:Duress*2",
+     "in": {
+      "Bitter Triumph": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Damping Sphere*2,Kalitas, Traitor of Ghet*1,Leyline of the Void*2|out:Bitter Triumph*1,Fatal Push*4",
+     "in": {
+      "Kalitas, Traitor of Ghet": 1,
+      "Damping Sphere": 2,
+      "Leyline of the Void": 2
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Fatal Push": 4
+     },
+     "reasons": [
+      "+Kalitas, Traitor of Ghet for Bitter Triumph (better in this matchup)",
+      "+Damping Sphere for Fatal Push (better in this matchup)",
+      "+Damping Sphere for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Krenko's Buzzcrusher*1,Path of Peril*2|out:Duress*2,Thoughtseize*2",
+     "in": {
+      "Krenko's Buzzcrusher": 1,
+      "Path of Peril": 2,
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 2,
+      "Thoughtseize": 2
+     },
+     "reasons": [
+      "+Krenko's Buzzcrusher for Duress (answers flyers: they attack in the air)",
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)",
+      "+Bitter Triumph for Thoughtseize (creature removal: they play many creatures)",
+      "+Path of Peril for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Bitter Triumph*1,Krenko's Buzzcrusher*1|out:Duress*2",
+     "in": {
+      "Bitter Triumph": 1,
+      "Krenko's Buzzcrusher": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Krenko's Buzzcrusher for Duress (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Krenko's Buzzcrusher*1|out:Duress*2",
+     "in": {
+      "Bitter Triumph": 1,
+      "Krenko's Buzzcrusher": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Krenko's Buzzcrusher for Duress (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Bitter Triumph*1|out:Duress*1",
+     "in": {
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Bitter Triumph*1,Path of Peril*1|out:Duress*2",
+     "in": {
+      "Bitter Triumph": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Path of Peril*1|out:Duress*2",
+     "in": {
+      "Bitter Triumph": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1|out:Duress*1",
+     "in": {
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*2,Duress*1,Kalitas, Traitor of Ghet*1,Leyline of the Void*3|out:Bitter Triumph*1,Fatal Push*2,Sorin, Imperious Bloodlord*4",
+     "in": {
+      "Duress": 1,
+      "Kalitas, Traitor of Ghet": 1,
+      "Damping Sphere": 2,
+      "Leyline of the Void": 3
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 4,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Duress for Bitter Triumph (hand disruption: they're a slower deck with key cards)",
+      "+Kalitas, Traitor of Ghet for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Bitter Triumph*1,Path of Peril*1|out:Duress*2",
+     "in": {
+      "Bitter Triumph": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)",
+      "+Path of Peril for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Bitter Triumph*1|out:Duress*1",
+     "in": {
+      "Bitter Triumph": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*2,Duress*1,Kalitas, Traitor of Ghet*1,Leyline of the Void*3|out:Bitter Triumph*1,Fatal Push*2,Sorin, Imperious Bloodlord*4",
+     "in": {
+      "Duress": 1,
+      "Kalitas, Traitor of Ghet": 1,
+      "Damping Sphere": 2,
+      "Leyline of the Void": 3
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Sorin, Imperious Bloodlord": 4,
+      "Fatal Push": 2
+     },
+     "reasons": [
+      "+Duress for Bitter Triumph (hand disruption: they're a slower deck with key cards)",
+      "+Kalitas, Traitor of Ghet for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Damping Sphere for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Sorin, Imperious Bloodlord (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*2,Kalitas, Traitor of Ghet*1,Leyline of the Void*2|out:Bitter Triumph*1,Fatal Push*4",
+     "in": {
+      "Kalitas, Traitor of Ghet": 1,
+      "Damping Sphere": 2,
+      "Leyline of the Void": 2
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Fatal Push": 4
+     },
+     "reasons": [
+      "+Kalitas, Traitor of Ghet for Bitter Triumph (better in this matchup)",
+      "+Damping Sphere for Fatal Push (better in this matchup)",
+      "+Damping Sphere for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)",
+      "+Leyline of the Void for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

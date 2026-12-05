@@ -369,5 +369,377 @@
   "Nissa, Resurgent Animist": 12,
   "Glissa Sunslayer": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*1,Urabrask's Forge*3|out:Gleeful Demolition*4",
+     "in": {
+      "Destroy Evil": 1,
+      "Urabrask's Forge": 3
+     },
+     "out": {
+      "Gleeful Demolition": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*1,Urabrask's Forge*3|out:Gleeful Demolition*4",
+     "in": {
+      "Destroy Evil": 1,
+      "Urabrask's Forge": 3
+     },
+     "out": {
+      "Gleeful Demolition": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2,Urabrask's Forge*2|out:Gleeful Demolition*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Urabrask's Forge": 2
+     },
+     "out": {
+      "Gleeful Demolition": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2|out:Gleeful Demolition*2",
+     "in": {
+      "Destroy Evil": 2
+     },
+     "out": {
+      "Gleeful Demolition": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 4,
+     "wins": 2
+    },
+    {
+     "id": "in:Destroy Evil*1|out:Gleeful Demolition*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Gleeful Demolition": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*1,Urabrask's Forge*1|out:Gleeful Demolition*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Urabrask's Forge": 1
+     },
+     "out": {
+      "Gleeful Demolition": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Urabrask's Forge*2|out:Gleeful Demolition*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Urabrask's Forge": 2
+     },
+     "out": {
+      "Gleeful Demolition": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Urabrask's Forge*2|out:Gleeful Demolition*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Urabrask's Forge": 2
+     },
+     "out": {
+      "Gleeful Demolition": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1|out:Warden of the Inner Sky*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Warden of the Inner Sky": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Warden of the Inner Sky (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1|out:Warden of the Inner Sky*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Warden of the Inner Sky": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Warden of the Inner Sky (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Urabrask's Forge*2|out:Gleeful Demolition*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Urabrask's Forge": 2
+     },
+     "out": {
+      "Gleeful Demolition": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2|out:Gleeful Demolition*2",
+     "in": {
+      "Destroy Evil": 2
+     },
+     "out": {
+      "Gleeful Demolition": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 3,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Invasion of Gobakhan*1|out:Warden of the Inner Sky*1",
+     "in": {
+      "Invasion of Gobakhan": 1
+     },
+     "out": {
+      "Warden of the Inner Sky": 1
+     },
+     "reasons": [
+      "+Invasion of Gobakhan for Warden of the Inner Sky (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Invasion of Gobakhan*1|out:Warden of the Inner Sky*1",
+     "in": {
+      "Invasion of Gobakhan": 1
+     },
+     "out": {
+      "Warden of the Inner Sky": 1
+     },
+     "reasons": [
+      "+Invasion of Gobakhan for Warden of the Inner Sky (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1|out:Gleeful Demolition*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Gleeful Demolition": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Dimir Midrange — Ha Pham (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Urabrask's Forge*1|out:Gleeful Demolition*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Urabrask's Forge": 1
+     },
+     "out": {
+      "Gleeful Demolition": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Urabrask's Forge for Gleeful Demolition (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2|out:Gleeful Demolition*2",
+     "in": {
+      "Destroy Evil": 2
+     },
+     "out": {
+      "Gleeful Demolition": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)",
+      "+Destroy Evil for Gleeful Demolition (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

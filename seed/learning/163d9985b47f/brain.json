@@ -366,5 +366,326 @@
   "Appa, Steadfast Guardian": 12,
   "Gene Pollinator": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Sheltered by Ghosts*2|out:Keen-Eyed Curator*1,Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Keen-Eyed Curator": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Keen-Eyed Curator (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sheltered by Ghosts*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Sheltered by Ghosts*2|out:Keen-Eyed Curator*1,Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Keen-Eyed Curator": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Keen-Eyed Curator (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sheltered by Ghosts*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Restoration Magic*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Restoration Magic": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Restoration Magic for Sazh's Chocobo (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*1|out:Erode*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Erode": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kutzil, Malamet Exemplar*1,Rest in Peace*3,Snakeskin Veil*2|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Rest in Peace": 3,
+      "Snakeskin Veil": 2,
+      "Kutzil, Malamet Exemplar": 1
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Bushwhack (better in this matchup)",
+      "+Kutzil, Malamet Exemplar for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*1|out:Erode*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Erode": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Kutzil, Malamet Exemplar*1,Mossborn Hydra*1,Restoration Magic*1,Surrak, Elusive Hunter*2,Voice of Victory*1|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Restoration Magic": 1,
+      "Kutzil, Malamet Exemplar": 1,
+      "Voice of Victory": 1,
+      "Surrak, Elusive Hunter": 2,
+      "Mossborn Hydra": 1
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Restoration Magic for Erode (life gain: they try to burn or race you)",
+      "+Kutzil, Malamet Exemplar for Erode (better in this matchup)",
+      "+Voice of Victory for Erode (better in this matchup)",
+      "+Surrak, Elusive Hunter for Erode (better in this matchup)",
+      "+Surrak, Elusive Hunter for Bushwhack (better in this matchup)",
+      "+Mossborn Hydra for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Kutzil, Malamet Exemplar*1,Mossborn Hydra*1,Restoration Magic*1,Surrak, Elusive Hunter*2,Voice of Victory*1|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Restoration Magic": 1,
+      "Kutzil, Malamet Exemplar": 1,
+      "Voice of Victory": 1,
+      "Surrak, Elusive Hunter": 2,
+      "Mossborn Hydra": 1
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Restoration Magic for Erode (life gain: they try to burn or race you)",
+      "+Kutzil, Malamet Exemplar for Erode (better in this matchup)",
+      "+Voice of Victory for Erode (better in this matchup)",
+      "+Surrak, Elusive Hunter for Erode (better in this matchup)",
+      "+Surrak, Elusive Hunter for Bushwhack (better in this matchup)",
+      "+Mossborn Hydra for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Kutzil, Malamet Exemplar*1,Rest in Peace*3,Snakeskin Veil*2|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Rest in Peace": 3,
+      "Snakeskin Veil": 2,
+      "Kutzil, Malamet Exemplar": 1
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Bushwhack (better in this matchup)",
+      "+Kutzil, Malamet Exemplar for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Restoration Magic*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Restoration Magic": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Restoration Magic for Sazh's Chocobo (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

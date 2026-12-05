@@ -343,5 +343,176 @@
   "Great Hall of the Biblioplex": 5,
   "Superior Spider-Man": 7
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 6,
+     "wins": 4
+    },
+    {
+     "id": "in:Erode*1|out:Guiding Hydra*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Guiding Hydra": 1
+     },
+     "reasons": [
+      "+Erode for Guiding Hydra (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Erode*1|out:Guiding Hydra*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Guiding Hydra": 1
+     },
+     "reasons": [
+      "+Erode for Guiding Hydra (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

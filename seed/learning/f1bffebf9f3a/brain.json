@@ -423,5 +423,347 @@
   "Botanical Sanctum": 6,
   "Valley Floodcaller": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Boomerang Basics*1,Quantum Riddler*2,Ral, Crackling Wit*2,Spell Pierce*1,Spell Snare*1|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Spell Pierce": 1,
+      "Spell Snare": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 2,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spell Snare for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Boomerang Basics for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Firebending Lesson*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Firebending Lesson": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Boomerang Basics*1,Quantum Riddler*2,Ral, Crackling Wit*2,Spell Pierce*1,Spell Snare*1|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Spell Pierce": 1,
+      "Spell Snare": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 2,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spell Snare for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Boomerang Basics for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Firebending Lesson*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Firebending Lesson": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Broadside Barrage*1|out:Three Steps Ahead*1",
+     "in": {
+      "Broadside Barrage": 1
+     },
+     "out": {
+      "Three Steps Ahead": 1
+     },
+     "reasons": [
+      "+Broadside Barrage for Three Steps Ahead (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Boomerang Basics*1,Ral, Crackling Wit*1,Spell Pierce*1,Spell Snare*1|out:Firebending Lesson*4",
+     "in": {
+      "Spell Pierce": 1,
+      "Spell Snare": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Firebending Lesson": 4
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spell Snare for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Boomerang Basics for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Firebending Lesson (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)": {
+   "plans": [
+    {
+     "id": "in:Boomerang Basics*1,Broadside Barrage*1,Ral, Crackling Wit*2,Stormchaser's Talent*1|out:It'll Quench Ya!*2,Spell Pierce*1,Three Steps Ahead*2",
+     "in": {
+      "Broadside Barrage": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 2,
+      "Stormchaser's Talent": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Spell Pierce": 1,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Broadside Barrage for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Boomerang Basics for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Spell Pierce (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Stormchaser's Talent for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Boomerang Basics*1,Broadside Barrage*1,Ral, Crackling Wit*1|out:Spell Pierce*1,Three Steps Ahead*2",
+     "in": {
+      "Broadside Barrage": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Broadside Barrage for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Boomerang Basics for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Spell Pierce (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Boomerang Basics*1,Broadside Barrage*1,Ral, Crackling Wit*2,Stormchaser's Talent*1|out:It'll Quench Ya!*2,Spell Pierce*1,Three Steps Ahead*2",
+     "in": {
+      "Broadside Barrage": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 2,
+      "Stormchaser's Talent": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Spell Pierce": 1,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Broadside Barrage for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Boomerang Basics for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Spell Pierce (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Stormchaser's Talent for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Boomerang Basics*1,Broadside Barrage*1,Ral, Crackling Wit*1|out:Spell Pierce*1,Three Steps Ahead*2",
+     "in": {
+      "Broadside Barrage": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Spell Pierce": 1
+     },
+     "reasons": [
+      "+Broadside Barrage for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Boomerang Basics for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Spell Pierce (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)": {
+   "plans": [
+    {
+     "id": "in:Broadside Barrage*1|out:Three Steps Ahead*1",
+     "in": {
+      "Broadside Barrage": 1
+     },
+     "out": {
+      "Three Steps Ahead": 1
+     },
+     "reasons": [
+      "+Broadside Barrage for Three Steps Ahead (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Boomerang Basics*1,Ral, Crackling Wit*1,Spell Pierce*1,Spell Snare*1|out:Firebending Lesson*4",
+     "in": {
+      "Spell Pierce": 1,
+      "Spell Snare": 1,
+      "Boomerang Basics": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Firebending Lesson": 4
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spell Snare for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Boomerang Basics for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Firebending Lesson (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

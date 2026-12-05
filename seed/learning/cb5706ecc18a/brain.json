@@ -719,5 +719,563 @@
   "Moon-Blessed Cleric": 24,
   "Brazen Borrower": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*1,Narset's Reversal*2,Shark Typhoon*3|out:Fiery Impulse*3,Fire Prophecy*4",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disdainful Stroke": 1,
+      "Shark Typhoon": 3,
+      "Narset's Reversal": 2
+     },
+     "out": {
+      "Fire Prophecy": 4,
+      "Fiery Impulse": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)",
+      "+Shark Typhoon for Fiery Impulse (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Aether Gust*1,Narset's Reversal*2,Rending Volley*1|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 2,
+      "Aether Gust": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Aether Gust for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*2,Shark Typhoon*1|out:Fire Prophecy*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Disdainful Stroke": 1,
+      "Shark Typhoon": 1
+     },
+     "out": {
+      "Fire Prophecy": 4
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*1,Narset's Reversal*2,Shark Typhoon*3|out:Fiery Impulse*3,Fire Prophecy*4",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disdainful Stroke": 1,
+      "Shark Typhoon": 3,
+      "Narset's Reversal": 2
+     },
+     "out": {
+      "Fire Prophecy": 4,
+      "Fiery Impulse": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)",
+      "+Shark Typhoon for Fiery Impulse (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*1|out:Fire Prophecy*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Fire Prophecy": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*2,Narset's Reversal*1,Shark Typhoon*3|out:Fiery Impulse*3,Fire Prophecy*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Disdainful Stroke": 1,
+      "Shark Typhoon": 3,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Fire Prophecy": 4,
+      "Fiery Impulse": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)",
+      "+Shark Typhoon for Fiery Impulse (better in this matchup)",
+      "+Shark Typhoon for Fiery Impulse (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*2,Shark Typhoon*1|out:Fire Prophecy*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Disdainful Stroke": 1,
+      "Shark Typhoon": 1
+     },
+     "out": {
+      "Fire Prophecy": 4
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 2
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Fire Prophecy*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Fire Prophecy": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 5,
+     "wins": 3
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Aether Gust*1,Narset's Reversal*2,Rending Volley*1|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 2,
+      "Aether Gust": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Aether Gust for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Narset's Reversal*1,Rending Volley*1|out:Make Disappear*1,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Aether Gust*1,Narset's Reversal*2,Rending Volley*1|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 2,
+      "Aether Gust": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Aether Gust for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Narset's Reversal*1,Rending Volley*1|out:Make Disappear*1,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Hullbreaker Horror*1,Narset's Reversal*2,Rending Volley*1|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 2,
+      "Hullbreaker Horror": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Hullbreaker Horror for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Narset's Reversal*1,Rending Volley*3|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 3,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Rending Volley for Make Disappear (creature removal: they play many creatures)",
+      "+Rending Volley for Make Disappear (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Fire Prophecy*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Fire Prophecy": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Hullbreaker Horror*1,Narset's Reversal*2,Rending Volley*1|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 1,
+      "Narset's Reversal": 2,
+      "Hullbreaker Horror": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)",
+      "+Hullbreaker Horror for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*1|out:Fire Prophecy*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Fire Prophecy": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Fire Prophecy*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Fire Prophecy": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Fire Prophecy*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Fire Prophecy": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Mystical Dispute*2,Narset's Reversal*1,Shark Typhoon*3|out:Fiery Impulse*3,Fire Prophecy*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Disdainful Stroke": 1,
+      "Shark Typhoon": 3,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Fire Prophecy": 4,
+      "Fiery Impulse": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Fire Prophecy (counterspell: they rely on key spells)",
+      "+Shark Typhoon for Fire Prophecy (better in this matchup)",
+      "+Shark Typhoon for Fiery Impulse (better in this matchup)",
+      "+Shark Typhoon for Fiery Impulse (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Narset's Reversal*1,Rending Volley*3|out:Make Disappear*3,Spell Pierce*1",
+     "in": {
+      "Rending Volley": 3,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "Make Disappear": 3
+     },
+     "reasons": [
+      "+Rending Volley for Spell Pierce (creature removal: they play many creatures)",
+      "+Rending Volley for Make Disappear (creature removal: they play many creatures)",
+      "+Rending Volley for Make Disappear (creature removal: they play many creatures)",
+      "+Narset's Reversal for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Fire Prophecy*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Fire Prophecy": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Fire Prophecy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

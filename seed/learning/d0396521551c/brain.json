@@ -368,5 +368,229 @@
   "Shambling Ghast": 1,
   "Endurance": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Collective Brutality*1|out:Cling to Dust*1",
+     "in": {
+      "Collective Brutality": 1
+     },
+     "out": {
+      "Cling to Dust": 1
+     },
+     "reasons": [
+      "+Collective Brutality for Cling to Dust (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Collective Brutality*1|out:Cling to Dust*1",
+     "in": {
+      "Collective Brutality": 1
+     },
+     "out": {
+      "Cling to Dust": 1
+     },
+     "reasons": [
+      "+Collective Brutality for Cling to Dust (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 4,
+     "wins": 3
+    },
+    {
+     "id": "in:Pithing Needle*1|out:Cling to Dust*1",
+     "in": {
+      "Pithing Needle": 1
+     },
+     "out": {
+      "Cling to Dust": 1
+     },
+     "reasons": [
+      "+Pithing Needle for Cling to Dust (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)": {
+   "plans": [
+    {
+     "id": "in:Collective Brutality*1|out:Thoughtseize*1",
+     "in": {
+      "Collective Brutality": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Collective Brutality for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Collective Brutality*1|out:Thoughtseize*1",
+     "in": {
+      "Collective Brutality": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Collective Brutality for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pithing Needle*1|out:Cling to Dust*1",
+     "in": {
+      "Pithing Needle": 1
+     },
+     "out": {
+      "Cling to Dust": 1
+     },
+     "reasons": [
+      "+Pithing Needle for Cling to Dust (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pithing Needle*1|out:Cling to Dust*1",
+     "in": {
+      "Pithing Needle": 1
+     },
+     "out": {
+      "Cling to Dust": 1
+     },
+     "reasons": [
+      "+Pithing Needle for Cling to Dust (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Collective Brutality*1|out:Thoughtseize*1",
+     "in": {
+      "Collective Brutality": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Collective Brutality for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

@@ -410,5 +410,305 @@
   "Slumbering Trudge": 38,
   "Fanatic of Rhonas": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Dismember*1,Hooting Mandrills*1,Hope of Ghirapur*4,Into the Flood Maw*1|out:Consign to Memory*4,Pact of Negation*3",
+     "in": {
+      "Dismember": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Hope of Ghirapur": 4
+     },
+     "out": {
+      "Consign to Memory": 4,
+      "Pact of Negation": 3
+     },
+     "reasons": [
+      "+Dismember for Consign to Memory (creature removal: they play many creatures)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Dismember*1,Hooting Mandrills*1,Hope of Ghirapur*4,Into the Flood Maw*1|out:Consign to Memory*4,Pact of Negation*3",
+     "in": {
+      "Dismember": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Hope of Ghirapur": 4
+     },
+     "out": {
+      "Consign to Memory": 4,
+      "Pact of Negation": 3
+     },
+     "reasons": [
+      "+Dismember for Consign to Memory (creature removal: they play many creatures)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dismember*1,Hooting Mandrills*1,Hope of Ghirapur*3,Into the Flood Maw*1,Natural State*1|out:Consign to Memory*4,Pact of Negation*3",
+     "in": {
+      "Natural State": 1,
+      "Dismember": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Hope of Ghirapur": 3
+     },
+     "out": {
+      "Consign to Memory": 4,
+      "Pact of Negation": 3
+     },
+     "reasons": [
+      "+Natural State for Consign to Memory (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Dismember for Consign to Memory (creature removal: they play many creatures)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dismember*1,Hooting Mandrills*1,Hope of Ghirapur*1,Into the Flood Maw*1|out:Consign to Memory*4",
+     "in": {
+      "Dismember": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Hope of Ghirapur": 1
+     },
+     "out": {
+      "Consign to Memory": 4
+     },
+     "reasons": [
+      "+Dismember for Consign to Memory (creature removal: they play many creatures)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Consign to Memory (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Endurance*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Endurance": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Endurance (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Endurance*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Endurance": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Endurance (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Planar Genesis*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Planar Genesis": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Planar Genesis (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Planar Genesis*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Planar Genesis": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Planar Genesis (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Dismember*1,Hooting Mandrills*1,Hope of Ghirapur*3,Into the Flood Maw*1,Natural State*1|out:Consign to Memory*4,Pact of Negation*3",
+     "in": {
+      "Natural State": 1,
+      "Dismember": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Hope of Ghirapur": 3
+     },
+     "out": {
+      "Consign to Memory": 4,
+      "Pact of Negation": 3
+     },
+     "reasons": [
+      "+Natural State for Consign to Memory (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Dismember for Consign to Memory (creature removal: they play many creatures)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)",
+      "+Hope of Ghirapur for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2|out:Planar Genesis*2",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Planar Genesis": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Planar Genesis (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Planar Genesis (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2|out:Planar Genesis*2",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Planar Genesis": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Planar Genesis (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Planar Genesis (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Dismember*1,Hooting Mandrills*1,Hope of Ghirapur*1,Into the Flood Maw*1|out:Consign to Memory*4",
+     "in": {
+      "Dismember": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Hope of Ghirapur": 1
+     },
+     "out": {
+      "Consign to Memory": 4
+     },
+     "reasons": [
+      "+Dismember for Consign to Memory (creature removal: they play many creatures)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Hope of Ghirapur for Consign to Memory (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

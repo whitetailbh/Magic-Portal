@@ -421,5 +421,483 @@
   "Insect Token": 24,
   "Zur, Eternal Schemer": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Ral, Crackling Wit*2,Sear*2,Slagstorm*1,Torpor Orb*1|out:It'll Quench Ya!*2,Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Slagstorm": 1,
+      "Annul": 1,
+      "Sear": 2,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Ral, Crackling Wit*2,Sear*2,Slagstorm*1,Torpor Orb*1|out:It'll Quench Ya!*2,Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Slagstorm": 1,
+      "Annul": 1,
+      "Sear": 2,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ral, Crackling Wit*2,Sear*1,Soul-Guide Lantern*2,Torpor Orb*1|out:It'll Quench Ya!*2,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Sear": 1,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Spell Snare (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Spell Snare (graveyard hate: they use their graveyard)",
+      "+Sear for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ral, Crackling Wit*2,Sear*2,Slagstorm*1,Torpor Orb*1|out:It'll Quench Ya!*1,Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Slagstorm": 1,
+      "Sear": 2,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Broadside Barrage*1,Ral, Crackling Wit*2,Sear*2,Slagstorm*1,Torpor Orb*1|out:It'll Quench Ya!*2,Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Slagstorm": 1,
+      "Sear": 2,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2,
+      "Broadside Barrage": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Broadside Barrage for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sear*2,Slagstorm*1,Torpor Orb*1|out:Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*1",
+     "in": {
+      "Slagstorm": 1,
+      "Sear": 2,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 1
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*2,Spell Pierce*1|out:Firebending Lesson*3",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*2,Spell Pierce*1|out:Firebending Lesson*3",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Soul-Guide Lantern*2|out:Accumulate Wisdom*2,Spell Snare*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Annul": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 2,
+      "Spell Snare": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Annul": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Annul for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1,Spell Pierce*1|out:Firebending Lesson*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ral, Crackling Wit*2,Sear*1,Soul-Guide Lantern*2,Torpor Orb*1|out:It'll Quench Ya!*2,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Sear": 1,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Spell Snare (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Spell Snare (graveyard hate: they use their graveyard)",
+      "+Sear for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Soul-Guide Lantern*2|out:Accumulate Wisdom*2,Spell Snare*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Annul": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 2,
+      "Spell Snare": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ral, Crackling Wit*2,Sear*2,Slagstorm*1,Torpor Orb*1|out:It'll Quench Ya!*1,Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Slagstorm": 1,
+      "Sear": 2,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Annul*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Annul": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Annul for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Broadside Barrage*1,Ral, Crackling Wit*2,Sear*2,Slagstorm*1,Torpor Orb*1|out:It'll Quench Ya!*2,Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*2",
+     "in": {
+      "Slagstorm": 1,
+      "Sear": 2,
+      "Torpor Orb": 1,
+      "Ral, Crackling Wit": 2,
+      "Broadside Barrage": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 2,
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for Three Steps Ahead (better in this matchup)",
+      "+Ral, Crackling Wit for It'll Quench Ya! (better in this matchup)",
+      "+Broadside Barrage for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sear*2,Slagstorm*1,Torpor Orb*1|out:Soul-Guide Lantern*1,Spell Snare*2,Three Steps Ahead*1",
+     "in": {
+      "Slagstorm": 1,
+      "Sear": 2,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Spell Snare": 2,
+      "Three Steps Ahead": 1
+     },
+     "reasons": [
+      "+Slagstorm for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Torpor Orb for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)": {
+   "plans": [
+    {
+     "id": "in:Flashfreeze*1,Spell Pierce*1|out:Firebending Lesson*1,Soul-Guide Lantern*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Flashfreeze": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Firebending Lesson": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Soul-Guide Lantern (counterspell: they rely on key spells)",
+      "+Flashfreeze for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1,Spell Pierce*1|out:Firebending Lesson*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Flashfreeze*1,Spell Pierce*1|out:Firebending Lesson*1,Soul-Guide Lantern*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Flashfreeze": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Firebending Lesson": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Soul-Guide Lantern (counterspell: they rely on key spells)",
+      "+Flashfreeze for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

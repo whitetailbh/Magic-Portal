@@ -422,5 +422,291 @@
   "Thundertrap Trainer": 3,
   "Atraxa, Grand Unifier": 14
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Disruptor Flute*1,Mystical Dispute*1|out:Supreme Verdict*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disruptor Flute": 1
+     },
+     "out": {
+      "Supreme Verdict": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Supreme Verdict (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disruptor Flute*1,Mystical Dispute*1|out:Supreme Verdict*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disruptor Flute": 1
+     },
+     "out": {
+      "Supreme Verdict": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Supreme Verdict (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Supreme Verdict*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-1",
+     "games": 2,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*2,Temporary Lockdown*1|out:Supreme Verdict*1,Teferi, Time Raveler*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 4,
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)",
+      "+Temporary Lockdown for Teferi, Time Raveler (better in this matchup)",
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*1|out:Teferi, Time Raveler*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 3,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*3,Temporary Lockdown*1|out:Supreme Verdict*2,Teferi, Time Raveler*4",
+     "in": {
+      "Mystical Dispute": 3,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 4,
+      "Supreme Verdict": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)",
+      "+Temporary Lockdown for Supreme Verdict (better in this matchup)",
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*3,Temporary Lockdown*1|out:Supreme Verdict*2,Teferi, Time Raveler*4",
+     "in": {
+      "Mystical Dispute": 3,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 4,
+      "Supreme Verdict": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)",
+      "+Temporary Lockdown for Supreme Verdict (better in this matchup)",
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Supreme Verdict*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*1|out:Teferi, Time Raveler*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Supreme Verdict*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*2,Temporary Lockdown*1|out:Supreme Verdict*1,Teferi, Time Raveler*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 4,
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)",
+      "+Temporary Lockdown for Teferi, Time Raveler (better in this matchup)",
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Disruptor Flute*1,Mystical Dispute*1|out:Teferi, Time Raveler*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Disruptor Flute": 1,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Disruptor Flute for Teferi, Time Raveler (better in this matchup)",
+      "+Celestial Purge for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

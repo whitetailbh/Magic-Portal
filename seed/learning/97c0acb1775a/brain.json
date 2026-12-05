@@ -386,5 +386,260 @@
   "Fauna Shaman": 4,
   "Wildgrowth Walker": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Crackling Drake*2,Mystical Dispute*2,Negate*1,Young Pyromancer*2|out:Fiery Impulse*1,Lightning Axe*3,Prismari Command*2,Torch the Tower*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Young Pyromancer": 2,
+      "Negate": 1,
+      "Crackling Drake": 2
+     },
+     "out": {
+      "Lightning Axe": 3,
+      "Torch the Tower": 1,
+      "Prismari Command": 2,
+      "Fiery Impulse": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Young Pyromancer for Lightning Axe (better in this matchup)",
+      "+Young Pyromancer for Torch the Tower (better in this matchup)",
+      "+Negate for Prismari Command (counterspell: they rely on key spells)",
+      "+Crackling Drake for Prismari Command (better in this matchup)",
+      "+Crackling Drake for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Crackling Drake*2,Mystical Dispute*2,Negate*1,Young Pyromancer*2|out:Fiery Impulse*1,Lightning Axe*3,Prismari Command*2,Torch the Tower*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Young Pyromancer": 2,
+      "Negate": 1,
+      "Crackling Drake": 2
+     },
+     "out": {
+      "Lightning Axe": 3,
+      "Torch the Tower": 1,
+      "Prismari Command": 2,
+      "Fiery Impulse": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Young Pyromancer for Lightning Axe (better in this matchup)",
+      "+Young Pyromancer for Torch the Tower (better in this matchup)",
+      "+Negate for Prismari Command (counterspell: they rely on key spells)",
+      "+Crackling Drake for Prismari Command (better in this matchup)",
+      "+Crackling Drake for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Crackling Drake*2,Mystical Dispute*2,Narset's Reversal*1,Young Pyromancer*2|out:Fiery Impulse*1,Lightning Axe*3,Prismari Command*2,Torch the Tower*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Crackling Drake": 2,
+      "Young Pyromancer": 2,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Lightning Axe": 3,
+      "Torch the Tower": 1,
+      "Prismari Command": 2,
+      "Fiery Impulse": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Crackling Drake for Lightning Axe (better in this matchup)",
+      "+Crackling Drake for Torch the Tower (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Crackling Drake*2,Mystical Dispute*2,Narset's Reversal*1,Young Pyromancer*2|out:Fiery Impulse*1,Lightning Axe*3,Prismari Command*2,Torch the Tower*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Crackling Drake": 2,
+      "Young Pyromancer": 2,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Lightning Axe": 3,
+      "Torch the Tower": 1,
+      "Prismari Command": 2,
+      "Fiery Impulse": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Crackling Drake for Lightning Axe (better in this matchup)",
+      "+Crackling Drake for Torch the Tower (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 4,
+     "wins": 3
+    },
+    {
+     "id": "in:Unlicensed Hearse*1|out:Treasure Cruise*1",
+     "in": {
+      "Unlicensed Hearse": 1
+     },
+     "out": {
+      "Treasure Cruise": 1
+     },
+     "reasons": [
+      "+Unlicensed Hearse for Treasure Cruise (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Unlicensed Hearse*1|out:Treasure Cruise*1",
+     "in": {
+      "Unlicensed Hearse": 1
+     },
+     "out": {
+      "Treasure Cruise": 1
+     },
+     "reasons": [
+      "+Unlicensed Hearse for Treasure Cruise (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Crackling Drake*2,Mystical Dispute*2,Narset's Reversal*1,Young Pyromancer*2|out:Fiery Impulse*1,Lightning Axe*3,Prismari Command*2,Torch the Tower*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Crackling Drake": 2,
+      "Young Pyromancer": 2,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Lightning Axe": 3,
+      "Torch the Tower": 1,
+      "Prismari Command": 2,
+      "Fiery Impulse": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Crackling Drake for Lightning Axe (better in this matchup)",
+      "+Crackling Drake for Torch the Tower (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Crackling Drake*2,Mystical Dispute*2,Narset's Reversal*1,Young Pyromancer*2|out:Fiery Impulse*1,Lightning Axe*3,Prismari Command*2,Torch the Tower*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Crackling Drake": 2,
+      "Young Pyromancer": 2,
+      "Narset's Reversal": 1
+     },
+     "out": {
+      "Lightning Axe": 3,
+      "Torch the Tower": 1,
+      "Prismari Command": 2,
+      "Fiery Impulse": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Lightning Axe (counterspell: they rely on key spells)",
+      "+Crackling Drake for Lightning Axe (better in this matchup)",
+      "+Crackling Drake for Torch the Tower (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Young Pyromancer for Prismari Command (better in this matchup)",
+      "+Narset's Reversal for Fiery Impulse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

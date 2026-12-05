@@ -366,5 +366,429 @@
   "Promising Vein": 8,
   "Icetill Explorer": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Deceit*1,Spell Snare*1|out:Bounce Off*1,Sunderflock*1",
+     "in": {
+      "Spell Snare": 1,
+      "Deceit": 1
+     },
+     "out": {
+      "Bounce Off": 1,
+      "Sunderflock": 1
+     },
+     "reasons": [
+      "+Spell Snare for Bounce Off (counterspell: they rely on key spells)",
+      "+Deceit for Sunderflock (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Deceit*1,Spell Snare*1|out:Bounce Off*1,Sunderflock*1",
+     "in": {
+      "Spell Snare": 1,
+      "Deceit": 1
+     },
+     "out": {
+      "Bounce Off": 1,
+      "Sunderflock": 1
+     },
+     "reasons": [
+      "+Spell Snare for Bounce Off (counterspell: they rely on key spells)",
+      "+Deceit for Sunderflock (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*2,Sear*2|out:Ashling, Rekindled*3,Deceit*1",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 2
+     },
+     "out": {
+      "Ashling, Rekindled": 3,
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Ashling, Rekindled (sweeper: they go wide with creatures)",
+      "+Sear for Ashling, Rekindled (creature removal: they play many creatures)",
+      "+Pyroclasm for Ashling, Rekindled (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1,Sear*1|out:Ashling, Rekindled*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Sear": 1
+     },
+     "out": {
+      "Ashling, Rekindled": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Ashling, Rekindled (sweeper: they go wide with creatures)",
+      "+Sear for Ashling, Rekindled (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*2,Sear*2|out:Ashling, Rekindled*3,Deceit*1",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 2
+     },
+     "out": {
+      "Ashling, Rekindled": 3,
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Ashling, Rekindled (sweeper: they go wide with creatures)",
+      "+Sear for Ashling, Rekindled (creature removal: they play many creatures)",
+      "+Pyroclasm for Ashling, Rekindled (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1,Sear*1|out:Ashling, Rekindled*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Sear": 1
+     },
+     "out": {
+      "Ashling, Rekindled": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Ashling, Rekindled (sweeper: they go wide with creatures)",
+      "+Sear for Ashling, Rekindled (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Snare*1|out:Deceit*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Spell Snare for Deceit (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Sear*1|out:Deceit*1",
+     "in": {
+      "Sear": 1
+     },
+     "out": {
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Sear for Deceit (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sear*1,Soul-Guide Lantern*2|out:Deceit*3",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Sear": 1
+     },
+     "out": {
+      "Deceit": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Deceit (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Deceit (graveyard hate: they use their graveyard)",
+      "+Sear for Deceit (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Sear*1|out:Deceit*1",
+     "in": {
+      "Sear": 1
+     },
+     "out": {
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Sear for Deceit (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sear*1,Soul-Guide Lantern*2|out:Deceit*3",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Sear": 1
+     },
+     "out": {
+      "Deceit": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Deceit (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Deceit (graveyard hate: they use their graveyard)",
+      "+Sear for Deceit (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyroclasm*3,Sear*2|out:Deceit*3,Sunderflock*2",
+     "in": {
+      "Pyroclasm": 3,
+      "Sear": 2
+     },
+     "out": {
+      "Deceit": 3,
+      "Sunderflock": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)",
+      "+Pyroclasm for Sunderflock (sweeper: they go wide with creatures)",
+      "+Sear for Sunderflock (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyroclasm*2,Sear*1|out:Deceit*3",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 1
+     },
+     "out": {
+      "Deceit": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)",
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*3,Sear*2|out:Deceit*3,Wistfulness*2",
+     "in": {
+      "Pyroclasm": 3,
+      "Sear": 2
+     },
+     "out": {
+      "Deceit": 3,
+      "Wistfulness": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)",
+      "+Pyroclasm for Wistfulness (sweeper: they go wide with creatures)",
+      "+Sear for Wistfulness (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Snare*1|out:Deceit*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Spell Snare for Deceit (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Snare*1|out:Deceit*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Spell Snare for Deceit (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Spell Snare*1|out:Deceit*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Deceit": 1
+     },
+     "reasons": [
+      "+Spell Snare for Deceit (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*3,Sear*2|out:Deceit*3,Sunderflock*2",
+     "in": {
+      "Pyroclasm": 3,
+      "Sear": 2
+     },
+     "out": {
+      "Deceit": 3,
+      "Sunderflock": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)",
+      "+Pyroclasm for Sunderflock (sweeper: they go wide with creatures)",
+      "+Sear for Sunderflock (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*2,Sear*1|out:Deceit*3",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 1
+     },
+     "out": {
+      "Deceit": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)",
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*3,Sear*2|out:Deceit*3,Wistfulness*2",
+     "in": {
+      "Pyroclasm": 3,
+      "Sear": 2
+     },
+     "out": {
+      "Deceit": 3,
+      "Wistfulness": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Pyroclasm for Deceit (sweeper: they go wide with creatures)",
+      "+Sear for Deceit (creature removal: they play many creatures)",
+      "+Pyroclasm for Wistfulness (sweeper: they go wide with creatures)",
+      "+Sear for Wistfulness (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

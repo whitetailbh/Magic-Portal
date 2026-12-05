@@ -424,5 +424,525 @@
   "Mossborn Hydra": 24,
   "Doomsday Excruciator": 18
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Sandman, Shifting Scoundrel*1,Sear*1,Songcrafter Mage*1,Soul-Guide Lantern*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Sear": 1,
+      "Songcrafter Mage": 1,
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Spell Snare (graveyard hate: they use their graveyard)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Songcrafter Mage for Spider-Sense (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Spider-Sense (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Sandman, Shifting Scoundrel*1,Sear*1,Songcrafter Mage*1,Soul-Guide Lantern*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Sear": 1,
+      "Songcrafter Mage": 1,
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Spell Snare (graveyard hate: they use their graveyard)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Songcrafter Mage for Spider-Sense (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Spider-Sense (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sandman, Shifting Scoundrel*1,Sear*1,Songcrafter Mage*1,Surrak, Elusive Hunter*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Sear": 1,
+      "Songcrafter Mage": 1,
+      "Sandman, Shifting Scoundrel": 1,
+      "Surrak, Elusive Hunter": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Songcrafter Mage for Spell Snare (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Spider-Sense (better in this matchup)",
+      "+Surrak, Elusive Hunter for Spider-Sense (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1,Sandman, Shifting Scoundrel*1,Sear*1,Songcrafter Mage*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Sear": 1,
+      "Pyroclasm": 1,
+      "Songcrafter Mage": 1,
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Songcrafter Mage for Spider-Sense (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Spider-Sense (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Heritage Reclamation*1,Pyroclasm*2,Sear*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 1,
+      "Heritage Reclamation": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Pyroclasm for Spider-Sense (sweeper: they go wide with creatures)",
+      "+Heritage Reclamation for Spider-Sense (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*3,Sear*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Pyroclasm": 3,
+      "Sear": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Sear for Spider-Sense (creature removal: they play many creatures)",
+      "+Pyroclasm for Spider-Sense (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Sandman, Shifting Scoundrel*1,Sear*1,Songcrafter Mage*1,Surrak, Elusive Hunter*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Sear": 1,
+      "Songcrafter Mage": 1,
+      "Sandman, Shifting Scoundrel": 1,
+      "Surrak, Elusive Hunter": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Songcrafter Mage for Spell Snare (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Spider-Sense (better in this matchup)",
+      "+Surrak, Elusive Hunter for Spider-Sense (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1,Sandman, Shifting Scoundrel*1,Sear*1,Songcrafter Mage*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Sear": 1,
+      "Pyroclasm": 1,
+      "Songcrafter Mage": 1,
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Songcrafter Mage for Spider-Sense (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Spider-Sense (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Heritage Reclamation*1,Pyroclasm*2,Sear*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 1,
+      "Heritage Reclamation": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Pyroclasm for Spider-Sense (sweeper: they go wide with creatures)",
+      "+Heritage Reclamation for Spider-Sense (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Heritage Reclamation*2|out:Mightform Harmonizer*2",
+     "in": {
+      "Heritage Reclamation": 2
+     },
+     "out": {
+      "Mightform Harmonizer": 2
+     },
+     "reasons": [
+      "+Heritage Reclamation for Mightform Harmonizer (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Heritage Reclamation for Mightform Harmonizer (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Heritage Reclamation*2|out:Mightform Harmonizer*2",
+     "in": {
+      "Heritage Reclamation": 2
+     },
+     "out": {
+      "Mightform Harmonizer": 2
+     },
+     "reasons": [
+      "+Heritage Reclamation for Mightform Harmonizer (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Heritage Reclamation for Mightform Harmonizer (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*2,Spell Pierce*2|out:Burst Lightning*3,Sear*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 2
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Sear (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Heritage Reclamation*1,Quantum Riddler*1,Songcrafter Mage*1,Soul-Guide Lantern*2,Spell Pierce*2|out:Burst Lightning*3,Sear*3,Thunder Magic*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 2,
+      "Heritage Reclamation": 1,
+      "Songcrafter Mage": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 3,
+      "Thunder Magic": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Heritage Reclamation for Sear (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Sear (counterspell: they rely on key spells)",
+      "+Songcrafter Mage for Sear (better in this matchup)",
+      "+Quantum Riddler for Thunder Magic (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyroclasm*2,Sear*1,Soul-Guide Lantern*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Pyroclasm for Spider-Sense (sweeper: they go wide with creatures)",
+      "+Soul-Guide Lantern for Spider-Sense (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Quantum Riddler*1,Sandman, Shifting Scoundrel*1,Songcrafter Mage*1,Soul-Guide Lantern*2,Spell Pierce*2|out:Burst Lightning*3,Sear*3,Thunder Magic*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 2,
+      "Songcrafter Mage": 1,
+      "Quantum Riddler": 1,
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 3,
+      "Thunder Magic": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Sear (counterspell: they rely on key spells)",
+      "+Songcrafter Mage for Sear (better in this matchup)",
+      "+Quantum Riddler for Sear (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Thunder Magic (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Heritage Reclamation*1,Soul-Guide Lantern*2,Spell Pierce*1|out:Burst Lightning*3,Sear*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 1,
+      "Heritage Reclamation": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Heritage Reclamation for Sear (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*2,Spell Pierce*2|out:Burst Lightning*3,Sear*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 2
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Sear (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Heritage Reclamation*1,Quantum Riddler*1,Songcrafter Mage*1,Soul-Guide Lantern*2,Spell Pierce*2|out:Burst Lightning*3,Sear*3,Thunder Magic*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 2,
+      "Heritage Reclamation": 1,
+      "Songcrafter Mage": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 3,
+      "Thunder Magic": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Heritage Reclamation for Sear (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Sear (counterspell: they rely on key spells)",
+      "+Songcrafter Mage for Sear (better in this matchup)",
+      "+Quantum Riddler for Thunder Magic (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*3,Sear*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Pyroclasm": 3,
+      "Sear": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Sear for Spider-Sense (creature removal: they play many creatures)",
+      "+Pyroclasm for Spider-Sense (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*2,Sear*1,Soul-Guide Lantern*1|out:Spell Snare*2,Spider-Sense*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Sear": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Spider-Sense": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Spell Snare (sweeper: they go wide with creatures)",
+      "+Sear for Spell Snare (creature removal: they play many creatures)",
+      "+Pyroclasm for Spider-Sense (sweeper: they go wide with creatures)",
+      "+Soul-Guide Lantern for Spider-Sense (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Quantum Riddler*1,Sandman, Shifting Scoundrel*1,Songcrafter Mage*1,Soul-Guide Lantern*2,Spell Pierce*2|out:Burst Lightning*3,Sear*3,Thunder Magic*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 2,
+      "Songcrafter Mage": 1,
+      "Quantum Riddler": 1,
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 3,
+      "Thunder Magic": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Sear (counterspell: they rely on key spells)",
+      "+Songcrafter Mage for Sear (better in this matchup)",
+      "+Quantum Riddler for Sear (better in this matchup)",
+      "+Sandman, Shifting Scoundrel for Thunder Magic (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Heritage Reclamation*1,Soul-Guide Lantern*2,Spell Pierce*1|out:Burst Lightning*3,Sear*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spell Pierce": 1,
+      "Heritage Reclamation": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Sear": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Burst Lightning (counterspell: they rely on key spells)",
+      "+Heritage Reclamation for Sear (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

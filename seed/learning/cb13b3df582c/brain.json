@@ -387,5 +387,340 @@
   "Sentinel of the Nameless City": 24,
   "Cenote Scout": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Arboreal Grazer*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Thought Distortion*1,Ugin, the Spirit Dragon*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Thought Distortion": 1,
+      "Ugin, the Spirit Dragon": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)",
+      "+Ugin, the Spirit Dragon for Emergent Ultimatum (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1,Thought Distortion*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Thought Distortion": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)",
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Thought Distortion*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Thought Distortion": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Arboreal Grazer*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1,Thought Distortion*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Thought Distortion": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)",
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Adam Edelson (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Thought Distortion*1,Ugin, the Spirit Dragon*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Thought Distortion": 1,
+      "Ugin, the Spirit Dragon": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)",
+      "+Ugin, the Spirit Dragon for Emergent Ultimatum (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Thought Distortion*1|out:Arboreal Grazer*1,Emergent Ultimatum*1",
+     "in": {
+      "Mystical Dispute": 1,
+      "Thought Distortion": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)",
+      "+Thought Distortion for Arboreal Grazer (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Thought Distortion*1|out:Arboreal Grazer*1,Emergent Ultimatum*1",
+     "in": {
+      "Mystical Dispute": 1,
+      "Thought Distortion": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)",
+      "+Thought Distortion for Arboreal Grazer (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ritual of Soot*1,Sphinx of the Final Word*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Ritual of Soot": 1,
+      "Sphinx of the Final Word": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Ritual of Soot for Emergent Ultimatum (sweeper: they go wide with creatures)",
+      "+Sphinx of the Final Word for Emergent Ultimatum (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Ritual of Soot*1,Sphinx of the Final Word*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Ritual of Soot": 1,
+      "Sphinx of the Final Word": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Ritual of Soot for Emergent Ultimatum (sweeper: they go wide with creatures)",
+      "+Sphinx of the Final Word for Emergent Ultimatum (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Thought Distortion*1,Ugin, the Spirit Dragon*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Thought Distortion": 1,
+      "Ugin, the Spirit Dragon": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)",
+      "+Ugin, the Spirit Dragon for Emergent Ultimatum (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Thought Distortion*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Thought Distortion": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Thought Distortion for Emergent Ultimatum (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

@@ -382,5 +382,314 @@
   "Thalia, Guardian of Thraben": 4,
   "Light-Paws, Emperor's Voice": 40
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2|out:Archdruid's Charm*2",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Archdruid's Charm": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2|out:Archdruid's Charm*2",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Archdruid's Charm": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*2|out:Arboreal Grazer*1,Chandra, Hope's Beacon*1",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Chandra, Hope's Beacon": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Chandra, Hope's Beacon (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*2,Zacama, Primal Calamity*1|out:Arboreal Grazer*1,Chandra, Hope's Beacon*1,Emergent Ultimatum*1",
+     "in": {
+      "Zacama, Primal Calamity": 1,
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Chandra, Hope's Beacon": 1,
+      "Emergent Ultimatum": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Zacama, Primal Calamity for Chandra, Hope's Beacon (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Auras — Benton Madsen (Pro Tour Phyrexia, 2)": {
+   "plans": [
+    {
+     "id": "in:Zacama, Primal Calamity*1|out:Chandra, Hope's Beacon*1",
+     "in": {
+      "Zacama, Primal Calamity": 1
+     },
+     "out": {
+      "Chandra, Hope's Beacon": 1
+     },
+     "reasons": [
+      "+Zacama, Primal Calamity for Chandra, Hope's Beacon (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Zacama, Primal Calamity*1|out:Chandra, Hope's Beacon*1",
+     "in": {
+      "Zacama, Primal Calamity": 1
+     },
+     "out": {
+      "Chandra, Hope's Beacon": 1
+     },
+     "reasons": [
+      "+Zacama, Primal Calamity for Chandra, Hope's Beacon (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Arboreal Grazer*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Archdruid's Charm*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Archdruid's Charm": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Arboreal Grazer*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2|out:Arboreal Grazer*1,Chandra, Hope's Beacon*1",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Chandra, Hope's Beacon": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Chandra, Hope's Beacon (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Mystical Dispute*2,Voyaging Satyr*2|out:Archdruid's Charm*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Voyaging Satyr": 2
+     },
+     "out": {
+      "Archdruid's Charm": 4
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)",
+      "+Voyaging Satyr for Archdruid's Charm (better in this matchup)",
+      "+Voyaging Satyr for Archdruid's Charm (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2,Zacama, Primal Calamity*1|out:Arboreal Grazer*1,Chandra, Hope's Beacon*1,Emergent Ultimatum*1",
+     "in": {
+      "Zacama, Primal Calamity": 1,
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Chandra, Hope's Beacon": 1,
+      "Emergent Ultimatum": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Zacama, Primal Calamity for Chandra, Hope's Beacon (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Emergent Ultimatum (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Archdruid's Charm*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Archdruid's Charm": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2,Voyaging Satyr*2|out:Archdruid's Charm*4",
+     "in": {
+      "Mystical Dispute": 2,
+      "Voyaging Satyr": 2
+     },
+     "out": {
+      "Archdruid's Charm": 4
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)",
+      "+Voyaging Satyr for Archdruid's Charm (better in this matchup)",
+      "+Voyaging Satyr for Archdruid's Charm (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

@@ -381,5 +381,324 @@
   "Surrak, Elusive Hunter": 34,
   "Plains": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Cryogen Relic*1,Disdainful Stroke*1,Pawpatch Formation*1,Soul-Guide Lantern*1,The Legend of Kuruk*1,The Unagi of Kyoshi Island*1|out:Roaring Furnace // Steaming Sauna*3,Torch the Tower*4",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Soul-Guide Lantern": 1,
+      "Pawpatch Formation": 1,
+      "Annul": 1,
+      "Cryogen Relic": 1,
+      "The Unagi of Kyoshi Island": 1,
+      "The Legend of Kuruk": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 3,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Torch the Tower (counterspell: they rely on key spells)",
+      "+Cryogen Relic for Torch the Tower (better in this matchup)",
+      "+The Unagi of Kyoshi Island for Torch the Tower (better in this matchup)",
+      "+The Legend of Kuruk for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Stock Up*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Roaring Furnace // Steaming Sauna (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1|out:Stock Up*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Roaring Furnace // Steaming Sauna (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Pyroclasm*1|out:Stock Up*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyroclasm*1|out:Stock Up*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Cryogen Relic*1,Disdainful Stroke*1,Pawpatch Formation*1,Soul-Guide Lantern*1,The Legend of Kuruk*1,The Unagi of Kyoshi Island*1|out:Roaring Furnace // Steaming Sauna*3,Torch the Tower*4",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Soul-Guide Lantern": 1,
+      "Pawpatch Formation": 1,
+      "Annul": 1,
+      "Cryogen Relic": 1,
+      "The Unagi of Kyoshi Island": 1,
+      "The Legend of Kuruk": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 3,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Torch the Tower (counterspell: they rely on key spells)",
+      "+Cryogen Relic for Torch the Tower (better in this matchup)",
+      "+The Unagi of Kyoshi Island for Torch the Tower (better in this matchup)",
+      "+The Legend of Kuruk for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Pawpatch Formation*1|out:Roaring Furnace // Steaming Sauna*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Roaring Furnace // Steaming Sauna (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Pawpatch Formation*1|out:Roaring Furnace // Steaming Sauna*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Roaring Furnace // Steaming Sauna (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1,Pyroclasm*1|out:Stock Up*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Stock Up*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

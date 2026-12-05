@@ -370,5 +370,461 @@
   "Thundertrap Trainer": 4,
   "Restless Anchorage": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1,Seam Rip*1|out:Starfield Shepherd*2",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "Seam Rip": 1
+     },
+     "out": {
+      "Starfield Shepherd": 2
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Seam Rip for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyrrhic Strike*1,Seam Rip*1,The Theorist, Jace Beleren*1|out:Starfield Shepherd*3",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "The Theorist, Jace Beleren": 1,
+      "Seam Rip": 1
+     },
+     "out": {
+      "Starfield Shepherd": 3
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)",
+      "+The Theorist, Jace Beleren for Starfield Shepherd (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Seam Rip for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1,Seam Rip*1|out:Starfield Shepherd*2",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "Seam Rip": 1
+     },
+     "out": {
+      "Starfield Shepherd": 2
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Seam Rip for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyrrhic Strike*1,Seam Rip*1,The Theorist, Jace Beleren*1|out:Starfield Shepherd*3",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "The Theorist, Jace Beleren": 1,
+      "Seam Rip": 1
+     },
+     "out": {
+      "Starfield Shepherd": 3
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)",
+      "+The Theorist, Jace Beleren for Starfield Shepherd (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Seam Rip for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Starfield Shepherd*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Starfield Shepherd": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Pyrrhic Strike*1|out:Starfield Shepherd*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Starfield Shepherd": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Starfield Shepherd (graveyard hate: they use their graveyard)",
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Ghost Vacuum*1,Spell Pierce*1,Spider-Sense*1|out:Daydream*4,Erode*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 1,
+      "Spider-Sense": 1,
+      "Clarion Conqueror": 2
+     },
+     "out": {
+      "Daydream": 4,
+      "Erode": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Daydream (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)",
+      "+Clarion Conqueror for Daydream (better in this matchup)",
+      "+Clarion Conqueror for Erode (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Spell Pierce*1,Spider-Sense*1|out:Daydream*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Daydream": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Daydream (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Ghost Vacuum*1,Spell Pierce*1,Spider-Sense*1|out:Daydream*4,Erode*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 1,
+      "Spider-Sense": 1,
+      "Clarion Conqueror": 2
+     },
+     "out": {
+      "Daydream": 4,
+      "Erode": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Daydream (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)",
+      "+Clarion Conqueror for Daydream (better in this matchup)",
+      "+Clarion Conqueror for Erode (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Spell Pierce*1,Spider-Sense*1|out:Daydream*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Daydream": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Daydream (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1,Seam Rip*1|out:Steamcore Scholar*2",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "Seam Rip": 1
+     },
+     "out": {
+      "Steamcore Scholar": 2
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Steamcore Scholar (creature removal: they play many creatures)",
+      "+Seam Rip for Steamcore Scholar (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:Steamcore Scholar*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Steamcore Scholar": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Steamcore Scholar (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Guiding Hydra*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Guiding Hydra": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Guiding Hydra (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Steamcore Scholar*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Steamcore Scholar": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Steamcore Scholar (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1|out:Starfield Shepherd*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Starfield Shepherd": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1,Seam Rip*1|out:Steamcore Scholar*2",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "Seam Rip": 1
+     },
+     "out": {
+      "Steamcore Scholar": 2
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Steamcore Scholar (creature removal: they play many creatures)",
+      "+Seam Rip for Steamcore Scholar (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1|out:Steamcore Scholar*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Steamcore Scholar": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Steamcore Scholar (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Pyrrhic Strike*1|out:Starfield Shepherd*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Starfield Shepherd": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Starfield Shepherd (graveyard hate: they use their graveyard)",
+      "+Pyrrhic Strike for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Guiding Hydra*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Guiding Hydra": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Guiding Hydra (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UW Control — Arne Huschenbeth (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Spell Pierce*1,Spider-Sense*2|out:Daydream*4,Erode*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Spider-Sense": 2,
+      "Clarion Conqueror": 2
+     },
+     "out": {
+      "Daydream": 4,
+      "Erode": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)",
+      "+Clarion Conqueror for Daydream (better in this matchup)",
+      "+Clarion Conqueror for Erode (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Spell Pierce*1,Spider-Sense*2|out:Daydream*4,Erode*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Spider-Sense": 2,
+      "Clarion Conqueror": 2
+     },
+     "out": {
+      "Daydream": 4,
+      "Erode": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)",
+      "+Spider-Sense for Daydream (counterspell: they rely on key spells)",
+      "+Clarion Conqueror for Daydream (better in this matchup)",
+      "+Clarion Conqueror for Erode (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1|out:Steamcore Scholar*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Steamcore Scholar": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Steamcore Scholar (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

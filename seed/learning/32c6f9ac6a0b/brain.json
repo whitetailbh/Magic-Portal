@@ -393,5 +393,383 @@
   "Pawpatch Recruit": 2,
   "Monastery Swiftspear": 10
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Loran of the Third Path*1|out:Gix's Command*1,Tishana's Tidebinder*1",
+     "in": {
+      "Destroy Evil": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Loran of the Third Path for Tishana's Tidebinder (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Loran of the Third Path*1|out:Gix's Command*1,Tishana's Tidebinder*1",
+     "in": {
+      "Destroy Evil": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Loran of the Third Path for Tishana's Tidebinder (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Long Goodbye*1,Rest in Peace*1|out:No More Lies*2",
+     "in": {
+      "Long Goodbye": 1,
+      "Rest in Peace": 1
+     },
+     "out": {
+      "No More Lies": 2
+     },
+     "reasons": [
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Rest in Peace for No More Lies (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1|out:Duelist of the Mind*1,Gix's Command*1",
+     "in": {
+      "Long Goodbye": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Duelist of the Mind": 1
+     },
+     "reasons": [
+      "+Long Goodbye for Gix's Command (creature removal: they play many creatures)",
+      "+Destroy Evil for Duelist of the Mind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:5cc — Reid Duke (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*2|out:Cut Down*1,Gix's Command*1",
+     "in": {
+      "Negate": 2
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Negate for Gix's Command (counterspell: they rely on key spells)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1|out:Gix's Command*1",
+     "in": {
+      "Negate": 1
+     },
+     "out": {
+      "Gix's Command": 1
+     },
+     "reasons": [
+      "+Negate for Gix's Command (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Negate*2|out:Cut Down*1,Gix's Command*1",
+     "in": {
+      "Negate": 2
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Negate for Gix's Command (counterspell: they rely on key spells)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1|out:Gix's Command*1",
+     "in": {
+      "Negate": 1
+     },
+     "out": {
+      "Gix's Command": 1
+     },
+     "reasons": [
+      "+Negate for Gix's Command (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1,Loran of the Third Path*1|out:No More Lies*3",
+     "in": {
+      "Long Goodbye": 1,
+      "Destroy Evil": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1,Loran of the Third Path*1|out:No More Lies*3",
+     "in": {
+      "Long Goodbye": 1,
+      "Destroy Evil": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Knockout Blow*1,Long Goodbye*1,Loran of the Third Path*1,The Wandering Emperor*1|out:Aclazotz, Deepest Betrayal*1,No More Lies*3",
+     "in": {
+      "The Wandering Emperor": 1,
+      "Long Goodbye": 1,
+      "Loran of the Third Path": 1,
+      "Knockout Blow": 1
+     },
+     "out": {
+      "No More Lies": 3,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "reasons": [
+      "+The Wandering Emperor for No More Lies (life gain: they try to burn or race you)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Knockout Blow for Aclazotz, Deepest Betrayal (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1|out:No More Lies*2",
+     "in": {
+      "Long Goodbye": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "No More Lies": 2
+     },
+     "reasons": [
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Negate*2,Shrouded Shepherd*1|out:Cut Down*3,Gix's Command*1",
+     "in": {
+      "Negate": 2,
+      "Destroy Evil": 1,
+      "Shrouded Shepherd": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Cut Down": 3
+     },
+     "reasons": [
+      "+Negate for Gix's Command (counterspell: they rely on key spells)",
+      "+Destroy Evil for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)",
+      "+Shrouded Shepherd for Cut Down (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Negate*2,Shrouded Shepherd*1|out:Cut Down*3,Gix's Command*1",
+     "in": {
+      "Negate": 2,
+      "Destroy Evil": 1,
+      "Shrouded Shepherd": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Cut Down": 3
+     },
+     "reasons": [
+      "+Negate for Gix's Command (counterspell: they rely on key spells)",
+      "+Destroy Evil for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)",
+      "+Shrouded Shepherd for Cut Down (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Long Goodbye*1,Rest in Peace*1|out:No More Lies*2",
+     "in": {
+      "Long Goodbye": 1,
+      "Rest in Peace": 1
+     },
+     "out": {
+      "No More Lies": 2
+     },
+     "reasons": [
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Rest in Peace for No More Lies (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Knockout Blow*1,Long Goodbye*1,Loran of the Third Path*1,The Wandering Emperor*1|out:Aclazotz, Deepest Betrayal*1,No More Lies*3",
+     "in": {
+      "The Wandering Emperor": 1,
+      "Long Goodbye": 1,
+      "Loran of the Third Path": 1,
+      "Knockout Blow": 1
+     },
+     "out": {
+      "No More Lies": 3,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "reasons": [
+      "+The Wandering Emperor for No More Lies (life gain: they try to burn or race you)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Knockout Blow for Aclazotz, Deepest Betrayal (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1|out:Duelist of the Mind*1,Gix's Command*1",
+     "in": {
+      "Long Goodbye": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Duelist of the Mind": 1
+     },
+     "reasons": [
+      "+Long Goodbye for Gix's Command (creature removal: they play many creatures)",
+      "+Destroy Evil for Duelist of the Mind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1|out:No More Lies*2",
+     "in": {
+      "Long Goodbye": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "No More Lies": 2
+     },
+     "reasons": [
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

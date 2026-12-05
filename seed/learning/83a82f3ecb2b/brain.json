@@ -391,5 +391,320 @@
   "Drannith Magistrate": 50,
   "Sorin of House Markov": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Brazen Borrower*1,Endurance*4,Questing Beast*2|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Brazen Borrower": 1,
+      "Questing Beast": 2,
+      "Endurance": 4
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Brazen Borrower for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Brazen Borrower*1,Commandeer*2,Endurance*2,Questing Beast*2|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Brazen Borrower": 1,
+      "Questing Beast": 2,
+      "Commandeer": 2,
+      "Endurance": 2
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Brazen Borrower for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Commandeer for Force of Negation (better in this matchup)",
+      "+Commandeer for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Brazen Borrower*1,Endurance*4,Questing Beast*2|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Brazen Borrower": 1,
+      "Questing Beast": 2,
+      "Endurance": 4
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Brazen Borrower for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Brazen Borrower*1,Endurance*1,Questing Beast*2|out:Force of Negation*4",
+     "in": {
+      "Brazen Borrower": 1,
+      "Questing Beast": 2,
+      "Endurance": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Brazen Borrower for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Brazen Borrower*1,Endurance*1,Questing Beast*2|out:Force of Negation*4",
+     "in": {
+      "Brazen Borrower": 1,
+      "Questing Beast": 2,
+      "Endurance": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Brazen Borrower for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Dead // Gone*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Dead // Gone": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Dead // Gone (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Dead // Gone*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Dead // Gone": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Dead // Gone (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Brazen Borrower*1,Commandeer*2,Endurance*2,Questing Beast*2|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Brazen Borrower": 1,
+      "Questing Beast": 2,
+      "Commandeer": 2,
+      "Endurance": 2
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Brazen Borrower for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Questing Beast for Force of Negation (better in this matchup)",
+      "+Commandeer for Force of Negation (better in this matchup)",
+      "+Commandeer for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Force of Vigor*2|out:Fury*2",
+     "in": {
+      "Force of Vigor": 2
+     },
+     "out": {
+      "Fury": 2
+     },
+     "reasons": [
+      "+Force of Vigor for Fury (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Force of Vigor for Fury (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Dead // Gone*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Dead // Gone": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Dead // Gone (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Force of Vigor*2,Mystical Dispute*1,Questing Beast*1|out:Dead // Gone*4",
+     "in": {
+      "Force of Vigor": 2,
+      "Mystical Dispute": 1,
+      "Questing Beast": 1
+     },
+     "out": {
+      "Dead // Gone": 4
+     },
+     "reasons": [
+      "+Force of Vigor for Dead // Gone (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Dead // Gone (counterspell: they rely on key spells)",
+      "+Force of Vigor for Dead // Gone (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Questing Beast for Dead // Gone (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Force of Vigor*2|out:Fury*2",
+     "in": {
+      "Force of Vigor": 2
+     },
+     "out": {
+      "Fury": 2
+     },
+     "reasons": [
+      "+Force of Vigor for Fury (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Force of Vigor for Fury (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Force of Vigor*2,Mystical Dispute*1,Questing Beast*1|out:Dead // Gone*4",
+     "in": {
+      "Force of Vigor": 2,
+      "Mystical Dispute": 1,
+      "Questing Beast": 1
+     },
+     "out": {
+      "Dead // Gone": 4
+     },
+     "reasons": [
+      "+Force of Vigor for Dead // Gone (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Dead // Gone (counterspell: they rely on key spells)",
+      "+Force of Vigor for Dead // Gone (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Questing Beast for Dead // Gone (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

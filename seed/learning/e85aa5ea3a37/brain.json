@@ -351,5 +351,255 @@
   "Vivi Ornitier": 4,
   "Keen-Eyed Curator": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 3
+    },
+    {
+     "id": "in:Magebane Lizard*1,Sunspine Lynx*4|out:Burst Lightning*2,Witchstalker Frenzy*3",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 3,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Magebane Lizard for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Witchstalker Frenzy*1|out:Twinmaw Stormbrood*1",
+     "in": {
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Twinmaw Stormbrood": 1
+     },
+     "reasons": [
+      "+Witchstalker Frenzy for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Witchstalker Frenzy*1|out:Twinmaw Stormbrood*1",
+     "in": {
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Twinmaw Stormbrood": 1
+     },
+     "reasons": [
+      "+Witchstalker Frenzy for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Magebane Lizard*1,Sunspine Lynx*4|out:Burst Lightning*2,Witchstalker Frenzy*3",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 3,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Magebane Lizard for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Magebane Lizard*1,Sunspine Lynx*4|out:Burst Lightning*2,Witchstalker Frenzy*3",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 3,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Magebane Lizard for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Magebane Lizard*1,Sunspine Lynx*4|out:Burst Lightning*2,Witchstalker Frenzy*3",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 3,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Magebane Lizard for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Magebane Lizard*1,Sunspine Lynx*4|out:Burst Lightning*2,Witchstalker Frenzy*3",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 3,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Magebane Lizard for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

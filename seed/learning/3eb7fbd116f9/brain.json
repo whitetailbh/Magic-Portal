@@ -373,5 +373,206 @@
   "Voyaging Satyr": 2,
   "Fae of Wishes": 1
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)": {
+   "plans": [
+    {
+     "id": "in:Portable Hole*1|out:Hammerhand*1",
+     "in": {
+      "Portable Hole": 1
+     },
+     "out": {
+      "Hammerhand": 1
+     },
+     "reasons": [
+      "+Portable Hole for Hammerhand (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Portable Hole*1|out:Hammerhand*1",
+     "in": {
+      "Portable Hole": 1
+     },
+     "out": {
+      "Hammerhand": 1
+     },
+     "reasons": [
+      "+Portable Hole for Hammerhand (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 3
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 4,
+     "wins": 3
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 6,
+     "wins": 4
+    }
+   ]
+  },
+  "vs:Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Portable Hole*1|out:Hammerhand*1",
+     "in": {
+      "Portable Hole": 1
+     },
+     "out": {
+      "Hammerhand": 1
+     },
+     "reasons": [
+      "+Portable Hole for Hammerhand (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Portable Hole*1|out:Hammerhand*1",
+     "in": {
+      "Portable Hole": 1
+     },
+     "out": {
+      "Hammerhand": 1
+     },
+     "reasons": [
+      "+Portable Hole for Hammerhand (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

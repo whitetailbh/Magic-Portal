@@ -376,5 +376,354 @@
   "Pompous Battlemage": 12,
   "Slickshot Show-Off": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*3,Snakeskin Veil*3|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Rest in Peace": 3,
+      "Snakeskin Veil": 3
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Bushwhack (better in this matchup)",
+      "+Snakeskin Veil for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*3|out:Erode*3",
+     "in": {
+      "Rest in Peace": 3
+     },
+     "out": {
+      "Erode": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*3,Snakeskin Veil*3|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Rest in Peace": 3,
+      "Snakeskin Veil": 3
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Bushwhack (better in this matchup)",
+      "+Snakeskin Veil for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*3|out:Erode*3",
+     "in": {
+      "Rest in Peace": 3
+     },
+     "out": {
+      "Erode": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Erode (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kutzil, Malamet Exemplar*1,Mossborn Hydra*1,Snakeskin Veil*3,Surrak, Elusive Hunter*1|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Snakeskin Veil": 3,
+      "Kutzil, Malamet Exemplar": 1,
+      "Surrak, Elusive Hunter": 1,
+      "Mossborn Hydra": 1
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Kutzil, Malamet Exemplar for Erode (better in this matchup)",
+      "+Surrak, Elusive Hunter for Bushwhack (better in this matchup)",
+      "+Mossborn Hydra for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Rest in Peace*2|out:Sazh's Chocobo*2",
+     "in": {
+      "Rest in Peace": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Sazh's Chocobo (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Sazh's Chocobo (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Sheltered by Ghosts*1|out:Keen-Eyed Curator*1",
+     "in": {
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Keen-Eyed Curator": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Keen-Eyed Curator (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Sheltered by Ghosts*1|out:Keen-Eyed Curator*1",
+     "in": {
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Keen-Eyed Curator": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Keen-Eyed Curator (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sheltered by Ghosts*2|out:Keen-Eyed Curator*1,Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Keen-Eyed Curator": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Keen-Eyed Curator (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sheltered by Ghosts*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Kutzil, Malamet Exemplar*1,Mossborn Hydra*1,Snakeskin Veil*3,Surrak, Elusive Hunter*1|out:Bushwhack*2,Erode*4",
+     "in": {
+      "Snakeskin Veil": 3,
+      "Kutzil, Malamet Exemplar": 1,
+      "Surrak, Elusive Hunter": 1,
+      "Mossborn Hydra": 1
+     },
+     "out": {
+      "Erode": 4,
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Snakeskin Veil for Erode (better in this matchup)",
+      "+Kutzil, Malamet Exemplar for Erode (better in this matchup)",
+      "+Surrak, Elusive Hunter for Bushwhack (better in this matchup)",
+      "+Mossborn Hydra for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*2|out:Sazh's Chocobo*2",
+     "in": {
+      "Rest in Peace": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Sazh's Chocobo (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Sazh's Chocobo (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Sheltered by Ghosts*2|out:Keen-Eyed Curator*1,Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 2
+     },
+     "out": {
+      "Sazh's Chocobo": 1,
+      "Keen-Eyed Curator": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Keen-Eyed Curator (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sheltered by Ghosts*1|out:Sazh's Chocobo*1",
+     "in": {
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Sazh's Chocobo": 1
+     },
+     "reasons": [
+      "+Sheltered by Ghosts for Sazh's Chocobo (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

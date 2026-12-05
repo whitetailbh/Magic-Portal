@@ -367,5 +367,509 @@
   "Aang, Swift Savior": 16,
   "Aven Interrupter": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Iroh's Demonstration*2|out:It'll Quench Ya!*3",
+     "in": {
+      "Iroh's Demonstration": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 3
+     },
+     "reasons": [
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1,Iroh's Demonstration*1|out:It'll Quench Ya!*2",
+     "in": {
+      "Iroh's Demonstration": 1,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Iroh's Demonstration*2|out:It'll Quench Ya!*3",
+     "in": {
+      "Iroh's Demonstration": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 3
+     },
+     "reasons": [
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1,Iroh's Demonstration*1|out:It'll Quench Ya!*2",
+     "in": {
+      "Iroh's Demonstration": 1,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Essence Scatter*1,Roiling Dragonstorm*1,Spider-Sense*2,Stock Up*1,Torpor Orb*2|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Spider-Sense": 2,
+      "Essence Scatter": 1,
+      "Stock Up": 1,
+      "Roiling Dragonstorm": 1,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Essence Scatter for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Stock Up for Firebending Lesson (better in this matchup)",
+      "+Roiling Dragonstorm for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Essence Scatter*1,Roiling Dragonstorm*1,Spider-Sense*2,Stock Up*1,Torpor Orb*2|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Spider-Sense": 2,
+      "Essence Scatter": 1,
+      "Stock Up": 1,
+      "Roiling Dragonstorm": 1,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Essence Scatter for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Stock Up for Firebending Lesson (better in this matchup)",
+      "+Roiling Dragonstorm for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Roiling Dragonstorm*1,Spider-Sense*2,Stock Up*1,Torpor Orb*2|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Spider-Sense": 2,
+      "Abrade": 1,
+      "Stock Up": 1,
+      "Roiling Dragonstorm": 1,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Stock Up for Firebending Lesson (better in this matchup)",
+      "+Roiling Dragonstorm for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Roiling Dragonstorm*1,Spider-Sense*2,Stock Up*1,Torpor Orb*2|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Spider-Sense": 2,
+      "Abrade": 1,
+      "Stock Up": 1,
+      "Roiling Dragonstorm": 1,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Stock Up for Firebending Lesson (better in this matchup)",
+      "+Roiling Dragonstorm for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Spider-Sense*2|out:Firebending Lesson*3",
+     "in": {
+      "Spider-Sense": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1,Spider-Sense*2,Stock Up*1|out:Firebending Lesson*4",
+     "in": {
+      "Spider-Sense": 2,
+      "Abrade": 1,
+      "Stock Up": 1
+     },
+     "out": {
+      "Firebending Lesson": 4
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Stock Up for Firebending Lesson (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Iroh's Demonstration*2|out:It'll Quench Ya!*3",
+     "in": {
+      "Iroh's Demonstration": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 3
+     },
+     "reasons": [
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)",
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*2,Ghost Vacuum*1,Spider-Sense*2|out:Combustion Technique*1,Firebending Lesson*4",
+     "in": {
+      "Abrade": 2,
+      "Spider-Sense": 2,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 1
+     },
+     "reasons": [
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Combustion Technique (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Ghost Vacuum*2,Spider-Sense*2|out:Combustion Technique*1,Firebending Lesson*4",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Spider-Sense": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Spider-Sense for Combustion Technique (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Ghost Vacuum*2|out:It'll Quench Ya!*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)",
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Spider-Sense*2|out:Firebending Lesson*3",
+     "in": {
+      "Spider-Sense": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1,Spider-Sense*2,Stock Up*1|out:Firebending Lesson*4",
+     "in": {
+      "Spider-Sense": 2,
+      "Abrade": 1,
+      "Stock Up": 1
+     },
+     "out": {
+      "Firebending Lesson": 4
+     },
+     "reasons": [
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Stock Up for Firebending Lesson (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Iroh's Demonstration*2|out:It'll Quench Ya!*3",
+     "in": {
+      "Iroh's Demonstration": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 3
+     },
+     "reasons": [
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)",
+      "+Iroh's Demonstration for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*2,Ghost Vacuum*1,Spider-Sense*2|out:Combustion Technique*1,Firebending Lesson*4",
+     "in": {
+      "Abrade": 2,
+      "Spider-Sense": 2,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 1
+     },
+     "reasons": [
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Combustion Technique (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Ghost Vacuum*2,Spider-Sense*2|out:Combustion Technique*1,Firebending Lesson*4",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Spider-Sense": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Spider-Sense for Combustion Technique (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Ghost Vacuum*2|out:It'll Quench Ya!*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Abrade": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)",
+      "+Abrade for It'll Quench Ya! (creature removal: they play many creatures)",
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

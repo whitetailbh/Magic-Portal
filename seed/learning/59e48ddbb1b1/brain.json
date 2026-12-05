@@ -374,5 +374,501 @@
   "Overlord of the Hauntwoods": 6,
   "Unstoppable Slasher": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Liliana of the Veil*1,Withering Torment*1|out:Spell Stutter*2",
+     "in": {
+      "Withering Torment": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Spell Stutter": 2
+     },
+     "reasons": [
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Spell Stutter (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Liliana of the Veil*1,Withering Torment*1|out:Spell Stutter*2",
+     "in": {
+      "Withering Torment": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Spell Stutter": 2
+     },
+     "reasons": [
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Spell Stutter (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Deadly Cover-Up*1,Ghost Vacuum*1,Gix's Command*1,Withering Torment*1|out:Duress*3,Spell Stutter*2",
+     "in": {
+      "Deadly Cover-Up": 1,
+      "Withering Torment": 1,
+      "Gix's Command": 1,
+      "Anoint with Affliction": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Spell Stutter": 2,
+      "Duress": 3
+     },
+     "reasons": [
+      "+Deadly Cover-Up for Spell Stutter (sweeper: they go wide with creatures)",
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Gix's Command for Duress (sweeper: they go wide with creatures)",
+      "+Anoint with Affliction for Duress (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Duress (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Deadly Cover-Up*1,Ghost Vacuum*1,Withering Torment*1|out:Duress*1,Spell Stutter*2",
+     "in": {
+      "Withering Torment": 1,
+      "Deadly Cover-Up": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Spell Stutter": 2,
+      "Duress": 1
+     },
+     "reasons": [
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Deadly Cover-Up for Spell Stutter (sweeper: they go wide with creatures)",
+      "+Ghost Vacuum for Duress (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Deadly Cover-Up*1,Withering Torment*1|out:Spell Stutter*2",
+     "in": {
+      "Withering Torment": 1,
+      "Deadly Cover-Up": 1
+     },
+     "out": {
+      "Spell Stutter": 2
+     },
+     "reasons": [
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Deadly Cover-Up for Spell Stutter (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Liliana of the Veil*2,Negate*2,Outrageous Robbery*1,Withering Torment*1|out:Jace, the Perfected Mind*2,Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Withering Torment": 1,
+      "Negate": 2,
+      "Liliana of the Veil": 2,
+      "Outrageous Robbery": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4,
+      "Jace, the Perfected Mind": 2
+     },
+     "reasons": [
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Jace, the Perfected Mind (better in this matchup)",
+      "+Outrageous Robbery for Jace, the Perfected Mind (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Liliana of the Veil*2,Negate*2,Outrageous Robbery*1,Withering Torment*1|out:Jace, the Perfected Mind*2,Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Withering Torment": 1,
+      "Negate": 2,
+      "Liliana of the Veil": 2,
+      "Outrageous Robbery": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4,
+      "Jace, the Perfected Mind": 2
+     },
+     "reasons": [
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Jace, the Perfected Mind (better in this matchup)",
+      "+Outrageous Robbery for Jace, the Perfected Mind (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Deadly Cover-Up*1,Ghost Vacuum*1,Gix's Command*1,Liliana of the Veil*1,Withering Torment*1|out:Spell Stutter*2,Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Deadly Cover-Up": 1,
+      "Withering Torment": 1,
+      "Gix's Command": 1,
+      "Anoint with Affliction": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4,
+      "Spell Stutter": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Deadly Cover-Up for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Gix's Command for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Anoint with Affliction for Spell Stutter (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Spell Stutter (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Deadly Cover-Up*1,Ghost Vacuum*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Deadly Cover-Up": 1,
+      "Withering Torment": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Deadly Cover-Up for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Liliana of the Veil*1,Negate*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 1,
+      "Withering Torment": 1,
+      "Anoint with Affliction": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Anoint with Affliction for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Liliana of the Veil*2,Negate*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 1,
+      "Withering Torment": 1,
+      "Liliana of the Veil": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*2",
+     "in": {
+      "Withering Torment": 1,
+      "Negate": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 2
+     },
+     "reasons": [
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Deadly Cover-Up*1,Ghost Vacuum*1,Gix's Command*1,Withering Torment*1|out:Duress*3,Spell Stutter*2",
+     "in": {
+      "Deadly Cover-Up": 1,
+      "Withering Torment": 1,
+      "Gix's Command": 1,
+      "Anoint with Affliction": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Spell Stutter": 2,
+      "Duress": 3
+     },
+     "reasons": [
+      "+Deadly Cover-Up for Spell Stutter (sweeper: they go wide with creatures)",
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Gix's Command for Duress (sweeper: they go wide with creatures)",
+      "+Anoint with Affliction for Duress (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Duress (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Deadly Cover-Up*1,Ghost Vacuum*1,Withering Torment*1|out:Duress*1,Spell Stutter*2",
+     "in": {
+      "Withering Torment": 1,
+      "Deadly Cover-Up": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Spell Stutter": 2,
+      "Duress": 1
+     },
+     "reasons": [
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Deadly Cover-Up for Spell Stutter (sweeper: they go wide with creatures)",
+      "+Ghost Vacuum for Duress (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:5cc — Reid Duke (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Dreams of Steel and Oil*1,Negate*2,Withering Torment*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 2,
+      "Dreams of Steel and Oil": 1,
+      "Withering Torment": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Dreams of Steel and Oil*1,Negate*2,Withering Torment*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 2,
+      "Dreams of Steel and Oil": 1,
+      "Withering Torment": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Midrange — Ha Pham (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Deadly Cover-Up*1,Withering Torment*1|out:Spell Stutter*2",
+     "in": {
+      "Withering Torment": 1,
+      "Deadly Cover-Up": 1
+     },
+     "out": {
+      "Spell Stutter": 2
+     },
+     "reasons": [
+      "+Withering Torment for Spell Stutter (creature removal: they play many creatures)",
+      "+Deadly Cover-Up for Spell Stutter (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Deadly Cover-Up*1,Ghost Vacuum*1,Gix's Command*1,Liliana of the Veil*1,Withering Torment*1|out:Spell Stutter*2,Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Deadly Cover-Up": 1,
+      "Withering Torment": 1,
+      "Gix's Command": 1,
+      "Anoint with Affliction": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4,
+      "Spell Stutter": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Deadly Cover-Up for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Gix's Command for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Anoint with Affliction for Spell Stutter (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Spell Stutter (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Deadly Cover-Up*1,Ghost Vacuum*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Deadly Cover-Up": 1,
+      "Withering Torment": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Deadly Cover-Up for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Liliana of the Veil*1,Negate*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 1,
+      "Withering Torment": 1,
+      "Anoint with Affliction": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Anoint with Affliction for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Liliana of the Veil*2,Negate*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 1,
+      "Withering Torment": 1,
+      "Liliana of the Veil": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Withering Torment for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Withering Torment*1|out:Unholy Annex // Ritual Chamber*2",
+     "in": {
+      "Withering Torment": 1,
+      "Negate": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 2
+     },
+     "reasons": [
+      "+Withering Torment for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

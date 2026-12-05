@@ -374,5 +374,464 @@
   "Monk Token": 32,
   "Rat Token": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Disdainful Stroke*1,Get Out*1,Soul-Guide Lantern*1,Vivi Ornitier*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Abrade": 1,
+      "Disdainful Stroke": 1,
+      "Soul-Guide Lantern": 1,
+      "Get Out": 1,
+      "Vivi Ornitier": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Abrade for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Soul-Guide Lantern*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*2",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Disdainful Stroke*1,Get Out*1,Soul-Guide Lantern*1,Vivi Ornitier*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Abrade": 1,
+      "Disdainful Stroke": 1,
+      "Soul-Guide Lantern": 1,
+      "Get Out": 1,
+      "Vivi Ornitier": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Abrade for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Soul-Guide Lantern*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*2",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Disdainful Stroke*1,Get Out*1,Ral, Crackling Wit*1,Vivi Ornitier*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Abrade": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1,
+      "Vivi Ornitier": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Abrade for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)",
+      "+Ral, Crackling Wit for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 4,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*1,Lithomantic Barrage*2|out:Spell Pierce*1,This Town Ain't Big Enough*2",
+     "in": {
+      "Fire Magic": 1,
+      "Lithomantic Barrage": 2
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "This Town Ain't Big Enough": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1,Lithomantic Barrage*1|out:Spell Pierce*1,This Town Ain't Big Enough*1",
+     "in": {
+      "Fire Magic": 1,
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "This Town Ain't Big Enough": 1
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*1,Lithomantic Barrage*2|out:Spell Pierce*1,This Town Ain't Big Enough*2",
+     "in": {
+      "Fire Magic": 1,
+      "Lithomantic Barrage": 2
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "This Town Ain't Big Enough": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1,Lithomantic Barrage*1|out:Spell Pierce*1,This Town Ain't Big Enough*1",
+     "in": {
+      "Fire Magic": 1,
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "This Town Ain't Big Enough": 1
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Disdainful Stroke*1,Get Out*1,Ral, Crackling Wit*1,Vivi Ornitier*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Abrade": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1,
+      "Vivi Ornitier": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Abrade for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)",
+      "+Ral, Crackling Wit for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Midrange — Ha Pham (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Disdainful Stroke*1,Get Out*1,Ral, Crackling Wit*1,Vivi Ornitier*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Abrade": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1,
+      "Vivi Ornitier": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Abrade for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)",
+      "+Ral, Crackling Wit for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Disdainful Stroke*1,Get Out*1,Ral, Crackling Wit*1,Vivi Ornitier*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Abrade": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1,
+      "Vivi Ornitier": 1,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Abrade for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)",
+      "+Ral, Crackling Wit for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1,Lithomantic Barrage*2|out:Spell Pierce*1,This Town Ain't Big Enough*2",
+     "in": {
+      "Fire Magic": 1,
+      "Lithomantic Barrage": 2
+     },
+     "out": {
+      "Spell Pierce": 1,
+      "This Town Ain't Big Enough": 2
+     },
+     "reasons": [
+      "+Fire Magic for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)",
+      "+Lithomantic Barrage for This Town Ain't Big Enough (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Enduring Curiosity*2,Get Out*1,Soul-Guide Lantern*1,Vivi Ornitier*1|out:Abrade*1,Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Get Out": 1,
+      "Soul-Guide Lantern": 1,
+      "Vivi Ornitier": 1,
+      "Enduring Curiosity": 2
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4,
+      "Abrade": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)",
+      "+Enduring Curiosity for Torch the Tower (better in this matchup)",
+      "+Enduring Curiosity for Abrade (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Soul-Guide Lantern*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Soul-Guide Lantern": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Enduring Curiosity*2,Get Out*1,Soul-Guide Lantern*1,Vivi Ornitier*1|out:Abrade*1,Roaring Furnace // Steaming Sauna*1,Torch the Tower*4",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Get Out": 1,
+      "Soul-Guide Lantern": 1,
+      "Vivi Ornitier": 1,
+      "Enduring Curiosity": 2
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 4,
+      "Abrade": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Vivi Ornitier for Torch the Tower (better in this matchup)",
+      "+Enduring Curiosity for Torch the Tower (better in this matchup)",
+      "+Enduring Curiosity for Abrade (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Soul-Guide Lantern*1|out:Roaring Furnace // Steaming Sauna*1,Torch the Tower*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Soul-Guide Lantern": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Get Out for Torch the Tower (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

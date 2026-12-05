@@ -416,5 +416,344 @@
   "Haywire Mite": 8,
   "Walking Ballista": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Abhorrent Oculus*1,Elesh Norn, Grand Cenobite*1,Hooting Mandrills*1,Into the Flood Maw*1,Thundertrap Trainer*1,Veil of Summer*2|out:Consign to Memory*4,Nature's Claim*2,Pact of Negation*1",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 2,
+      "Elesh Norn, Grand Cenobite": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Thundertrap Trainer": 1
+     },
+     "out": {
+      "Nature's Claim": 2,
+      "Consign to Memory": 4,
+      "Pact of Negation": 1
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Elesh Norn, Grand Cenobite for Consign to Memory (better in this matchup)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Thundertrap Trainer for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Abhorrent Oculus*1,Elesh Norn, Grand Cenobite*1,Hooting Mandrills*1,Into the Flood Maw*1,Thundertrap Trainer*1,Veil of Summer*2|out:Consign to Memory*4,Nature's Claim*2,Pact of Negation*1",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 2,
+      "Elesh Norn, Grand Cenobite": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Thundertrap Trainer": 1
+     },
+     "out": {
+      "Nature's Claim": 2,
+      "Consign to Memory": 4,
+      "Pact of Negation": 1
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Elesh Norn, Grand Cenobite for Consign to Memory (better in this matchup)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Thundertrap Trainer for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Endurance*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Endurance": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Endurance (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abhorrent Oculus*1,Veil of Summer*1|out:Nature's Claim*2",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 1
+     },
+     "out": {
+      "Nature's Claim": 2
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Nature's Claim (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Nature's Claim*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Nature's Claim": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Endurance*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Endurance": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Endurance (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abhorrent Oculus*1,Elesh Norn, Grand Cenobite*1,Hooting Mandrills*1,Into the Flood Maw*1,Thundertrap Trainer*1,Veil of Summer*2|out:Consign to Memory*4,Pact of Negation*3",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 2,
+      "Elesh Norn, Grand Cenobite": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Thundertrap Trainer": 1
+     },
+     "out": {
+      "Consign to Memory": 4,
+      "Pact of Negation": 3
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Consign to Memory (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Elesh Norn, Grand Cenobite for Consign to Memory (better in this matchup)",
+      "+Into the Flood Maw for Pact of Negation (better in this matchup)",
+      "+Hooting Mandrills for Pact of Negation (better in this matchup)",
+      "+Thundertrap Trainer for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Abhorrent Oculus*1,Elesh Norn, Grand Cenobite*1,Hooting Mandrills*1,Into the Flood Maw*1,Thundertrap Trainer*1,Veil of Summer*2|out:Consign to Memory*4,Pact of Negation*3",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 2,
+      "Elesh Norn, Grand Cenobite": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Thundertrap Trainer": 1
+     },
+     "out": {
+      "Consign to Memory": 4,
+      "Pact of Negation": 3
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Consign to Memory (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Elesh Norn, Grand Cenobite for Consign to Memory (better in this matchup)",
+      "+Into the Flood Maw for Pact of Negation (better in this matchup)",
+      "+Hooting Mandrills for Pact of Negation (better in this matchup)",
+      "+Thundertrap Trainer for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abhorrent Oculus*1,Elesh Norn, Grand Cenobite*1,Hooting Mandrills*1,Into the Flood Maw*1,Thundertrap Trainer*1,Veil of Summer*2|out:Consign to Memory*4,Nature's Claim*2,Pact of Negation*1",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 2,
+      "Elesh Norn, Grand Cenobite": 1,
+      "Into the Flood Maw": 1,
+      "Hooting Mandrills": 1,
+      "Thundertrap Trainer": 1
+     },
+     "out": {
+      "Nature's Claim": 2,
+      "Consign to Memory": 4,
+      "Pact of Negation": 1
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Consign to Memory (better in this matchup)",
+      "+Elesh Norn, Grand Cenobite for Consign to Memory (better in this matchup)",
+      "+Into the Flood Maw for Consign to Memory (better in this matchup)",
+      "+Hooting Mandrills for Consign to Memory (better in this matchup)",
+      "+Thundertrap Trainer for Pact of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abhorrent Oculus*1,Veil of Summer*1|out:Nature's Claim*2",
+     "in": {
+      "Abhorrent Oculus": 1,
+      "Veil of Summer": 1
+     },
+     "out": {
+      "Nature's Claim": 2
+     },
+     "reasons": [
+      "+Abhorrent Oculus for Nature's Claim (better in this matchup)",
+      "+Veil of Summer for Nature's Claim (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Nature's Claim*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Nature's Claim": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*2|out:Nature's Claim*2",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Nature's Claim": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*2|out:Nature's Claim*2",
+     "in": {
+      "Mystical Dispute": 2
+     },
+     "out": {
+      "Nature's Claim": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Nature's Claim*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Nature's Claim": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Nature's Claim (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

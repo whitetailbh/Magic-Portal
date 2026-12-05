@@ -393,5 +393,449 @@
   "Starting Town": 4,
   "Craterhoof Behemoth": 16
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Ral, Crackling Wit*1,Spell Pierce*1,The Legend of Kuruk*1,Torpor Orb*2|out:Combustion Technique*1,Firebending Lesson*3,Roaring Furnace // Steaming Sauna*1,Torch the Tower*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Disdainful Stroke": 1,
+      "Torpor Orb": 2,
+      "Ral, Crackling Wit": 1,
+      "The Legend of Kuruk": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 1,
+      "Firebending Lesson": 3,
+      "Combustion Technique": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Torpor Orb for Firebending Lesson (better in this matchup)",
+      "+Torpor Orb for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Firebending Lesson (better in this matchup)",
+      "+The Legend of Kuruk for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Ral, Crackling Wit*1,Spell Pierce*1,The Legend of Kuruk*1,Torpor Orb*2|out:Combustion Technique*1,Firebending Lesson*3,Roaring Furnace // Steaming Sauna*1,Torch the Tower*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Disdainful Stroke": 1,
+      "Torpor Orb": 2,
+      "Ral, Crackling Wit": 1,
+      "The Legend of Kuruk": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 1,
+      "Firebending Lesson": 3,
+      "Combustion Technique": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Torpor Orb for Firebending Lesson (better in this matchup)",
+      "+Torpor Orb for Firebending Lesson (better in this matchup)",
+      "+Ral, Crackling Wit for Firebending Lesson (better in this matchup)",
+      "+The Legend of Kuruk for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1,Ghost Vacuum*1|out:It'll Quench Ya!*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)",
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*2,Disdainful Stroke*1,Ghost Vacuum*2,Spell Pierce*1,Torpor Orb*1|out:Combustion Technique*2,Firebending Lesson*3,Roaring Furnace // Steaming Sauna*1,Torch the Tower*1",
+     "in": {
+      "Annul": 2,
+      "Spell Pierce": 1,
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 1,
+      "Firebending Lesson": 3,
+      "Combustion Technique": 2
+     },
+     "reasons": [
+      "+Annul for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Annul for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Combustion Technique (graveyard hate: they use their graveyard)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*2,Spell Pierce*1|out:Firebending Lesson*2,Roaring Furnace // Steaming Sauna*1,Torch the Tower*1",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Spell Pierce": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 1,
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*2|out:Accumulate Wisdom*2",
+     "in": {
+      "Annul": 2
+     },
+     "out": {
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Annul for Accumulate Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Accumulate Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Fire Magic*1|out:It'll Quench Ya!*2",
+     "in": {
+      "Annul": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Annul for It'll Quench Ya! (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1,Ghost Vacuum*1|out:It'll Quench Ya!*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for It'll Quench Ya! (graveyard hate: they use their graveyard)",
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*2|out:It'll Quench Ya!*2",
+     "in": {
+      "Fire Magic": 2
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*2|out:It'll Quench Ya!*2",
+     "in": {
+      "Fire Magic": 2
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Annul*2,Disdainful Stroke*1,Ghost Vacuum*2,Spell Pierce*1,Torpor Orb*1|out:Combustion Technique*2,Firebending Lesson*3,Roaring Furnace // Steaming Sauna*1,Torch the Tower*1",
+     "in": {
+      "Annul": 2,
+      "Spell Pierce": 1,
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 1,
+      "Firebending Lesson": 3,
+      "Combustion Technique": 2
+     },
+     "reasons": [
+      "+Annul for Roaring Furnace // Steaming Sauna (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Annul for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Combustion Technique (graveyard hate: they use their graveyard)",
+      "+Torpor Orb for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*2,Spell Pierce*1|out:Firebending Lesson*2,Roaring Furnace // Steaming Sauna*1,Torch the Tower*1",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Spell Pierce": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 1,
+      "Torch the Tower": 1,
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Torch the Tower (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Annul*2|out:Accumulate Wisdom*2",
+     "in": {
+      "Annul": 2
+     },
+     "out": {
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Annul for Accumulate Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Accumulate Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Fire Magic*1|out:It'll Quench Ya!*2",
+     "in": {
+      "Annul": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 2
+     },
+     "reasons": [
+      "+Annul for It'll Quench Ya! (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Fire Magic for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

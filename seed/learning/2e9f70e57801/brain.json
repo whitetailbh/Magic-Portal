@@ -425,5 +425,260 @@
   "Phelia, Exuberant Shepherd": 8,
   "Overlord of the Balemurk": 20
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Into the Flood Maw*2,Stock Up*1,Tamiyo, Inquisitive Student*2|out:Flare of Denial*3,Jwari Disruption*2",
+     "in": {
+      "Stock Up": 1,
+      "Into the Flood Maw": 2,
+      "Tamiyo, Inquisitive Student": 2
+     },
+     "out": {
+      "Flare of Denial": 3,
+      "Jwari Disruption": 2
+     },
+     "reasons": [
+      "+Stock Up for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)",
+      "+Tamiyo, Inquisitive Student for Jwari Disruption (better in this matchup)",
+      "+Tamiyo, Inquisitive Student for Jwari Disruption (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Into the Flood Maw*2,Stock Up*1|out:Flare of Denial*3",
+     "in": {
+      "Stock Up": 1,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Flare of Denial": 3
+     },
+     "reasons": [
+      "+Stock Up for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Into the Flood Maw*2,Stock Up*1,Tamiyo, Inquisitive Student*2|out:Flare of Denial*3,Jwari Disruption*2",
+     "in": {
+      "Stock Up": 1,
+      "Into the Flood Maw": 2,
+      "Tamiyo, Inquisitive Student": 2
+     },
+     "out": {
+      "Flare of Denial": 3,
+      "Jwari Disruption": 2
+     },
+     "reasons": [
+      "+Stock Up for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)",
+      "+Tamiyo, Inquisitive Student for Jwari Disruption (better in this matchup)",
+      "+Tamiyo, Inquisitive Student for Jwari Disruption (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Into the Flood Maw*2,Stock Up*1|out:Flare of Denial*3",
+     "in": {
+      "Stock Up": 1,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Flare of Denial": 3
+     },
+     "reasons": [
+      "+Stock Up for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)",
+      "+Into the Flood Maw for Flare of Denial (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Tamiyo, Inquisitive Student*1|out:Flare of Denial*1",
+     "in": {
+      "Tamiyo, Inquisitive Student": 1
+     },
+     "out": {
+      "Flare of Denial": 1
+     },
+     "reasons": [
+      "+Tamiyo, Inquisitive Student for Flare of Denial (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Tamiyo, Inquisitive Student*1|out:Flare of Denial*1",
+     "in": {
+      "Tamiyo, Inquisitive Student": 1
+     },
+     "out": {
+      "Flare of Denial": 1
+     },
+     "reasons": [
+      "+Tamiyo, Inquisitive Student for Flare of Denial (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Flusterstorm*1|out:Waterlogged Teachings*1",
+     "in": {
+      "Flusterstorm": 1
+     },
+     "out": {
+      "Waterlogged Teachings": 1
+     },
+     "reasons": [
+      "+Flusterstorm for Waterlogged Teachings (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Flusterstorm*1|out:Waterlogged Teachings*1",
+     "in": {
+      "Flusterstorm": 1
+     },
+     "out": {
+      "Waterlogged Teachings": 1
+     },
+     "reasons": [
+      "+Flusterstorm for Waterlogged Teachings (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

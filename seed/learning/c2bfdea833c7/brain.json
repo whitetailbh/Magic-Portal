@@ -386,5 +386,535 @@
   "Phyrexian Mite Token": 2,
   "Phyrexian Token": 28
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3,Tear Asunder*1|out:Day of Judgment*2,Elspeth's Smite*1,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3,
+      "Tear Asunder": 1,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1,
+      "Elspeth's Smite": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Tear Asunder for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Atraxa, Grand Unifier for Elspeth's Smite (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3,Tear Asunder*1|out:Day of Judgment*2,Elspeth's Smite*1,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3,
+      "Tear Asunder": 1,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1,
+      "Elspeth's Smite": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Tear Asunder for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Atraxa, Grand Unifier for Elspeth's Smite (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3|out:Day of Judgment*2,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Atraxa, Grand Unifier for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Authority of the Consuls*1,Jace, the Perfected Mind*2|out:Overlord of the Mistmoors*3",
+     "in": {
+      "Jace, the Perfected Mind": 2,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Overlord of the Mistmoors (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Authority of the Consuls*1,Jace, the Perfected Mind*2|out:Overlord of the Mistmoors*3",
+     "in": {
+      "Jace, the Perfected Mind": 2,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Overlord of the Mistmoors (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*2|out:Overlord of the Mistmoors*2",
+     "in": {
+      "Jace, the Perfected Mind": 2
+     },
+     "out": {
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Midrange — Ha Pham (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3|out:Day of Judgment*2,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Atraxa, Grand Unifier for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3|out:Day of Judgment*2,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Atraxa, Grand Unifier for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3,Tear Asunder*1|out:Day of Judgment*2,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1|out:Herd Migration*1",
+     "in": {
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Herd Migration (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1,Rest in Peace*2|out:Herd Migration*1,Overlord of the Mistmoors*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Rest in Peace for Overlord of the Mistmoors (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1,Rest in Peace*1|out:Herd Migration*1,Overlord of the Mistmoors*1",
+     "in": {
+      "Rest in Peace": 1,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Overlord of the Mistmoors": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Negate*1,Nissa, Ascended Animist*1,Obstinate Baloth*3,Tear Asunder*1|out:Day of Judgment*2,Elspeth's Smite*1,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Nissa, Ascended Animist": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1,
+      "Elspeth's Smite": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Sunfall (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Obstinate Baloth for Elspeth's Smite (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Negate*1,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1,
+      "Beza, the Bounding Spring": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3,Tear Asunder*1|out:Day of Judgment*2,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Jace, the Perfected Mind*2|out:Overlord of the Mistmoors*2",
+     "in": {
+      "Jace, the Perfected Mind": 2
+     },
+     "out": {
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1|out:Herd Migration*1",
+     "in": {
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Herd Migration (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Jace, the Perfected Mind*1,Rest in Peace*2|out:Herd Migration*1,Overlord of the Mistmoors*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Rest in Peace for Overlord of the Mistmoors (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1,Rest in Peace*1|out:Herd Migration*1,Overlord of the Mistmoors*1",
+     "in": {
+      "Rest in Peace": 1,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Overlord of the Mistmoors": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Jace, the Perfected Mind for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*1,Negate*1,Nissa, Ascended Animist*1,Obstinate Baloth*3,Tear Asunder*1|out:Day of Judgment*2,Elspeth's Smite*1,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Nissa, Ascended Animist": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1,
+      "Elspeth's Smite": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Sunfall (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Obstinate Baloth for Elspeth's Smite (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Beza, the Bounding Spring*1,Negate*1,Obstinate Baloth*3|out:Day of Judgment*2,Herd Migration*1,Split Up*1,Sunfall*2",
+     "in": {
+      "Negate": 1,
+      "Beza, the Bounding Spring": 1,
+      "Obstinate Baloth": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 2,
+      "Split Up": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Split Up (better in this matchup)",
+      "+Atraxa, Grand Unifier for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Negate*1,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1,
+      "Beza, the Bounding Spring": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

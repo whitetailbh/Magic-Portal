@@ -343,5 +343,214 @@
   "Badgermole Cub": 6,
   "Aang, Swift Savior": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Lithomantic Barrage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Lithomantic Barrage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 4,
+     "wins": 4
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:Witchstalker Frenzy*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Witchstalker Frenzy": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Witchstalker Frenzy (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 3
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1|out:Witchstalker Frenzy*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Witchstalker Frenzy": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Witchstalker Frenzy (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1|out:Witchstalker Frenzy*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Witchstalker Frenzy": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Witchstalker Frenzy (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1|out:Witchstalker Frenzy*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Witchstalker Frenzy": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Witchstalker Frenzy (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Marcio Carvalho (World Championship 30, 2)": {
+   "plans": [
+    {
+     "id": "in:Lithomantic Barrage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Lithomantic Barrage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

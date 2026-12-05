@@ -379,5 +379,453 @@
   "Dennick, Pious Apparition": 12,
   "Screaming Nemesis": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Ghost Vacuum*2,Gix's Command*1|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Phantom Interference (creature removal: they play many creatures)",
+      "+Gix's Command for Phantom Interference (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*2|out:Three Steps Ahead*2",
+     "in": {
+      "Ghost Vacuum": 2
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Ghost Vacuum*2,Gix's Command*1|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Phantom Interference (creature removal: they play many creatures)",
+      "+Gix's Command for Phantom Interference (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*2|out:Three Steps Ahead*2",
+     "in": {
+      "Ghost Vacuum": 2
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Ghost Vacuum*1|out:Three Steps Ahead*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Gix's Command*1,Tishana's Tidebinder*2|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1,
+      "Tishana's Tidebinder": 2
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Cut Down*1,Gix's Command*1,Tishana's Tidebinder*1|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1,
+      "Cut Down": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Cut Down for Phantom Interference (creature removal: they play many creatures)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Gix's Command*1|out:Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Sheoldred, the Apocalypse*1,Tishana's Tidebinder*2|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Tishana's Tidebinder": 2,
+      "Sheoldred, the Apocalypse": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Negate*1,Tishana's Tidebinder*2|out:Anoint with Affliction*1,Cut Down*3",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Negate": 1,
+      "Tishana's Tidebinder": 2
+     },
+     "out": {
+      "Cut Down": 3,
+      "Anoint with Affliction": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)",
+      "+Tishana's Tidebinder for Cut Down (better in this matchup)",
+      "+Tishana's Tidebinder for Anoint with Affliction (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Negate*1,Tishana's Tidebinder*2|out:Anoint with Affliction*1,Cut Down*3",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Negate": 1,
+      "Tishana's Tidebinder": 2
+     },
+     "out": {
+      "Cut Down": 3,
+      "Anoint with Affliction": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)",
+      "+Tishana's Tidebinder for Cut Down (better in this matchup)",
+      "+Tishana's Tidebinder for Anoint with Affliction (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Ghost Vacuum*1|out:Faerie Mastermind*1,Unstoppable Slasher*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Unstoppable Slasher": 1,
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unstoppable Slasher (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Faerie Mastermind (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Ghost Vacuum*1|out:Faerie Mastermind*1,Unstoppable Slasher*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Unstoppable Slasher": 1,
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unstoppable Slasher (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Faerie Mastermind (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Ghost Vacuum*1|out:Three Steps Ahead*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Gix's Command*1,Tishana's Tidebinder*2|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1,
+      "Tishana's Tidebinder": 2
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Cut Down*1,Gix's Command*1,Tishana's Tidebinder*1|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1,
+      "Cut Down": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Cut Down for Phantom Interference (creature removal: they play many creatures)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Gix's Command*1|out:Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Sheoldred, the Apocalypse*1,Tishana's Tidebinder*2|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Tishana's Tidebinder": 2,
+      "Sheoldred, the Apocalypse": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Cut Down*1,Gix's Command*1,Tishana's Tidebinder*1|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Gix's Command": 1,
+      "Cut Down": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Gix's Command for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Cut Down for Phantom Interference (creature removal: they play many creatures)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

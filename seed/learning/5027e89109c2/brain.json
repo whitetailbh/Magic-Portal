@@ -411,5 +411,571 @@
   "Construct Token": 24,
   "Haywire Mite": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Wrath of the Skies*1|out:Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Wrath of the Skies*1|out:Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1,Wrath of the Skies*1|out:Subtlety*1,Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "Subtlety": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Subtlety (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Supreme Verdict*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Commandeer*1,Drannith Magistrate*2,Invert Polarity*1,Mystical Dispute*1,Phlage, Titan of Fire's Fury*1|out:Supreme Verdict*1,Teferi, Time Raveler*2,Wrath of the Skies*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Commandeer": 1,
+      "Drannith Magistrate": 2
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "Teferi, Time Raveler": 2,
+      "Wrath of the Skies": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)",
+      "+Phlage, Titan of Fire's Fury for Teferi, Time Raveler (better in this matchup)",
+      "+Invert Polarity for Teferi, Time Raveler (better in this matchup)",
+      "+Commandeer for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Wrath of the Skies*1|out:Subtlety*1,Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "Subtlety": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Subtlety (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Wrath of the Skies*1|out:Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Wrath of the Skies*1|out:Subtlety*1,Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "Subtlety": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Subtlety (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Wrath of the Skies*1|out:Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1,Mystical Dispute*1,Wrath of the Skies*1|out:Supreme Verdict*1,The One Ring*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Wrath of the Skies": 1,
+      "Consign to Memory": 1
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "The One Ring": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)",
+      "+Wrath of the Skies for The One Ring (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Consign to Memory for The One Ring (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1,Wrath of the Skies*1|out:Subtlety*1,Supreme Verdict*1",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "Subtlety": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Supreme Verdict (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Mystical Dispute for Subtlety (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1,Mystical Dispute*1,Wrath of the Skies*1|out:Supreme Verdict*1,The One Ring*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Wrath of the Skies": 1,
+      "Consign to Memory": 1
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "The One Ring": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)",
+      "+Wrath of the Skies for The One Ring (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Consign to Memory for The One Ring (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Consign to Memory*1,Drannith Magistrate*3,Mystical Dispute*1,Phlage, Titan of Fire's Fury*1|out:Supreme Verdict*1,Teferi, Time Raveler*2,Wrath of the Skies*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Consign to Memory": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Drannith Magistrate": 3
+     },
+     "out": {
+      "Teferi, Time Raveler": 2,
+      "Wrath of the Skies": 3,
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Consign to Memory for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Phlage, Titan of Fire's Fury for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Supreme Verdict (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Supreme Verdict*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Consign to Memory*1,Drannith Magistrate*3,Mystical Dispute*1,Phlage, Titan of Fire's Fury*1|out:Supreme Verdict*1,Teferi, Time Raveler*2,Wrath of the Skies*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Consign to Memory": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Drannith Magistrate": 3
+     },
+     "out": {
+      "Teferi, Time Raveler": 2,
+      "Wrath of the Skies": 3,
+      "Supreme Verdict": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Consign to Memory for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Phlage, Titan of Fire's Fury for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Supreme Verdict (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Commandeer*1,Drannith Magistrate*2,Invert Polarity*1,Mystical Dispute*1,Phlage, Titan of Fire's Fury*1|out:Supreme Verdict*1,Teferi, Time Raveler*2,Wrath of the Skies*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Commandeer": 1,
+      "Drannith Magistrate": 2
+     },
+     "out": {
+      "Supreme Verdict": 1,
+      "Teferi, Time Raveler": 2,
+      "Wrath of the Skies": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Supreme Verdict (counterspell: they rely on key spells)",
+      "+Phlage, Titan of Fire's Fury for Teferi, Time Raveler (better in this matchup)",
+      "+Invert Polarity for Teferi, Time Raveler (better in this matchup)",
+      "+Commandeer for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)",
+      "+Drannith Magistrate for Wrath of the Skies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Drannith Magistrate*3,Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Supreme Verdict*1,Wrath of the Skies*1|out:Counterspell*3,Force of Negation*4",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Supreme Verdict": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Drannith Magistrate": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Counterspell": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Supreme Verdict*1,Wrath of the Skies*1|out:Force of Negation*4",
+     "in": {
+      "Supreme Verdict": 1,
+      "Wrath of the Skies": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Wrath of the Skies for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Drannith Magistrate*3,Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Supreme Verdict*1,Wrath of the Skies*1|out:Counterspell*3,Force of Negation*4",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Supreme Verdict": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Drannith Magistrate": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Counterspell": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Celestial Purge*1,Drannith Magistrate*3,Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Supreme Verdict*1|out:Counterspell*3,Force of Negation*4",
+     "in": {
+      "Supreme Verdict": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Drannith Magistrate": 3,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Counterspell": 3
+     },
+     "reasons": [
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Celestial Purge for Counterspell (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Drannith Magistrate*3,Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Soul-Guide Lantern*1,Supreme Verdict*1|out:Counterspell*3,Force of Negation*4",
+     "in": {
+      "Supreme Verdict": 1,
+      "Soul-Guide Lantern": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Drannith Magistrate": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Counterspell": 3
+     },
+     "reasons": [
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Soul-Guide Lantern for Force of Negation (graveyard hate: they use their graveyard)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Supreme Verdict*1,Wrath of the Skies*1|out:Force of Negation*4",
+     "in": {
+      "Supreme Verdict": 1,
+      "Wrath of the Skies": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Wrath of the Skies for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Drannith Magistrate*3,Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Supreme Verdict*1|out:Counterspell*3,Force of Negation*4",
+     "in": {
+      "Supreme Verdict": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Drannith Magistrate": 3,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Counterspell": 3
+     },
+     "reasons": [
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Celestial Purge for Counterspell (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Drannith Magistrate*3,Invert Polarity*1,Phlage, Titan of Fire's Fury*1,Soul-Guide Lantern*1,Supreme Verdict*1|out:Counterspell*3,Force of Negation*4",
+     "in": {
+      "Supreme Verdict": 1,
+      "Soul-Guide Lantern": 1,
+      "Phlage, Titan of Fire's Fury": 1,
+      "Invert Polarity": 1,
+      "Drannith Magistrate": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Counterspell": 3
+     },
+     "reasons": [
+      "+Supreme Verdict for Force of Negation (sweeper: they go wide with creatures)",
+      "+Soul-Guide Lantern for Force of Negation (graveyard hate: they use their graveyard)",
+      "+Phlage, Titan of Fire's Fury for Force of Negation (better in this matchup)",
+      "+Invert Polarity for Force of Negation (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)",
+      "+Drannith Magistrate for Counterspell (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

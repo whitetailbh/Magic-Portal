@@ -369,5 +369,465 @@
   "Otter Token": 1,
   "The Unagi of Kyoshi Island": 40
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Into the Flood Maw*2,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Ral, Crackling Wit": 2,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Ral, Crackling Wit for Vibrant Outburst (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*2,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Ghost Vacuum": 2,
+      "Karn, Argent Defender": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)",
+      "+Karn, Argent Defender for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*2,Spell Pierce*2|out:Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Ghost Vacuum": 2
+     },
+     "out": {
+      "Vibrant Outburst": 4
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Into the Flood Maw*2,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Ral, Crackling Wit": 2,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Ral, Crackling Wit for Vibrant Outburst (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Into the Flood Maw*1,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2,Spell Snare*1|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Spell Snare": 1,
+      "Ral, Crackling Wit": 2,
+      "Into the Flood Maw": 1
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Spell Snare for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Karn, Argent Defender*1,Spell Pierce*2,Spell Snare*1|out:Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Spell Snare": 1
+     },
+     "out": {
+      "Vibrant Outburst": 4
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Spell Snare for Vibrant Outburst (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Vibrant Outburst*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Vibrant Outburst": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Vibrant Outburst*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Vibrant Outburst": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Ghost Vacuum*2,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Ghost Vacuum": 2,
+      "Karn, Argent Defender": 1,
+      "Ral, Crackling Wit": 2
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)",
+      "+Karn, Argent Defender for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*2,Spell Pierce*2|out:Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Ghost Vacuum": 2
+     },
+     "out": {
+      "Vibrant Outburst": 4
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Vibrant Outburst (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*2|out:Ravenous Cosmozoan*2",
+     "in": {
+      "Fire Magic": 2
+     },
+     "out": {
+      "Ravenous Cosmozoan": 2
+     },
+     "reasons": [
+      "+Fire Magic for Ravenous Cosmozoan (sweeper: they go wide with creatures)",
+      "+Fire Magic for Ravenous Cosmozoan (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Fire Magic*1|out:Ravenous Cosmozoan*1",
+     "in": {
+      "Fire Magic": 1
+     },
+     "out": {
+      "Ravenous Cosmozoan": 1
+     },
+     "reasons": [
+      "+Fire Magic for Ravenous Cosmozoan (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*2|out:Ravenous Cosmozoan*2",
+     "in": {
+      "Fire Magic": 2
+     },
+     "out": {
+      "Ravenous Cosmozoan": 2
+     },
+     "reasons": [
+      "+Fire Magic for Ravenous Cosmozoan (sweeper: they go wide with creatures)",
+      "+Fire Magic for Ravenous Cosmozoan (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Fire Magic*1|out:Ravenous Cosmozoan*1",
+     "in": {
+      "Fire Magic": 1
+     },
+     "out": {
+      "Ravenous Cosmozoan": 1
+     },
+     "reasons": [
+      "+Fire Magic for Ravenous Cosmozoan (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Into the Flood Maw*1,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2,Spell Snare*1|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Spell Snare": 1,
+      "Ral, Crackling Wit": 2,
+      "Into the Flood Maw": 1
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Spell Snare for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Karn, Argent Defender*1,Spell Pierce*2,Spell Snare*1|out:Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Spell Snare": 1
+     },
+     "out": {
+      "Vibrant Outburst": 4
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Spell Snare for Vibrant Outburst (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Vibrant Outburst*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Vibrant Outburst": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UW Control — Arne Huschenbeth (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Into the Flood Maw*1,Karn, Argent Defender*1,Ral, Crackling Wit*2,Spell Pierce*2,Spell Snare*1|out:Burst Lightning*3,Vibrant Outburst*4",
+     "in": {
+      "Spell Pierce": 2,
+      "Karn, Argent Defender": 1,
+      "Spell Snare": 1,
+      "Ral, Crackling Wit": 2,
+      "Into the Flood Maw": 1
+     },
+     "out": {
+      "Vibrant Outburst": 4,
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Spell Pierce for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Karn, Argent Defender for Vibrant Outburst (better in this matchup)",
+      "+Spell Snare for Vibrant Outburst (counterspell: they rely on key spells)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Ral, Crackling Wit for Burst Lightning (better in this matchup)",
+      "+Into the Flood Maw for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

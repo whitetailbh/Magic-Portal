@@ -403,5 +403,417 @@
   "Duelist of the Mind": 20,
   "Restless Anchorage": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*2|out:Cut Down*2",
+     "in": {
+      "Disdainful Stroke": 2
+     },
+     "out": {
+      "Cut Down": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Disdainful Stroke*2|out:Cut Down*2,The Wandering Emperor*1",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Cut Down": 2,
+      "The Wandering Emperor": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Destroy Evil for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for The Wandering Emperor (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*2|out:Cut Down*2",
+     "in": {
+      "Disdainful Stroke": 2
+     },
+     "out": {
+      "Cut Down": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Disdainful Stroke*2|out:Cut Down*2,The Wandering Emperor*1",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Cut Down": 2,
+      "The Wandering Emperor": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Destroy Evil for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for The Wandering Emperor (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Disdainful Stroke*1|out:Lord Skitter, Sewer King*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Lord Skitter, Sewer King (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Disdainful Stroke*2,Kaito Shizuki*1|out:Cut Down*2,The Wandering Emperor*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Destroy Evil": 2,
+      "Kaito Shizuki": 1
+     },
+     "out": {
+      "Cut Down": 2,
+      "The Wandering Emperor": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Destroy Evil for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for The Wandering Emperor (counterspell: they rely on key spells)",
+      "+Destroy Evil for The Wandering Emperor (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Kaito Shizuki for The Wandering Emperor (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1|out:Lord Skitter, Sewer King*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Lord Skitter, Sewer King (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Elspeth's Smite*1,Farewell*1,Kaito Shizuki*1|out:Make Disappear*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Farewell": 1,
+      "Elspeth's Smite": 1,
+      "Kaito Shizuki": 1
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)",
+      "+Farewell for Make Disappear (sweeper: they go wide with creatures)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Farewell*1|out:Make Disappear*2",
+     "in": {
+      "Farewell": 1,
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Make Disappear": 2
+     },
+     "reasons": [
+      "+Farewell for Make Disappear (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Elspeth's Smite*1,Farewell*1,Kaito Shizuki*1|out:Make Disappear*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Farewell": 1,
+      "Elspeth's Smite": 1,
+      "Kaito Shizuki": 1
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)",
+      "+Farewell for Make Disappear (sweeper: they go wide with creatures)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Farewell*1|out:Make Disappear*2",
+     "in": {
+      "Farewell": 1,
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Make Disappear": 2
+     },
+     "reasons": [
+      "+Farewell for Make Disappear (graveyard hate: they use their graveyard)",
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Farewell*1,Kaito Shizuki*2|out:Make Disappear*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Farewell": 1,
+      "Kaito Shizuki": 2
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)",
+      "+Farewell for Make Disappear (sweeper: they go wide with creatures)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Disdainful Stroke*1|out:Lord Skitter, Sewer King*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Lord Skitter, Sewer King (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Lord Skitter, Sewer King (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1|out:Lord Skitter, Sewer King*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Lord Skitter, Sewer King": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Lord Skitter, Sewer King (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Elspeth's Smite*1,Farewell*1,Kaito Shizuki*1|out:Make Disappear*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Farewell": 1,
+      "Elspeth's Smite": 1,
+      "Kaito Shizuki": 1
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)",
+      "+Farewell for Make Disappear (sweeper: they go wide with creatures)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Farewell*1,Kaito Shizuki*2|out:Make Disappear*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Farewell": 1,
+      "Kaito Shizuki": 2
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Make Disappear (creature removal: they play many creatures)",
+      "+Farewell for Make Disappear (sweeper: they go wide with creatures)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)",
+      "+Kaito Shizuki for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:5cc — Reid Duke (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Disdainful Stroke*2,Kaito Shizuki*1|out:Cut Down*2,The Wandering Emperor*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Destroy Evil": 2,
+      "Kaito Shizuki": 1
+     },
+     "out": {
+      "Cut Down": 2,
+      "The Wandering Emperor": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Destroy Evil for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for The Wandering Emperor (counterspell: they rely on key spells)",
+      "+Destroy Evil for The Wandering Emperor (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Kaito Shizuki for The Wandering Emperor (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

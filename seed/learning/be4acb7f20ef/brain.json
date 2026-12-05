@@ -383,5 +383,407 @@
   "Soldier Token": 6,
   "Cenote Scout": 1
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1|out:Faerie Mastermind*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1|out:Faerie Mastermind*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Go for the Throat*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Go for the Throat": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Go for the Throat (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*1,Loran of the Third Path*1|out:Faerie Mastermind*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "Faerie Mastermind": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Loran of the Third Path for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Cut Down*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1,Loran of the Third Path*1|out:No More Lies*3",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1,Loran of the Third Path*1|out:No More Lies*3",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1|out:No More Lies*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1
+     },
+     "out": {
+      "No More Lies": 2
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Destroy Evil*1,Long Goodbye*1|out:No More Lies*3",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Aclazotz, Deepest Betrayal for No More Lies (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1|out:No More Lies*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1
+     },
+     "out": {
+      "No More Lies": 2
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Destroy Evil*1,Disdainful Stroke*1,Negate*1,Tishana's Tidebinder*1|out:Cut Down*3,The Wandering Emperor*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Negate": 1,
+      "Aclazotz, Deepest Betrayal": 1,
+      "Destroy Evil": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Cut Down": 3,
+      "The Wandering Emperor": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)",
+      "+Aclazotz, Deepest Betrayal for Cut Down (hand disruption: they're a slower deck with key cards)",
+      "+Destroy Evil for The Wandering Emperor (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tishana's Tidebinder for The Wandering Emperor (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Destroy Evil*1,Disdainful Stroke*1,Negate*1,Tishana's Tidebinder*1|out:Cut Down*3,The Wandering Emperor*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Negate": 1,
+      "Aclazotz, Deepest Betrayal": 1,
+      "Destroy Evil": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Cut Down": 3,
+      "The Wandering Emperor": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Negate for Cut Down (counterspell: they rely on key spells)",
+      "+Aclazotz, Deepest Betrayal for Cut Down (hand disruption: they're a slower deck with key cards)",
+      "+Destroy Evil for The Wandering Emperor (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tishana's Tidebinder for The Wandering Emperor (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Destroy Evil*1,Long Goodbye*1|out:No More Lies*3",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Aclazotz, Deepest Betrayal for No More Lies (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Long Goodbye*1,Loran of the Third Path*1|out:No More Lies*3",
+     "in": {
+      "Destroy Evil": 1,
+      "Long Goodbye": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Destroy Evil for No More Lies (creature removal: they play many creatures)",
+      "+Long Goodbye for No More Lies (creature removal: they play many creatures)",
+      "+Loran of the Third Path for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Go for the Throat*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Go for the Throat": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Go for the Throat (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Cut Down*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*1|out:Faerie Mastermind*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Loran of the Third Path*1|out:Faerie Mastermind*2",
+     "in": {
+      "Destroy Evil": 1,
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "Faerie Mastermind": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Loran of the Third Path for Faerie Mastermind (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  }
+ }
 }

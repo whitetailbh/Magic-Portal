@@ -390,5 +390,180 @@
   "Hopeful Initiate": 32,
   "Thalia, Guardian of Thraben": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Archdruid's Charm*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Archdruid's Charm": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Archdruid's Charm*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Archdruid's Charm": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Arboreal Grazer*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 4,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Samuel Pardee (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Archdruid's Charm*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Archdruid's Charm": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Archdruid's Charm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Arboreal Grazer*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Arboreal Grazer (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

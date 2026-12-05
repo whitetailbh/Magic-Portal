@@ -409,5 +409,425 @@
   "Shark Token": 1,
   "Tenth District Legionnaire": 36
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Rakdos Midrange — Shota Yasooka (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Rending Volley*2|out:Archon of Sun's Grace*1,Deputy of Detention*1",
+     "in": {
+      "Rending Volley": 2
+     },
+     "out": {
+      "Deputy of Detention": 1,
+      "Archon of Sun's Grace": 1
+     },
+     "reasons": [
+      "+Rending Volley for Deputy of Detention (creature removal: they play many creatures)",
+      "+Rending Volley for Archon of Sun's Grace (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Rending Volley*1|out:Deputy of Detention*1",
+     "in": {
+      "Rending Volley": 1
+     },
+     "out": {
+      "Deputy of Detention": 1
+     },
+     "reasons": [
+      "+Rending Volley for Deputy of Detention (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Rending Volley*2|out:Archon of Sun's Grace*1,Deputy of Detention*1",
+     "in": {
+      "Rending Volley": 2
+     },
+     "out": {
+      "Deputy of Detention": 1,
+      "Archon of Sun's Grace": 1
+     },
+     "reasons": [
+      "+Rending Volley for Deputy of Detention (creature removal: they play many creatures)",
+      "+Rending Volley for Archon of Sun's Grace (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Alpine Moon*1,Archon of Emeria*1,Mystical Dispute*2,Temporary Lockdown*2,Yorion, Sky Nomad*1|out:Chained to the Rocks*4,Leyline Binding*1,Oath of Chandra*2",
+     "in": {
+      "Mystical Dispute": 2,
+      "Archon of Emeria": 1,
+      "Alpine Moon": 1,
+      "Yorion, Sky Nomad": 1,
+      "Temporary Lockdown": 2
+     },
+     "out": {
+      "Oath of Chandra": 2,
+      "Chained to the Rocks": 4,
+      "Leyline Binding": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Archon of Emeria for Chained to the Rocks (better in this matchup)",
+      "+Alpine Moon for Chained to the Rocks (better in this matchup)",
+      "+Yorion, Sky Nomad for Chained to the Rocks (better in this matchup)",
+      "+Temporary Lockdown for Chained to the Rocks (better in this matchup)",
+      "+Temporary Lockdown for Leyline Binding (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Oath of Chandra*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Oath of Chandra": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Rending Volley*1|out:Deputy of Detention*1",
+     "in": {
+      "Rending Volley": 1
+     },
+     "out": {
+      "Deputy of Detention": 1
+     },
+     "reasons": [
+      "+Rending Volley for Deputy of Detention (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Rending Volley*2|out:Agent of Treachery*1,Titan of Industry*1",
+     "in": {
+      "Rending Volley": 2
+     },
+     "out": {
+      "Agent of Treachery": 1,
+      "Titan of Industry": 1
+     },
+     "reasons": [
+      "+Rending Volley for Agent of Treachery (creature removal: they play many creatures)",
+      "+Rending Volley for Titan of Industry (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rending Volley*1|out:Agent of Treachery*1",
+     "in": {
+      "Rending Volley": 1
+     },
+     "out": {
+      "Agent of Treachery": 1
+     },
+     "reasons": [
+      "+Rending Volley for Agent of Treachery (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Rending Volley*2|out:Agent of Treachery*1,Titan of Industry*1",
+     "in": {
+      "Rending Volley": 2
+     },
+     "out": {
+      "Agent of Treachery": 1,
+      "Titan of Industry": 1
+     },
+     "reasons": [
+      "+Rending Volley for Agent of Treachery (creature removal: they play many creatures)",
+      "+Rending Volley for Titan of Industry (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Rending Volley*1|out:Agent of Treachery*1",
+     "in": {
+      "Rending Volley": 1
+     },
+     "out": {
+      "Agent of Treachery": 1
+     },
+     "reasons": [
+      "+Rending Volley for Agent of Treachery (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Alpine Moon*1,Archon of Emeria*1,Mystical Dispute*2,Temporary Lockdown*2,Yorion, Sky Nomad*1|out:Chained to the Rocks*4,Leyline Binding*1,Oath of Chandra*2",
+     "in": {
+      "Mystical Dispute": 2,
+      "Archon of Emeria": 1,
+      "Alpine Moon": 1,
+      "Yorion, Sky Nomad": 1,
+      "Temporary Lockdown": 2
+     },
+     "out": {
+      "Oath of Chandra": 2,
+      "Chained to the Rocks": 4,
+      "Leyline Binding": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Archon of Emeria for Chained to the Rocks (better in this matchup)",
+      "+Alpine Moon for Chained to the Rocks (better in this matchup)",
+      "+Yorion, Sky Nomad for Chained to the Rocks (better in this matchup)",
+      "+Temporary Lockdown for Chained to the Rocks (better in this matchup)",
+      "+Temporary Lockdown for Leyline Binding (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1|out:Oath of Chandra*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Oath of Chandra": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Alpine Moon*1,Archon of Emeria*1,Mystical Dispute*3,Temporary Lockdown*1,Yorion, Sky Nomad*1|out:Chained to the Rocks*4,Leyline Binding*1,Oath of Chandra*2",
+     "in": {
+      "Mystical Dispute": 3,
+      "Archon of Emeria": 1,
+      "Alpine Moon": 1,
+      "Yorion, Sky Nomad": 1,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Oath of Chandra": 2,
+      "Chained to the Rocks": 4,
+      "Leyline Binding": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Chained to the Rocks (counterspell: they rely on key spells)",
+      "+Archon of Emeria for Chained to the Rocks (better in this matchup)",
+      "+Alpine Moon for Chained to the Rocks (better in this matchup)",
+      "+Yorion, Sky Nomad for Chained to the Rocks (better in this matchup)",
+      "+Temporary Lockdown for Leyline Binding (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Archon of Emeria*1,Mystical Dispute*3|out:Chained to the Rocks*2,Oath of Chandra*2",
+     "in": {
+      "Mystical Dispute": 3,
+      "Archon of Emeria": 1
+     },
+     "out": {
+      "Oath of Chandra": 2,
+      "Chained to the Rocks": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Chained to the Rocks (counterspell: they rely on key spells)",
+      "+Archon of Emeria for Chained to the Rocks (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Alpine Moon*1,Archon of Emeria*1,Mystical Dispute*3,Temporary Lockdown*1,Yorion, Sky Nomad*1|out:Chained to the Rocks*4,Leyline Binding*1,Oath of Chandra*2",
+     "in": {
+      "Mystical Dispute": 3,
+      "Archon of Emeria": 1,
+      "Alpine Moon": 1,
+      "Yorion, Sky Nomad": 1,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Oath of Chandra": 2,
+      "Chained to the Rocks": 4,
+      "Leyline Binding": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Chained to the Rocks (counterspell: they rely on key spells)",
+      "+Archon of Emeria for Chained to the Rocks (better in this matchup)",
+      "+Alpine Moon for Chained to the Rocks (better in this matchup)",
+      "+Yorion, Sky Nomad for Chained to the Rocks (better in this matchup)",
+      "+Temporary Lockdown for Leyline Binding (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Archon of Emeria*1,Mystical Dispute*3|out:Chained to the Rocks*2,Oath of Chandra*2",
+     "in": {
+      "Mystical Dispute": 3,
+      "Archon of Emeria": 1
+     },
+     "out": {
+      "Oath of Chandra": 2,
+      "Chained to the Rocks": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Chained to the Rocks (counterspell: they rely on key spells)",
+      "+Archon of Emeria for Chained to the Rocks (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1|out:Oath of Chandra*1",
+     "in": {
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Oath of Chandra": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Oath of Chandra (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)": {
+   "plans": [
+    {
+     "id": "in:Rending Volley*2|out:Agent of Treachery*1,Titan of Industry*1",
+     "in": {
+      "Rending Volley": 2
+     },
+     "out": {
+      "Agent of Treachery": 1,
+      "Titan of Industry": 1
+     },
+     "reasons": [
+      "+Rending Volley for Agent of Treachery (creature removal: they play many creatures)",
+      "+Rending Volley for Titan of Industry (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

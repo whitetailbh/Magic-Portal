@@ -373,5 +373,283 @@
   "Ragavan, Nimble Pilferer": 2,
   "Solitude": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Unholy Heat*2|out:Emrakul, the Promised End*1,Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Unholy Heat for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*2|out:Emrakul, the Promised End*1,Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Unholy Heat for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Damping Sphere": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Damping Sphere for Soul-Guide Lantern (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Damping Sphere": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Damping Sphere for Soul-Guide Lantern (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Damping Sphere*2,Soulless Jailer*1,Thief of Existence*1,Vexing Bauble*1|out:Kozilek's Command*4,Soul-Guide Lantern*1",
+     "in": {
+      "Damping Sphere": 2,
+      "Vexing Bauble": 1,
+      "Soulless Jailer": 1,
+      "Thief of Existence": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Kozilek's Command": 4
+     },
+     "reasons": [
+      "+Damping Sphere for Soul-Guide Lantern (better in this matchup)",
+      "+Damping Sphere for Kozilek's Command (better in this matchup)",
+      "+Vexing Bauble for Kozilek's Command (better in this matchup)",
+      "+Soulless Jailer for Kozilek's Command (better in this matchup)",
+      "+Thief of Existence for Kozilek's Command (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:Damping Sphere*2,Soulless Jailer*1,Thief of Existence*1,Vexing Bauble*1|out:Kozilek's Command*4,Soul-Guide Lantern*1",
+     "in": {
+      "Damping Sphere": 2,
+      "Vexing Bauble": 1,
+      "Soulless Jailer": 1,
+      "Thief of Existence": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Kozilek's Command": 4
+     },
+     "reasons": [
+      "+Damping Sphere for Soul-Guide Lantern (better in this matchup)",
+      "+Damping Sphere for Kozilek's Command (better in this matchup)",
+      "+Vexing Bauble for Kozilek's Command (better in this matchup)",
+      "+Soulless Jailer for Kozilek's Command (better in this matchup)",
+      "+Thief of Existence for Kozilek's Command (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Damping Sphere*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Damping Sphere": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Damping Sphere for Soul-Guide Lantern (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

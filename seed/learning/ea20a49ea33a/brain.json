@@ -363,5 +363,285 @@
   "Primeval Titan": 24,
   "Sheoldred, the Apocalypse": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Teferi, Time Raveler*2|out:Nadu, Winged Wisdom*2,Noble Hierarch*1",
+     "in": {
+      "Teferi, Time Raveler": 2,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Noble Hierarch": 1,
+      "Nadu, Winged Wisdom": 2
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Noble Hierarch (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spell Pierce for Nadu, Winged Wisdom (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Nadu, Winged Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Spell Pierce*1,Teferi, Time Raveler*1|out:Nadu, Winged Wisdom*1,The One Ring*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Teferi, Time Raveler": 1
+     },
+     "out": {
+      "The One Ring": 1,
+      "Nadu, Winged Wisdom": 1
+     },
+     "reasons": [
+      "+Spell Pierce for The One Ring (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Nadu, Winged Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Teferi, Time Raveler*2|out:Nadu, Winged Wisdom*2,Noble Hierarch*1",
+     "in": {
+      "Teferi, Time Raveler": 2,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Noble Hierarch": 1,
+      "Nadu, Winged Wisdom": 2
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Noble Hierarch (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spell Pierce for Nadu, Winged Wisdom (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Nadu, Winged Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Teferi, Time Raveler*1|out:Nadu, Winged Wisdom*1,The One Ring*1",
+     "in": {
+      "Spell Pierce": 1,
+      "Teferi, Time Raveler": 1
+     },
+     "out": {
+      "The One Ring": 1,
+      "Nadu, Winged Wisdom": 1
+     },
+     "reasons": [
+      "+Spell Pierce for The One Ring (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Nadu, Winged Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:The One Ring*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "The One Ring": 1
+     },
+     "reasons": [
+      "+Spell Pierce for The One Ring (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Teferi, Time Raveler*2|out:Bristly Bill, Spine Sower*1,Noble Hierarch*1",
+     "in": {
+      "Teferi, Time Raveler": 2
+     },
+     "out": {
+      "Noble Hierarch": 1,
+      "Bristly Bill, Spine Sower": 1
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Noble Hierarch (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Teferi, Time Raveler for Bristly Bill, Spine Sower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Teferi, Time Raveler*2|out:Bristly Bill, Spine Sower*1,Noble Hierarch*1",
+     "in": {
+      "Teferi, Time Raveler": 2
+     },
+     "out": {
+      "Noble Hierarch": 1,
+      "Bristly Bill, Spine Sower": 1
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Noble Hierarch (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Teferi, Time Raveler for Bristly Bill, Spine Sower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:The One Ring*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "The One Ring": 1
+     },
+     "reasons": [
+      "+Spell Pierce for The One Ring (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Teferi, Time Raveler*2|out:Nadu, Winged Wisdom*2,Noble Hierarch*1",
+     "in": {
+      "Teferi, Time Raveler": 2,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Noble Hierarch": 1,
+      "Nadu, Winged Wisdom": 2
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Noble Hierarch (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spell Pierce for Nadu, Winged Wisdom (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Nadu, Winged Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Teferi, Time Raveler*2|out:Nadu, Winged Wisdom*2,Noble Hierarch*1",
+     "in": {
+      "Teferi, Time Raveler": 2,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Noble Hierarch": 1,
+      "Nadu, Winged Wisdom": 2
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Noble Hierarch (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spell Pierce for Nadu, Winged Wisdom (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Nadu, Winged Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

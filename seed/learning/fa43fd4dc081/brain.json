@@ -366,5 +366,419 @@
   "Doc Aurlock, Grizzled Genius": 16,
   "Bramble Familiar": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Price of Freedom*1|out:Accumulate Wisdom*1",
+     "in": {
+      "Price of Freedom": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Price of Freedom for Accumulate Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Price of Freedom*1|out:Accumulate Wisdom*1",
+     "in": {
+      "Price of Freedom": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Price of Freedom for Accumulate Wisdom (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1|out:Accumulate Wisdom*1",
+     "in": {
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1,Soul-Guide Lantern*2,Torch the Tower*1|out:Accumulate Wisdom*4",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Pyroclasm": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 4
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)",
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1,Spell Pierce*1|out:Firebending Lesson*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*1|out:Accumulate Wisdom*1",
+     "in": {
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*3",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*3",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1|out:Accumulate Wisdom*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1|out:Accumulate Wisdom*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Spider-Sense*1|out:Firebending Lesson*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Price of Freedom*1,Spell Pierce*1,Spider-Sense*1|out:Firebending Lesson*3",
+     "in": {
+      "Spell Pierce": 1,
+      "Price of Freedom": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Price of Freedom for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1,Spider-Sense*1|out:Firebending Lesson*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Price of Freedom*1,Spell Pierce*1,Spider-Sense*1|out:Firebending Lesson*3",
+     "in": {
+      "Spell Pierce": 1,
+      "Price of Freedom": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Price of Freedom for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1,Spell Pierce*1,Spider-Sense*1|out:Firebending Lesson*3",
+     "in": {
+      "Spell Pierce": 1,
+      "Spider-Sense": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*1,Soul-Guide Lantern*2,Torch the Tower*1|out:Accumulate Wisdom*4",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Pyroclasm": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 4
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)",
+      "+Soul-Guide Lantern for Accumulate Wisdom (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*1,Spell Pierce*1|out:Firebending Lesson*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1,Spell Pierce*1,Spider-Sense*1|out:Firebending Lesson*3",
+     "in": {
+      "Spell Pierce": 1,
+      "Spider-Sense": 1,
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Firebending Lesson": 3
+     },
+     "reasons": [
+      "+Spell Pierce for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Spider-Sense for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*1|out:Accumulate Wisdom*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1|out:Accumulate Wisdom*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

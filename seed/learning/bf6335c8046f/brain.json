@@ -355,5 +355,267 @@
   "Phlage, Titan of Fire's Fury": 24,
   "Murktide Regent": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*1|out:The One Ring*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "The One Ring": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Tear Asunder*1|out:Arboreal Grazer*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Arboreal Grazer (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*1|out:The One Ring*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "The One Ring": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Tear Asunder*1|out:Arboreal Grazer*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Arboreal Grazer (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Tear Asunder*2|out:Arboreal Grazer*1,The One Ring*1",
+     "in": {
+      "Tear Asunder": 2
+     },
+     "out": {
+      "The One Ring": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (creature removal: they play many creatures)",
+      "+Tear Asunder for Arboreal Grazer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 4,
+     "wins": 3
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Tear Asunder*2|out:Arboreal Grazer*1,The One Ring*1",
+     "in": {
+      "Tear Asunder": 2
+     },
+     "out": {
+      "The One Ring": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (creature removal: they play many creatures)",
+      "+Tear Asunder for Arboreal Grazer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*1|out:Arboreal Grazer*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Arboreal Grazer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*2|out:Arboreal Grazer*1,The One Ring*1",
+     "in": {
+      "Tear Asunder": 2
+     },
+     "out": {
+      "The One Ring": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (creature removal: they play many creatures)",
+      "+Tear Asunder for Arboreal Grazer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*1|out:The One Ring*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "The One Ring": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*1|out:The One Ring*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "The One Ring": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Tear Asunder*2|out:Arboreal Grazer*1,The One Ring*1",
+     "in": {
+      "Tear Asunder": 2
+     },
+     "out": {
+      "The One Ring": 1,
+      "Arboreal Grazer": 1
+     },
+     "reasons": [
+      "+Tear Asunder for The One Ring (creature removal: they play many creatures)",
+      "+Tear Asunder for Arboreal Grazer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

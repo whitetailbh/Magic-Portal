@@ -421,5 +421,559 @@
   "Magebane Lizard": 4,
   "Manifold Mouse": 18
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*2,Ral, Crackling Wit*1|out:Get Out*1,Spell Pierce*1,Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 2,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Spell Snare": 3,
+      "Spell Pierce": 1,
+      "Get Out": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)",
+      "+Hexing Squelcher for Spell Pierce (better in this matchup)",
+      "+Ral, Crackling Wit for Get Out (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*1|out:Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 1
+     },
+     "out": {
+      "Spell Snare": 3
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*2,Ral, Crackling Wit*1|out:Get Out*1,Spell Pierce*1,Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 2,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Spell Snare": 3,
+      "Spell Pierce": 1,
+      "Get Out": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)",
+      "+Hexing Squelcher for Spell Pierce (better in this matchup)",
+      "+Ral, Crackling Wit for Get Out (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*1|out:Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 1
+     },
+     "out": {
+      "Spell Snare": 3
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*1|out:Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 1
+     },
+     "out": {
+      "Spell Snare": 3
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Skycrash*1|out:Burst Lightning*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Skycrash": 1
+     },
+     "out": {
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Burst Lightning*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Burst Lightning": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Skycrash*1|out:Burst Lightning*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Skycrash": 1
+     },
+     "out": {
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Burst Lightning*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Burst Lightning": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Ghost Vacuum*1,Hexing Squelcher*1,Skycrash*1|out:Burst Lightning*3,Impractical Joke*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1,
+      "Skycrash": 1,
+      "Get Out": 1,
+      "Hexing Squelcher": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Impractical Joke": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Get Out for Impractical Joke (counterspell: they rely on key spells)",
+      "+Hexing Squelcher for Impractical Joke (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1,Skycrash*1|out:Burst Lightning*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1,
+      "Skycrash": 1
+     },
+     "out": {
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1|out:Burst Lightning*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Ghost Vacuum*1|out:Burst Lightning*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Get Out for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*2,Ral, Crackling Wit*1|out:Get Out*1,Spell Pierce*1,Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 2,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Spell Snare": 3,
+      "Spell Pierce": 1,
+      "Get Out": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)",
+      "+Hexing Squelcher for Spell Pierce (better in this matchup)",
+      "+Ral, Crackling Wit for Get Out (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Skycrash*1|out:Burst Lightning*3",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Skycrash": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Get Out for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Ghost Vacuum*1,Skycrash*1|out:Burst Lightning*3,Impractical Joke*1",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Skycrash": 1,
+      "Ghost Vacuum": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Impractical Joke": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Get Out for Impractical Joke (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Ghost Vacuum*1,Hexing Squelcher*1,Skycrash*1|out:Burst Lightning*3,Impractical Joke*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1,
+      "Skycrash": 1,
+      "Get Out": 1,
+      "Hexing Squelcher": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Impractical Joke": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Get Out for Impractical Joke (counterspell: they rely on key spells)",
+      "+Hexing Squelcher for Impractical Joke (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1,Skycrash*1|out:Burst Lightning*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1,
+      "Skycrash": 1
+     },
+     "out": {
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1|out:Burst Lightning*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Ghost Vacuum*1|out:Burst Lightning*3",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Get Out for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Broadside Barrage*1,Hexing Squelcher*2,Ral, Crackling Wit*1|out:Get Out*1,Spell Pierce*1,Spell Snare*3",
+     "in": {
+      "Abrade": 1,
+      "Broadside Barrage": 1,
+      "Hexing Squelcher": 2,
+      "Ral, Crackling Wit": 1
+     },
+     "out": {
+      "Spell Snare": 3,
+      "Spell Pierce": 1,
+      "Get Out": 1
+     },
+     "reasons": [
+      "+Abrade for Spell Snare (creature removal: they play many creatures)",
+      "+Broadside Barrage for Spell Snare (creature removal: they play many creatures)",
+      "+Hexing Squelcher for Spell Snare (better in this matchup)",
+      "+Hexing Squelcher for Spell Pierce (better in this matchup)",
+      "+Ral, Crackling Wit for Get Out (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Skycrash*1|out:Burst Lightning*3",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Skycrash": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Burst Lightning": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Get Out for Burst Lightning (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Get Out*1,Ghost Vacuum*1,Skycrash*1|out:Burst Lightning*3,Impractical Joke*1",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Skycrash": 1,
+      "Ghost Vacuum": 1,
+      "Get Out": 1
+     },
+     "out": {
+      "Burst Lightning": 3,
+      "Impractical Joke": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Burst Lightning (counterspell: they rely on key spells)",
+      "+Skycrash for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Ghost Vacuum for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Get Out for Impractical Joke (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

@@ -347,5 +347,319 @@
   "Gran-Gran": 14,
   "Hired Claw": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dreadmaw's Ire*1,Pawpatch Formation*1|out:Monastery Swiftspear*1,Slickshot Show-Off*1",
+     "in": {
+      "Dreadmaw's Ire": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1,
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dreadmaw's Ire*1,Pawpatch Formation*1|out:Slickshot Show-Off*2",
+     "in": {
+      "Dreadmaw's Ire": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 2
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1,Pawpatch Formation*1|out:Monastery Swiftspear*1,Slickshot Show-Off*1",
+     "in": {
+      "Dreadmaw's Ire": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1,
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 2
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Monastery Swiftspear (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1,Pawpatch Formation*1|out:Slickshot Show-Off*2",
+     "in": {
+      "Dreadmaw's Ire": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 2
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Slickshot Show-Off (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Looting — Jean-emmanuel Depraz (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Dreadmaw's Ire*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Dreadmaw's Ire": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Dreadmaw's Ire for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Monastery Swiftspear (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Burst Lightning*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Burst Lightning": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Burst Lightning for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Burst Lightning*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Burst Lightning": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Burst Lightning for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

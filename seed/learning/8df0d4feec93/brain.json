@@ -387,5 +387,416 @@
   "Fish Token": 1,
   "Overlord of the Hauntwoods": 30
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)": {
+   "plans": [
+    {
+     "id": "in:Glistening Deluge*2,Jace, the Perfected Mind*1,Path of Peril*1|out:Ertai Resurrected*2,Relic of Legends*2",
+     "in": {
+      "Path of Peril": 1,
+      "Glistening Deluge": 2,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Ertai Resurrected": 2,
+      "Relic of Legends": 2
+     },
+     "reasons": [
+      "+Path of Peril for Ertai Resurrected (sweeper: they go wide with creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Relic of Legends (creature removal: they play many creatures)",
+      "+Glistening Deluge for Relic of Legends (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Glistening Deluge*1,Jace, the Perfected Mind*1,Path of Peril*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1,
+      "Glistening Deluge": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Glistening Deluge*2,Jace, the Perfected Mind*1,Path of Peril*1|out:Ertai Resurrected*2,Relic of Legends*2",
+     "in": {
+      "Path of Peril": 1,
+      "Glistening Deluge": 2,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Ertai Resurrected": 2,
+      "Relic of Legends": 2
+     },
+     "reasons": [
+      "+Path of Peril for Ertai Resurrected (sweeper: they go wide with creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Relic of Legends (creature removal: they play many creatures)",
+      "+Glistening Deluge for Relic of Legends (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Glistening Deluge*1,Jace, the Perfected Mind*1,Path of Peril*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1,
+      "Glistening Deluge": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Glistening Deluge*1,Jace, the Perfected Mind*1,Path of Peril*1,Turn the Earth*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2,Relic of Legends*1",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1,
+      "Glistening Deluge": 1,
+      "Turn the Earth": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2,
+      "Relic of Legends": 1
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)",
+      "+Turn the Earth for Relic of Legends (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1,Path of Peril*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*1",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 1
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1,Path of Peril*1,Turn the Earth*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2",
+     "in": {
+      "Turn the Earth": 1,
+      "Jace, the Perfected Mind": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2
+     },
+     "reasons": [
+      "+Turn the Earth for Aclazotz, Deepest Betrayal (life gain: they try to burn or race you)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Path of Peril for Ertai Resurrected (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1|out:Aclazotz, Deepest Betrayal*1",
+     "in": {
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Aclazotz, Deepest Betrayal (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Dimir Control — Javier Dominguez (World Championship 30, 1)": {
+   "plans": [
+    {
+     "id": "in:Ertai Resurrected*1|out:Go for the Throat*1",
+     "in": {
+      "Ertai Resurrected": 1
+     },
+     "out": {
+      "Go for the Throat": 1
+     },
+     "reasons": [
+      "+Ertai Resurrected for Go for the Throat (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Ertai Resurrected*1|out:Go for the Throat*1",
+     "in": {
+      "Ertai Resurrected": 1
+     },
+     "out": {
+      "Go for the Throat": 1
+     },
+     "reasons": [
+      "+Ertai Resurrected for Go for the Throat (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Ertai Resurrected*1|out:Cut Down*1",
+     "in": {
+      "Ertai Resurrected": 1
+     },
+     "out": {
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Ertai Resurrected for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Glistening Deluge*1,Jace, the Perfected Mind*1,Path of Peril*1,Turn the Earth*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2,Relic of Legends*1",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1,
+      "Glistening Deluge": 1,
+      "Turn the Earth": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2,
+      "Relic of Legends": 1
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)",
+      "+Turn the Earth for Relic of Legends (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Jace, the Perfected Mind*1,Path of Peril*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*1",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 1
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Jace, the Perfected Mind*1,Path of Peril*1,Turn the Earth*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2",
+     "in": {
+      "Turn the Earth": 1,
+      "Jace, the Perfected Mind": 1,
+      "Path of Peril": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2
+     },
+     "reasons": [
+      "+Turn the Earth for Aclazotz, Deepest Betrayal (life gain: they try to burn or race you)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Path of Peril for Ertai Resurrected (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Glistening Deluge*1,Jace, the Perfected Mind*1,Path of Peril*1|out:Aclazotz, Deepest Betrayal*1,Ertai Resurrected*2",
+     "in": {
+      "Path of Peril": 1,
+      "Jace, the Perfected Mind": 1,
+      "Glistening Deluge": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1,
+      "Ertai Resurrected": 2
+     },
+     "reasons": [
+      "+Path of Peril for Aclazotz, Deepest Betrayal (sweeper: they go wide with creatures)",
+      "+Jace, the Perfected Mind for Ertai Resurrected (creature removal: they play many creatures)",
+      "+Glistening Deluge for Ertai Resurrected (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Jace, the Perfected Mind*1|out:Aclazotz, Deepest Betrayal*1",
+     "in": {
+      "Jace, the Perfected Mind": 1
+     },
+     "out": {
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "reasons": [
+      "+Jace, the Perfected Mind for Aclazotz, Deepest Betrayal (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ertai Resurrected*1|out:Cut Down*1",
+     "in": {
+      "Ertai Resurrected": 1
+     },
+     "out": {
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Ertai Resurrected for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

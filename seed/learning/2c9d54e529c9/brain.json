@@ -385,5 +385,497 @@
   "Restless Anchorage": 48,
   "Spirit Token": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Golgari Aggro — Marcio Carvalho (World Championship 30, 2)": {
+   "plans": [
+    {
+     "id": "in:Depopulate*1,Disdainful Stroke*1,Go for the Throat*1,Tranquil Frillback*1|out:Herd Migration*3,Nissa, Ascended Animist*1",
+     "in": {
+      "Go for the Throat": 1,
+      "Depopulate": 1,
+      "Disdainful Stroke": 1,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Herd Migration": 3,
+      "Nissa, Ascended Animist": 1
+     },
+     "reasons": [
+      "+Go for the Throat for Herd Migration (creature removal: they play many creatures)",
+      "+Depopulate for Herd Migration (sweeper: they go wide with creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Nissa, Ascended Animist (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Tranquil Frillback*1|out:Atraxa, Grand Unifier*2,Nissa, Ascended Animist*1",
+     "in": {
+      "Tranquil Frillback": 1,
+      "Go for the Throat": 1,
+      "Depopulate": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Tranquil Frillback for Nissa, Ascended Animist (graveyard hate: they use their graveyard)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Depopulate for Atraxa, Grand Unifier (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Depopulate*1,Disdainful Stroke*1,Go for the Throat*1,Tranquil Frillback*1|out:Herd Migration*3,Nissa, Ascended Animist*1",
+     "in": {
+      "Go for the Throat": 1,
+      "Depopulate": 1,
+      "Disdainful Stroke": 1,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Herd Migration": 3,
+      "Nissa, Ascended Animist": 1
+     },
+     "reasons": [
+      "+Go for the Throat for Herd Migration (creature removal: they play many creatures)",
+      "+Depopulate for Herd Migration (sweeper: they go wide with creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Nissa, Ascended Animist (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Tranquil Frillback*1|out:Atraxa, Grand Unifier*2,Nissa, Ascended Animist*1",
+     "in": {
+      "Tranquil Frillback": 1,
+      "Go for the Throat": 1,
+      "Depopulate": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Tranquil Frillback for Nissa, Ascended Animist (graveyard hate: they use their graveyard)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Depopulate for Atraxa, Grand Unifier (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Depopulate*1,Go*1|out:Atraxa, Grand Unifier*1,the Throat for Nissa, Ascended Animist*1",
+     "in": {
+      "Go": 1,
+      "Depopulate": 1
+     },
+     "out": {
+      "the Throat for Nissa, Ascended Animist": 1,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Go for the Throat for Nissa, Ascended Animist (creature removal: they play many creatures)",
+      "+Depopulate for Atraxa, Grand Unifier (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Sunset Revelry*1,Tranquil Frillback*1|out:Atraxa, Grand Unifier*1,Nissa, Ascended Animist*1,Virtue of Persistence*2",
+     "in": {
+      "Go for the Throat": 1,
+      "Depopulate": 1,
+      "Tranquil Frillback": 1,
+      "Sunset Revelry": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Virtue of Persistence": 2,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Go for the Throat for Nissa, Ascended Animist (creature removal: they play many creatures)",
+      "+Depopulate for Virtue of Persistence (sweeper: they go wide with creatures)",
+      "+Tranquil Frillback for Virtue of Persistence (graveyard hate: they use their graveyard)",
+      "+Sunset Revelry for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Sunset Revelry*1,The Wandering Emperor*1|out:Atraxa, Grand Unifier*2,Nissa, Ascended Animist*1,Virtue of Persistence*1",
+     "in": {
+      "Depopulate": 1,
+      "Go for the Throat": 1,
+      "The Wandering Emperor": 1,
+      "Sunset Revelry": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 2,
+      "Virtue of Persistence": 1,
+      "Nissa, Ascended Animist": 1
+     },
+     "reasons": [
+      "+Depopulate for Atraxa, Grand Unifier (sweeper: they go wide with creatures)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+The Wandering Emperor for Virtue of Persistence (creature removal: they play many creatures)",
+      "+Sunset Revelry for Nissa, Ascended Animist (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Depopulate*1,Go*1|out:Nissa, Ascended Animist*1,the Throat for Atraxa, Grand Unifier*1",
+     "in": {
+      "Depopulate": 1,
+      "Go": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "the Throat for Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Depopulate for Nissa, Ascended Animist (sweeper: they go wide with creatures)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Go for the Throat*1,The Wandering Emperor*1,Tranquil Frillback*2,Tyrranax Rex*1|out:Nissa, Ascended Animist*1,Sunfall*4",
+     "in": {
+      "The Wandering Emperor": 1,
+      "Go for the Throat": 1,
+      "Tranquil Frillback": 2,
+      "Tyrranax Rex": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Sunfall": 4
+     },
+     "reasons": [
+      "+The Wandering Emperor for Nissa, Ascended Animist (life gain: they try to burn or race you)",
+      "+Go for the Throat for Sunfall (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tyrranax Rex for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Sunset Revelry*1|out:Atraxa, Grand Unifier*2,Nissa, Ascended Animist*1",
+     "in": {
+      "Depopulate": 1,
+      "Go for the Throat": 1,
+      "Sunset Revelry": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Depopulate for Nissa, Ascended Animist (sweeper: they go wide with creatures)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Sunset Revelry for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*3,Tranquil Frillback*2,Tyrranax Rex*2|out:Herd Migration*2,Nissa, Ascended Animist*1,Sunfall*4",
+     "in": {
+      "Disdainful Stroke": 3,
+      "Tranquil Frillback": 2,
+      "Tyrranax Rex": 2
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Sunfall": 4,
+      "Herd Migration": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Nissa, Ascended Animist (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Sunfall (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Sunfall (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tyrranax Rex for Herd Migration (better in this matchup)",
+      "+Tyrranax Rex for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*3,Tranquil Frillback*2,Tyrranax Rex*2|out:Herd Migration*2,Nissa, Ascended Animist*1,Sunfall*4",
+     "in": {
+      "Disdainful Stroke": 3,
+      "Tranquil Frillback": 2,
+      "Tyrranax Rex": 2
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Sunfall": 4,
+      "Herd Migration": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Nissa, Ascended Animist (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Sunfall (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Sunfall (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tyrranax Rex for Herd Migration (better in this matchup)",
+      "+Tyrranax Rex for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Depopulate*1,Disdainful Stroke*1,Go for the Throat*1,The Wandering Emperor*1|out:Herd Migration*3,Nissa, Ascended Animist*1",
+     "in": {
+      "Go for the Throat": 1,
+      "Disdainful Stroke": 1,
+      "Depopulate": 1,
+      "The Wandering Emperor": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Herd Migration": 3
+     },
+     "reasons": [
+      "+Go for the Throat for Nissa, Ascended Animist (creature removal: they play many creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Depopulate for Herd Migration (sweeper: they go wide with creatures)",
+      "+The Wandering Emperor for Herd Migration (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Depopulate*1,Go*1|out:Atraxa, Grand Unifier*1,the Throat for Nissa, Ascended Animist*1",
+     "in": {
+      "Go": 1,
+      "Depopulate": 1
+     },
+     "out": {
+      "the Throat for Nissa, Ascended Animist": 1,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Go for the Throat for Nissa, Ascended Animist (creature removal: they play many creatures)",
+      "+Depopulate for Atraxa, Grand Unifier (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Sunset Revelry*1,Tranquil Frillback*1|out:Atraxa, Grand Unifier*1,Nissa, Ascended Animist*1,Virtue of Persistence*2",
+     "in": {
+      "Go for the Throat": 1,
+      "Depopulate": 1,
+      "Tranquil Frillback": 1,
+      "Sunset Revelry": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Virtue of Persistence": 2,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Go for the Throat for Nissa, Ascended Animist (creature removal: they play many creatures)",
+      "+Depopulate for Virtue of Persistence (sweeper: they go wide with creatures)",
+      "+Tranquil Frillback for Virtue of Persistence (graveyard hate: they use their graveyard)",
+      "+Sunset Revelry for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Jean-emmanuel Depraz (Magic World Championship XXIX, 1)": {
+   "plans": [
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Sunset Revelry*1,The Wandering Emperor*1|out:Atraxa, Grand Unifier*2,Nissa, Ascended Animist*1,Virtue of Persistence*1",
+     "in": {
+      "Depopulate": 1,
+      "Go for the Throat": 1,
+      "The Wandering Emperor": 1,
+      "Sunset Revelry": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 2,
+      "Virtue of Persistence": 1,
+      "Nissa, Ascended Animist": 1
+     },
+     "reasons": [
+      "+Depopulate for Atraxa, Grand Unifier (sweeper: they go wide with creatures)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+The Wandering Emperor for Virtue of Persistence (creature removal: they play many creatures)",
+      "+Sunset Revelry for Nissa, Ascended Animist (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Depopulate*1,Disdainful Stroke*1,Go for the Throat*1,The Wandering Emperor*1|out:Herd Migration*3,Nissa, Ascended Animist*1",
+     "in": {
+      "Go for the Throat": 1,
+      "Disdainful Stroke": 1,
+      "Depopulate": 1,
+      "The Wandering Emperor": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Herd Migration": 3
+     },
+     "reasons": [
+      "+Go for the Throat for Nissa, Ascended Animist (creature removal: they play many creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Depopulate for Herd Migration (sweeper: they go wide with creatures)",
+      "+The Wandering Emperor for Herd Migration (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Depopulate*1,Go*1|out:Nissa, Ascended Animist*1,the Throat for Atraxa, Grand Unifier*1",
+     "in": {
+      "Depopulate": 1,
+      "Go": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "the Throat for Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Depopulate for Nissa, Ascended Animist (sweeper: they go wide with creatures)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Go for the Throat*1,The Wandering Emperor*1,Tranquil Frillback*2,Tyrranax Rex*1|out:Nissa, Ascended Animist*1,Sunfall*4",
+     "in": {
+      "The Wandering Emperor": 1,
+      "Go for the Throat": 1,
+      "Tranquil Frillback": 2,
+      "Tyrranax Rex": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Sunfall": 4
+     },
+     "reasons": [
+      "+The Wandering Emperor for Nissa, Ascended Animist (life gain: they try to burn or race you)",
+      "+Go for the Throat for Sunfall (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tranquil Frillback for Sunfall (better in this matchup)",
+      "+Tyrranax Rex for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Depopulate*1,Go for the Throat*1,Sunset Revelry*1|out:Atraxa, Grand Unifier*2,Nissa, Ascended Animist*1",
+     "in": {
+      "Depopulate": 1,
+      "Go for the Throat": 1,
+      "Sunset Revelry": 1
+     },
+     "out": {
+      "Nissa, Ascended Animist": 1,
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Depopulate for Nissa, Ascended Animist (sweeper: they go wide with creatures)",
+      "+Go for the Throat for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Sunset Revelry for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

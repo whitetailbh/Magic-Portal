@@ -361,5 +361,400 @@
   "Keen-Eyed Curator": 6,
   "Treefolk Token": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Quantum Riddler*2,Shoot the Sheriff*2,Torpor Orb*2|out:Archenemy's Charm*1,Bitter Triumph*3,Deadly Cover-Up*2,Requiting Hex*1",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 2,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 3,
+      "Archenemy's Charm": 1,
+      "Requiting Hex": 1
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Quantum Riddler for Archenemy's Charm (better in this matchup)",
+      "+Quantum Riddler for Requiting Hex (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Negate*1,Shoot the Sheriff*2,Torpor Orb*1|out:Bitter Triumph*2,Deadly Cover-Up*2",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 2
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Quantum Riddler*2,Shoot the Sheriff*2,Torpor Orb*2|out:Archenemy's Charm*1,Bitter Triumph*3,Deadly Cover-Up*2,Requiting Hex*1",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 2,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 3,
+      "Archenemy's Charm": 1,
+      "Requiting Hex": 1
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Quantum Riddler for Archenemy's Charm (better in this matchup)",
+      "+Quantum Riddler for Requiting Hex (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Negate*1,Shoot the Sheriff*2,Torpor Orb*1|out:Bitter Triumph*2,Deadly Cover-Up*2",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 2
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Quantum Riddler*1|out:Intimidation Tactics*1",
+     "in": {
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Intimidation Tactics": 1
+     },
+     "reasons": [
+      "+Quantum Riddler for Intimidation Tactics (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Soul-Guide Lantern*2|out:Deadly Cover-Up*2,Intimidation Tactics*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Negate": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Intimidation Tactics": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Deadly Cover-Up (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Deadly Cover-Up (graveyard hate: they use their graveyard)",
+      "+Negate for Intimidation Tactics (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Shoot the Sheriff*2,Soul-Guide Lantern*2,Torpor Orb*2|out:Archenemy's Charm*1,Bitter Triumph*3,Deadly Cover-Up*2,Requiting Hex*1",
+     "in": {
+      "Negate": 1,
+      "Soul-Guide Lantern": 2,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 3,
+      "Archenemy's Charm": 1,
+      "Requiting Hex": 1
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Deadly Cover-Up (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Bitter Triumph (graveyard hate: they use their graveyard)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Archenemy's Charm (better in this matchup)",
+      "+Torpor Orb for Requiting Hex (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Shoot the Sheriff*1|out:Deadly Cover-Up*2",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Negate*1,Quantum Riddler*1,Shoot the Sheriff*2,Torpor Orb*2|out:Archenemy's Charm*1,Bitter Triumph*3,Deadly Cover-Up*2",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 2,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 3,
+      "Archenemy's Charm": 1
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Quantum Riddler for Archenemy's Charm (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Quantum Riddler*1|out:Intimidation Tactics*1",
+     "in": {
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Intimidation Tactics": 1
+     },
+     "reasons": [
+      "+Quantum Riddler for Intimidation Tactics (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Shoot the Sheriff*1|out:Deadly Cover-Up*2",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Soul-Guide Lantern*2|out:Deadly Cover-Up*2,Intimidation Tactics*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Negate": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Intimidation Tactics": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Deadly Cover-Up (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Deadly Cover-Up (graveyard hate: they use their graveyard)",
+      "+Negate for Intimidation Tactics (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Shoot the Sheriff*2,Soul-Guide Lantern*2,Torpor Orb*2|out:Archenemy's Charm*1,Bitter Triumph*3,Deadly Cover-Up*2,Requiting Hex*1",
+     "in": {
+      "Negate": 1,
+      "Soul-Guide Lantern": 2,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 3,
+      "Archenemy's Charm": 1,
+      "Requiting Hex": 1
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Deadly Cover-Up (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Bitter Triumph (graveyard hate: they use their graveyard)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Archenemy's Charm (better in this matchup)",
+      "+Torpor Orb for Requiting Hex (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Quantum Riddler*1,Shoot the Sheriff*2,Torpor Orb*2|out:Archenemy's Charm*1,Bitter Triumph*3,Deadly Cover-Up*2",
+     "in": {
+      "Negate": 1,
+      "Shoot the Sheriff": 2,
+      "Torpor Orb": 2,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Deadly Cover-Up": 2,
+      "Bitter Triumph": 3,
+      "Archenemy's Charm": 1
+     },
+     "reasons": [
+      "+Negate for Deadly Cover-Up (counterspell: they rely on key spells)",
+      "+Shoot the Sheriff for Deadly Cover-Up (better in this matchup)",
+      "+Shoot the Sheriff for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Torpor Orb for Bitter Triumph (better in this matchup)",
+      "+Quantum Riddler for Archenemy's Charm (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

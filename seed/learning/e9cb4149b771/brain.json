@@ -362,5 +362,273 @@
   "Slickshot Show-Off": 18,
   "Monk Token": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Wrath of the Skies*2|out:Goblin Bombardment*2",
+     "in": {
+      "Wrath of the Skies": 2
+     },
+     "out": {
+      "Goblin Bombardment": 2
+     },
+     "reasons": [
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Vexing Bauble*2,Wrath of the Skies*1|out:Goblin Bombardment*3",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Goblin Bombardment": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 3
+    },
+    {
+     "id": "in:High Noon*1|out:Galvanic Discharge*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+High Noon for Galvanic Discharge (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Vexing Bauble*2,Wrath of the Skies*1|out:Goblin Bombardment*3",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Goblin Bombardment": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Wrath of the Skies*1|out:Galvanic Discharge*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Galvanic Discharge (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Vexing Bauble*2,Wrath of the Skies*1|out:Goblin Bombardment*3",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Goblin Bombardment": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Wrath of the Skies*1|out:Galvanic Discharge*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Galvanic Discharge (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 3
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Wrath of the Skies*2|out:Goblin Bombardment*2",
+     "in": {
+      "Wrath of the Skies": 2
+     },
+     "out": {
+      "Goblin Bombardment": 2
+     },
+     "reasons": [
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Vexing Bauble*2,Wrath of the Skies*1|out:Goblin Bombardment*3",
+     "in": {
+      "Wrath of the Skies": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Goblin Bombardment": 3
+     },
+     "reasons": [
+      "+Wrath of the Skies for Goblin Bombardment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)",
+      "+Vexing Bauble for Goblin Bombardment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:High Noon*1|out:Galvanic Discharge*1",
+     "in": {
+      "High Noon": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+High Noon for Galvanic Discharge (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Wrath of the Skies*1|out:Galvanic Discharge*1",
+     "in": {
+      "Wrath of the Skies": 1
+     },
+     "out": {
+      "Galvanic Discharge": 1
+     },
+     "reasons": [
+      "+Wrath of the Skies for Galvanic Discharge (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  }
+ }
 }

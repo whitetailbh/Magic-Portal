@@ -375,5 +375,289 @@
   "Quantum Riddler": 4,
   "Slickshot Show-Off": 34
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 6,
+     "wins": 4
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1|out:Basking Broodscale*1",
+     "in": {
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Basking Broodscale": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Basking Broodscale (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Firespout*2,Thief of Existence*1|out:Basking Broodscale*2,Emrakul, the Promised End*1",
+     "in": {
+      "Firespout": 2,
+      "Thief of Existence": 1
+     },
+     "out": {
+      "Basking Broodscale": 2,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Firespout for Basking Broodscale (sweeper: they go wide with creatures)",
+      "+Thief of Existence for Basking Broodscale (creature removal: they play many creatures)",
+      "+Firespout for Emrakul, the Promised End (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Thief of Existence*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Thief of Existence": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Thief of Existence for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Thief of Existence*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Thief of Existence": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Thief of Existence for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Firespout*1,Thief of Existence*1|out:Emrakul, the Promised End*2",
+     "in": {
+      "Thief of Existence": 1,
+      "Firespout": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 2
+     },
+     "reasons": [
+      "+Thief of Existence for Emrakul, the Promised End (creature removal: they play many creatures)",
+      "+Firespout for Emrakul, the Promised End (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Firespout*1,Thief of Existence*1|out:Emrakul, the Promised End*2",
+     "in": {
+      "Thief of Existence": 1,
+      "Firespout": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 2
+     },
+     "reasons": [
+      "+Thief of Existence for Emrakul, the Promised End (creature removal: they play many creatures)",
+      "+Firespout for Emrakul, the Promised End (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Basking Broodscale*1,Soul-Guide Lantern*1,Thought-Knot Seer*1|out:Dismember*1,Unholy Heat*2",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Thought-Knot Seer": 1,
+      "Basking Broodscale": 1
+     },
+     "out": {
+      "Unholy Heat": 2,
+      "Dismember": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Unholy Heat (graveyard hate: they use their graveyard)",
+      "+Thought-Knot Seer for Unholy Heat (hand disruption: they're a slower deck with key cards)",
+      "+Basking Broodscale for Dismember (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1|out:Basking Broodscale*1",
+     "in": {
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Basking Broodscale": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Basking Broodscale (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Basking Broodscale*1,Soul-Guide Lantern*1,Thought-Knot Seer*1|out:Dismember*1,Unholy Heat*2",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Thought-Knot Seer": 1,
+      "Basking Broodscale": 1
+     },
+     "out": {
+      "Unholy Heat": 2,
+      "Dismember": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Unholy Heat (graveyard hate: they use their graveyard)",
+      "+Thought-Knot Seer for Unholy Heat (hand disruption: they're a slower deck with key cards)",
+      "+Basking Broodscale for Dismember (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Eldrazi Ramp — Ken Yukuhiro (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Firespout*2,Thief of Existence*1|out:Basking Broodscale*2,Emrakul, the Promised End*1",
+     "in": {
+      "Firespout": 2,
+      "Thief of Existence": 1
+     },
+     "out": {
+      "Basking Broodscale": 2,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Firespout for Basking Broodscale (sweeper: they go wide with creatures)",
+      "+Thief of Existence for Basking Broodscale (creature removal: they play many creatures)",
+      "+Firespout for Emrakul, the Promised End (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

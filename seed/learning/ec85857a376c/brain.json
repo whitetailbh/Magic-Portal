@@ -377,5 +377,433 @@
   "Brightglass Gearhulk": 24,
   "Sage of the Skies": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1|out:Stock Up*2",
+     "in": {
+      "Iroh's Demonstration": 1,
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Stock Up": 2
+     },
+     "reasons": [
+      "+Iroh's Demonstration for Stock Up (creature removal: they play many creatures)",
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Pyroclasm*1|out:Stock Up*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1|out:Stock Up*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1|out:Stock Up*2",
+     "in": {
+      "Iroh's Demonstration": 1,
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Stock Up": 2
+     },
+     "reasons": [
+      "+Iroh's Demonstration for Stock Up (creature removal: they play many creatures)",
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Disdainful Stroke*1,Ghost Vacuum*2,Pawpatch Formation*2,Valley Floodcaller*1|out:Bushwhack*1,Roaring Furnace // Steaming Sauna*2,Torch the Tower*4",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 2,
+      "Annul": 1,
+      "Valley Floodcaller": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 4,
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Annul for Torch the Tower (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Valley Floodcaller for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Annul*1|out:Stock Up*1",
+     "in": {
+      "Annul": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Annul for Stock Up (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Annul*1,Disdainful Stroke*1,Frostcliff Siege*1,Torpor Orb*1,Valley Floodcaller*1|out:Roaring Furnace // Steaming Sauna*2,Torch the Tower*3",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Annul": 1,
+      "Valley Floodcaller": 1,
+      "Frostcliff Siege": 1,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Annul for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Valley Floodcaller for Torch the Tower (better in this matchup)",
+      "+Frostcliff Siege for Torch the Tower (better in this matchup)",
+      "+Torpor Orb for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Annul*1,Disdainful Stroke*1,Ghost Vacuum*2,Pawpatch Formation*2|out:Roaring Furnace // Steaming Sauna*2,Torch the Tower*4",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 2,
+      "Annul": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Annul for Torch the Tower (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*2,Pawpatch Formation*1|out:Roaring Furnace // Steaming Sauna*2,Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Disdainful Stroke*1,Ghost Vacuum*2,Pawpatch Formation*2,Valley Floodcaller*1|out:Bushwhack*1,Roaring Furnace // Steaming Sauna*2,Torch the Tower*4",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 2,
+      "Annul": 1,
+      "Valley Floodcaller": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 4,
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Annul for Torch the Tower (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Valley Floodcaller for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*2,Pawpatch Formation*1|out:Roaring Furnace // Steaming Sauna*2,Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Ghost Vacuum for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Annul*1|out:Stock Up*1",
+     "in": {
+      "Annul": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Annul for Stock Up (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Pawpatch Formation*1,Pyroclasm*1|out:Stock Up*3",
+     "in": {
+      "Pyroclasm": 1,
+      "Pawpatch Formation": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Stock Up": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Stock Up (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Pawpatch Formation*1,Pyroclasm*1|out:Stock Up*3",
+     "in": {
+      "Pyroclasm": 1,
+      "Pawpatch Formation": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Stock Up": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Stock Up (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Pyroclasm*1|out:Stock Up*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1|out:Stock Up*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Stock Up": 1
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Pyroclasm*2|out:Stock Up*3",
+     "in": {
+      "Pyroclasm": 2,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)",
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Disdainful Stroke*1,Frostcliff Siege*1,Torpor Orb*1,Valley Floodcaller*1|out:Roaring Furnace // Steaming Sauna*2,Torch the Tower*3",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Annul": 1,
+      "Valley Floodcaller": 1,
+      "Frostcliff Siege": 1,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Annul for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Valley Floodcaller for Torch the Tower (better in this matchup)",
+      "+Frostcliff Siege for Torch the Tower (better in this matchup)",
+      "+Torpor Orb for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1,Pyroclasm*2|out:Stock Up*3",
+     "in": {
+      "Pyroclasm": 2,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Stock Up": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)",
+      "+Pawpatch Formation for Stock Up (creature removal: they play many creatures)",
+      "+Pyroclasm for Stock Up (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Disdainful Stroke*1,Ghost Vacuum*2,Pawpatch Formation*2|out:Roaring Furnace // Steaming Sauna*2,Torch the Tower*4",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Disdainful Stroke": 1,
+      "Pawpatch Formation": 2,
+      "Annul": 1
+     },
+     "out": {
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Roaring Furnace // Steaming Sauna (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Torch the Tower (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Annul for Torch the Tower (counterspell: they rely on key spells)",
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

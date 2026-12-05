@@ -410,5 +410,302 @@
   "Construct Token": 6,
   "Thought-Knot Seer": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)": {
+   "plans": [
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*2|out:Faithful Mending*3",
+     "in": {
+      "Mystical Dispute": 2,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1|out:Faithful Mending*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*2|out:Faithful Mending*3",
+     "in": {
+      "Mystical Dispute": 2,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1,Surgical Extraction*1|out:Faithful Mending*3",
+     "in": {
+      "Emperor of Bones": 1,
+      "Mystical Dispute": 1,
+      "Surgical Extraction": 1
+     },
+     "out": {
+      "Faithful Mending": 3
+     },
+     "reasons": [
+      "+Emperor of Bones for Faithful Mending (graveyard hate: they use their graveyard)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Surgical Extraction for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1|out:Faithful Mending*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1,Teferi, Time Raveler*1|out:Faithful Mending*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Teferi, Time Raveler": 1,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Faithful Mending (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Emperor of Bones*1,Surgical Extraction*2|out:Consign to Memory*1,Force of Negation*3",
+     "in": {
+      "Emperor of Bones": 1,
+      "Surgical Extraction": 2,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Consign to Memory": 1,
+      "Force of Negation": 3
+     },
+     "reasons": [
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Surgical Extraction for Force of Negation (better in this matchup)",
+      "+Surgical Extraction for Force of Negation (better in this matchup)",
+      "+Celestial Purge for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Emperor of Bones*1,Surgical Extraction*1|out:Consign to Memory*1,Force of Negation*1",
+     "in": {
+      "Emperor of Bones": 1,
+      "Surgical Extraction": 1
+     },
+     "out": {
+      "Consign to Memory": 1,
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Surgical Extraction for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Celestial Purge*1,Emperor of Bones*1,Surgical Extraction*2|out:Consign to Memory*1,Force of Negation*3",
+     "in": {
+      "Emperor of Bones": 1,
+      "Surgical Extraction": 2,
+      "Celestial Purge": 1
+     },
+     "out": {
+      "Consign to Memory": 1,
+      "Force of Negation": 3
+     },
+     "reasons": [
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Surgical Extraction for Force of Negation (better in this matchup)",
+      "+Surgical Extraction for Force of Negation (better in this matchup)",
+      "+Celestial Purge for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Emperor of Bones*1,Surgical Extraction*1|out:Consign to Memory*1,Force of Negation*1",
+     "in": {
+      "Emperor of Bones": 1,
+      "Surgical Extraction": 1
+     },
+     "out": {
+      "Consign to Memory": 1,
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Surgical Extraction for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1,Surgical Extraction*1|out:Faithful Mending*3",
+     "in": {
+      "Emperor of Bones": 1,
+      "Mystical Dispute": 1,
+      "Surgical Extraction": 1
+     },
+     "out": {
+      "Faithful Mending": 3
+     },
+     "reasons": [
+      "+Emperor of Bones for Faithful Mending (graveyard hate: they use their graveyard)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Surgical Extraction for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1|out:Faithful Mending*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Emperor of Bones*1,Mystical Dispute*1,Teferi, Time Raveler*1|out:Faithful Mending*3",
+     "in": {
+      "Mystical Dispute": 1,
+      "Teferi, Time Raveler": 1,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Faithful Mending": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Faithful Mending (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Emperor of Bones for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

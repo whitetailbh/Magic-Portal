@@ -364,5 +364,447 @@
   "Mossborn Hydra": 178,
   "Badgermole Cub": 3
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1|out:Aang, Swift Savior*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Aang, Swift Savior": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Aang, Swift Savior (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1|out:Aang, Swift Savior*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Aang, Swift Savior": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Aang, Swift Savior (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Aang, Swift Savior*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Aang, Swift Savior": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Aang, Swift Savior (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Disdainful Stroke*2,Pyrrhic Strike*1,Quantum Riddler*1|out:Airbender Ascension*1,Get Lost*2,High Noon*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Pyrrhic Strike": 1,
+      "Beza, the Bounding Spring": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 2,
+      "High Noon": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)",
+      "+Pyrrhic Strike for Get Lost (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for High Noon (better in this matchup)",
+      "+Quantum Riddler for High Noon (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1,Quantum Riddler*1|out:Spell Snare*2",
+     "in": {
+      "Quantum Riddler": 1,
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Quantum Riddler for Spell Snare (answers flyers: they attack in the air)",
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Spell Snare*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Spell Snare": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Aang, Swift Savior*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Aang, Swift Savior": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Aang, Swift Savior (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*2|out:Airbender Ascension*1,Get Lost*1",
+     "in": {
+      "Disdainful Stroke": 2
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*2|out:Airbender Ascension*1,Get Lost*1",
+     "in": {
+      "Disdainful Stroke": 2
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Disdainful Stroke*2,Flashfreeze*1,Quantum Riddler*1|out:Airbender Ascension*1,Get Lost*2,High Noon*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Beza, the Bounding Spring": 1,
+      "Flashfreeze": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 2,
+      "High Noon": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Get Lost (better in this matchup)",
+      "+Flashfreeze for High Noon (counterspell: they rely on key spells)",
+      "+Quantum Riddler for High Noon (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Disdainful Stroke*2|out:Airbender Ascension*1,Get Lost*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Beza, the Bounding Spring": 1
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Get Lost (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*1,Disdainful Stroke*2,Pyrrhic Strike*1,Quantum Riddler*1|out:Airbender Ascension*1,Get Lost*2,High Noon*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Pyrrhic Strike": 1,
+      "Beza, the Bounding Spring": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 2,
+      "High Noon": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)",
+      "+Pyrrhic Strike for Get Lost (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for High Noon (better in this matchup)",
+      "+Quantum Riddler for High Noon (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*1,Pyrrhic Strike*1|out:Spell Snare*2",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "Beza, the Bounding Spring": 1
+     },
+     "out": {
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Spell Snare*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Spell Snare": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*1,Pyrrhic Strike*1|out:Spell Snare*2",
+     "in": {
+      "Pyrrhic Strike": 1,
+      "Beza, the Bounding Spring": 1
+     },
+     "out": {
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Spell Snare*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Spell Snare": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*1,Disdainful Stroke*2,Flashfreeze*1,Quantum Riddler*1|out:Airbender Ascension*1,Get Lost*2,High Noon*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Beza, the Bounding Spring": 1,
+      "Flashfreeze": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 2,
+      "High Noon": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Get Lost (better in this matchup)",
+      "+Flashfreeze for High Noon (counterspell: they rely on key spells)",
+      "+Quantum Riddler for High Noon (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*1,Disdainful Stroke*2|out:Airbender Ascension*1,Get Lost*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Beza, the Bounding Spring": 1
+     },
+     "out": {
+      "Airbender Ascension": 1,
+      "Get Lost": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Airbender Ascension (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Get Lost (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Get Lost (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pyrrhic Strike*1,Quantum Riddler*1|out:Spell Snare*2",
+     "in": {
+      "Quantum Riddler": 1,
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Quantum Riddler for Spell Snare (answers flyers: they attack in the air)",
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyrrhic Strike*1|out:Spell Snare*1",
+     "in": {
+      "Pyrrhic Strike": 1
+     },
+     "out": {
+      "Spell Snare": 1
+     },
+     "reasons": [
+      "+Pyrrhic Strike for Spell Snare (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

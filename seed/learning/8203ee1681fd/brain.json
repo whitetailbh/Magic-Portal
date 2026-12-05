@@ -354,5 +354,363 @@
   "Deceit": 72,
   "Ba Sing Se": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Rest in Peace*2|out:Torch the Tower*3",
+     "in": {
+      "Rest in Peace": 2,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Authority of the Consuls for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Authority of the Consuls*2,Erode*1|out:Starfield Shepherd*3",
+     "in": {
+      "Authority of the Consuls": 2,
+      "Erode": 1
+     },
+     "out": {
+      "Starfield Shepherd": 3
+     },
+     "reasons": [
+      "+Authority of the Consuls for Starfield Shepherd (life gain: they try to burn or race you)",
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Starfield Shepherd (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Erode*1,Sheltered by Ghosts*1|out:Starfield Shepherd*3",
+     "in": {
+      "Erode": 1,
+      "Sheltered by Ghosts": 1,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Starfield Shepherd": 3
+     },
+     "reasons": [
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Starfield Shepherd (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Sheltered by Ghosts*1|out:Starfield Shepherd*2",
+     "in": {
+      "Erode": 1,
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Starfield Shepherd": 2
+     },
+     "reasons": [
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Authority of the Consuls*2,Erode*1|out:Starfield Shepherd*3",
+     "in": {
+      "Authority of the Consuls": 2,
+      "Erode": 1
+     },
+     "out": {
+      "Starfield Shepherd": 3
+     },
+     "reasons": [
+      "+Authority of the Consuls for Starfield Shepherd (life gain: they try to burn or race you)",
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Starfield Shepherd (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Authority of the Consuls*1,Rest in Peace*2|out:Torch the Tower*3",
+     "in": {
+      "Rest in Peace": 2,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Authority of the Consuls for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Erode*1,Rest in Peace*2,Seam Rip*2|out:Guiding Hydra*1,Starfield Shepherd*4",
+     "in": {
+      "Seam Rip": 2,
+      "Rest in Peace": 2,
+      "Erode": 1
+     },
+     "out": {
+      "Guiding Hydra": 1,
+      "Starfield Shepherd": 4
+     },
+     "reasons": [
+      "+Seam Rip for Guiding Hydra (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Starfield Shepherd (graveyard hate: they use their graveyard)",
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Seam Rip for Starfield Shepherd (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Starfield Shepherd (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Clarion Conqueror*2,Rest in Peace*1,Seam Rip*2|out:Erode*1,Torch the Tower*4",
+     "in": {
+      "Seam Rip": 2,
+      "Rest in Peace": 1,
+      "Clarion Conqueror": 2
+     },
+     "out": {
+      "Torch the Tower": 4,
+      "Erode": 1
+     },
+     "reasons": [
+      "+Seam Rip for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Seam Rip for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Clarion Conqueror for Torch the Tower (better in this matchup)",
+      "+Clarion Conqueror for Erode (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*1|out:Guiding Hydra*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Guiding Hydra": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Guiding Hydra (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:Authority of the Consuls*1,Erode*1,Sheltered by Ghosts*1|out:Starfield Shepherd*3",
+     "in": {
+      "Erode": 1,
+      "Sheltered by Ghosts": 1,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Starfield Shepherd": 3
+     },
+     "reasons": [
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Starfield Shepherd (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Sheltered by Ghosts*1|out:Starfield Shepherd*2",
+     "in": {
+      "Erode": 1,
+      "Sheltered by Ghosts": 1
+     },
+     "out": {
+      "Starfield Shepherd": 2
+     },
+     "reasons": [
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Sheltered by Ghosts for Starfield Shepherd (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Erode*1,Rest in Peace*2,Seam Rip*2|out:Guiding Hydra*1,Starfield Shepherd*4",
+     "in": {
+      "Seam Rip": 2,
+      "Rest in Peace": 2,
+      "Erode": 1
+     },
+     "out": {
+      "Guiding Hydra": 1,
+      "Starfield Shepherd": 4
+     },
+     "reasons": [
+      "+Seam Rip for Guiding Hydra (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Starfield Shepherd (graveyard hate: they use their graveyard)",
+      "+Erode for Starfield Shepherd (creature removal: they play many creatures)",
+      "+Seam Rip for Starfield Shepherd (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Starfield Shepherd (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Rest in Peace*1,Seam Rip*2|out:Erode*1,Torch the Tower*4",
+     "in": {
+      "Seam Rip": 2,
+      "Rest in Peace": 1,
+      "Clarion Conqueror": 2
+     },
+     "out": {
+      "Torch the Tower": 4,
+      "Erode": 1
+     },
+     "reasons": [
+      "+Seam Rip for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Seam Rip for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Clarion Conqueror for Torch the Tower (better in this matchup)",
+      "+Clarion Conqueror for Erode (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*1|out:Guiding Hydra*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Guiding Hydra": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Guiding Hydra (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Rest in Peace*2|out:Torch the Tower*3",
+     "in": {
+      "Rest in Peace": 2,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Torch the Tower": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Torch the Tower (graveyard hate: they use their graveyard)",
+      "+Authority of the Consuls for Torch the Tower (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

@@ -400,5 +400,470 @@
   "Ertai Resurrected": 12,
   "Vivi Ornitier": 1
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Dimir Control — Javier Dominguez (World Championship 30, 1)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Deep-Cavern Bat*1,Nissa, Ascended Animist*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Cut Down for Deadly Cover-Up (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Breach the Multiverse*1,Deep-Cavern Bat*1,Nissa, Ascended Animist*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Deep-Cavern Bat": 1,
+      "Breach the Multiverse": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)",
+      "+Breach the Multiverse for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Breach the Multiverse*1,Cut Down*1,Deep-Cavern Bat*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1,
+      "Breach the Multiverse": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Cut Down for Gix's Command (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)",
+      "+Breach the Multiverse for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Deep-Cavern Bat*1,Nissa, Ascended Animist*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Cut Down for Deadly Cover-Up (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Breach the Multiverse*1,Deep-Cavern Bat*1,Nissa, Ascended Animist*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Deep-Cavern Bat": 1,
+      "Breach the Multiverse": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)",
+      "+Breach the Multiverse for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1|out:Duress*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Deep-Cavern Bat*1|out:Duress*2",
+     "in": {
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Duress (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Breach the Multiverse*1,Cut Down*1,Deep-Cavern Bat*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1,
+      "Breach the Multiverse": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Cut Down for Gix's Command (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)",
+      "+Breach the Multiverse for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Cut Down*1,Nissa, Ascended Animist*1,Tear Asunder*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Tear Asunder": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tear Asunder for Deadly Cover-Up (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Cut Down for Deadly Cover-Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Cut Down*1,Nissa, Ascended Animist*1|out:Deadly Cover-Up*1,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 1
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Cut Down for Deadly Cover-Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Deep-Cavern Bat*1|out:Deadly Cover-Up*1,Gix's Command*1",
+     "in": {
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 1
+     },
+     "reasons": [
+      "+Cut Down for Gix's Command (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*2,Deep-Cavern Bat*1|out:Duress*3",
+     "in": {
+      "Cut Down": 2,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Duress": 3
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Duress (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Cut Down*2|out:Duress*2",
+     "in": {
+      "Cut Down": 2
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Cut Down*2,Deep-Cavern Bat*1|out:Duress*3",
+     "in": {
+      "Cut Down": 2,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Duress": 3
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Duress (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Cut Down*2|out:Duress*2",
+     "in": {
+      "Cut Down": 2
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1|out:Duress*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1|out:Duress*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Deep-Cavern Bat*1|out:Duress*2",
+     "in": {
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Duress (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1|out:Duress*1",
+     "in": {
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 1
+     },
+     "reasons": [
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Nissa, Ascended Animist*1,Tear Asunder*1|out:Deadly Cover-Up*2,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Tear Asunder": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 2
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tear Asunder for Deadly Cover-Up (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Cut Down for Deadly Cover-Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Midrange — Ha Pham (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Nissa, Ascended Animist*1|out:Deadly Cover-Up*1,Gix's Command*1",
+     "in": {
+      "Nissa, Ascended Animist": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 1
+     },
+     "reasons": [
+      "+Nissa, Ascended Animist for Gix's Command (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Cut Down for Deadly Cover-Up (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Deep-Cavern Bat*1|out:Deadly Cover-Up*1,Gix's Command*1",
+     "in": {
+      "Cut Down": 1,
+      "Deep-Cavern Bat": 1
+     },
+     "out": {
+      "Gix's Command": 1,
+      "Deadly Cover-Up": 1
+     },
+     "reasons": [
+      "+Cut Down for Gix's Command (creature removal: they play many creatures)",
+      "+Deep-Cavern Bat for Deadly Cover-Up (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

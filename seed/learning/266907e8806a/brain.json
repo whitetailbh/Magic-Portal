@@ -360,5 +360,239 @@
   "Warrior Token": 4,
   "Monastery Swiftspear": 3
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Thought-Knot Seer*2|out:Ugin, Eye of the Storms*2",
+     "in": {
+      "Thought-Knot Seer": 2
+     },
+     "out": {
+      "Ugin, Eye of the Storms": 2
+     },
+     "reasons": [
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)",
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Thought-Knot Seer*2|out:Ugin, Eye of the Storms*2",
+     "in": {
+      "Thought-Knot Seer": 2
+     },
+     "out": {
+      "Ugin, Eye of the Storms": 2
+     },
+     "reasons": [
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)",
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Force of Vigor*1,Thought-Knot Seer*1|out:Ugin, Eye of the Storms*2",
+     "in": {
+      "Force of Vigor": 1,
+      "Thought-Knot Seer": 1
+     },
+     "out": {
+      "Ugin, Eye of the Storms": 2
+     },
+     "reasons": [
+      "+Force of Vigor for Ugin, Eye of the Storms (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Thought-Knot Seer*1|out:Ugin, Eye of the Storms*1",
+     "in": {
+      "Thought-Knot Seer": 1
+     },
+     "out": {
+      "Ugin, Eye of the Storms": 1
+     },
+     "reasons": [
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)": {
+   "plans": [
+    {
+     "id": "in:Force of Vigor*1,Thought-Knot Seer*1|out:Ugin, Eye of the Storms*2",
+     "in": {
+      "Force of Vigor": 1,
+      "Thought-Knot Seer": 1
+     },
+     "out": {
+      "Ugin, Eye of the Storms": 2
+     },
+     "reasons": [
+      "+Force of Vigor for Ugin, Eye of the Storms (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 0
+    },
+    {
+     "id": "in:Force of Vigor*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Force of Vigor": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Force of Vigor for Emrakul, the Promised End (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 5,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Force of Vigor*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Force of Vigor": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Force of Vigor for Emrakul, the Promised End (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Thought-Knot Seer*1|out:Ugin, Eye of the Storms*1",
+     "in": {
+      "Thought-Knot Seer": 1
+     },
+     "out": {
+      "Ugin, Eye of the Storms": 1
+     },
+     "reasons": [
+      "+Thought-Knot Seer for Ugin, Eye of the Storms (better in this matchup)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Force of Vigor*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Force of Vigor": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Force of Vigor for Emrakul, the Promised End (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Force of Vigor*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Force of Vigor": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Force of Vigor for Emrakul, the Promised End (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

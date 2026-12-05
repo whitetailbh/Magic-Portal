@@ -106,8 +106,11 @@ sideboard screen suggests:
 2. otherwise, what the trainer learned for your deck, if it's a pre-trained championship deck;
 3. otherwise, the role-based plan, with a reason for each swap.
 
-The championship decks were also trained in best-of-3 matches against each other, so they start with sideboard plans.
-You can see them under "AI knowledge".
+The championship decks were also trained in best-of-3 matches against each other: 8 matches per deck, 1,279 games
+after sideboarding. They start with tried sideboard plans, and 38 of them already have a proven plan (3+ games)
+against at least one archetype. Two examples: Timo Bertram's Boros Aggro learned to bring in Wrath of the Skies
+against other aggro decks, and Kenta Harane's Jeskai Aggro learned to bring in Pyroclasm. You can see them under
+"AI knowledge".
 
 **Claude engine (optional, needs an API key).** Claude reads the full game record, writes a prose playbook and picks
 the settings itself. Each study is one Claude request (medium effort).

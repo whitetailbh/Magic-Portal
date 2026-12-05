@@ -373,5 +373,455 @@
   "Gran-Gran": 3,
   "Insect Token": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Elesh Norn, Mother of Machines*1,Obstinate Baloth*3,Pawpatch Formation*1,Stock Up*1|out:Leyline Binding*4,Ride's End*3",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Stock Up": 1,
+      "Obstinate Baloth": 3,
+      "Elesh Norn, Mother of Machines": 1,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Leyline Binding": 4,
+      "Ride's End": 3
+     },
+     "reasons": [
+      "+Pawpatch Formation for Leyline Binding (life gain: they try to burn or race you)",
+      "+Stock Up for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Ride's End (better in this matchup)",
+      "+Elesh Norn, Mother of Machines for Ride's End (better in this matchup)",
+      "+Atraxa, Grand Unifier for Ride's End (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Atraxa, Grand Unifier*1,Elesh Norn, Mother of Machines*1,Obstinate Baloth*3,Pawpatch Formation*1,Stock Up*1|out:Leyline Binding*4,Ride's End*3",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Stock Up": 1,
+      "Obstinate Baloth": 3,
+      "Elesh Norn, Mother of Machines": 1,
+      "Atraxa, Grand Unifier": 1
+     },
+     "out": {
+      "Leyline Binding": 4,
+      "Ride's End": 3
+     },
+     "reasons": [
+      "+Pawpatch Formation for Leyline Binding (life gain: they try to burn or race you)",
+      "+Stock Up for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Ride's End (better in this matchup)",
+      "+Elesh Norn, Mother of Machines for Ride's End (better in this matchup)",
+      "+Atraxa, Grand Unifier for Ride's End (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Elspeth's Smite*1,Pawpatch Formation*1|out:Overlord of the Mistmoors*2",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Overlord of the Mistmoors (life gain: they try to burn or race you)",
+      "+Elspeth's Smite for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,Pawpatch Formation*1|out:Overlord of the Mistmoors*2",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Overlord of the Mistmoors (life gain: they try to burn or race you)",
+      "+Elspeth's Smite for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Rest in Peace*2|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Rest in Peace": 2,
+      "Negate": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Day of Judgment (graveyard hate: they use their graveyard)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Rest in Peace for Sunfall (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Rest in Peace*2|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Rest in Peace": 2,
+      "Negate": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Day of Judgment (graveyard hate: they use their graveyard)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Rest in Peace for Sunfall (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elspeth's Smite*1,Negate*1,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Elspeth's Smite": 1,
+      "Negate": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Day of Judgment (creature removal: they play many creatures)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Elspeth's Smite*1,Tear Asunder*1|out:Day of Judgment*2",
+     "in": {
+      "Tear Asunder": 1,
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Day of Judgment": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Day of Judgment (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*2,Nissa, Ascended Animist*1,Obstinate Baloth*1,Rest in Peace*1,Stock Up*1,Tear Asunder*1|out:Day of Judgment*2,Leyline Binding*4,Sunfall*1",
+     "in": {
+      "Negate": 2,
+      "Tear Asunder": 1,
+      "Rest in Peace": 1,
+      "Nissa, Ascended Animist": 1,
+      "Stock Up": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Leyline Binding": 4
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Sunfall (graveyard hate: they use their graveyard)",
+      "+Negate for Leyline Binding (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Leyline Binding (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Stock Up for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Leyline Binding (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Negate*1,Nissa, Ascended Animist*1,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Nissa, Ascended Animist": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Sunfall (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Elspeth's Smite*1,Pawpatch Formation*1,Rest in Peace*1|out:Analyze the Pollen*1,Beza, the Bounding Spring*1,Zur, Eternal Schemer*1",
+     "in": {
+      "Rest in Peace": 1,
+      "Pawpatch Formation": 1,
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Beza, the Bounding Spring": 1,
+      "Analyze the Pollen": 1,
+      "Zur, Eternal Schemer": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Beza, the Bounding Spring (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Analyze the Pollen (life gain: they try to burn or race you)",
+      "+Elspeth's Smite for Zur, Eternal Schemer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,Negate*1,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Elspeth's Smite": 1,
+      "Negate": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Day of Judgment (creature removal: they play many creatures)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Elspeth's Smite*1,Tear Asunder*1|out:Day of Judgment*2",
+     "in": {
+      "Tear Asunder": 1,
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Day of Judgment": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Day of Judgment (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*2,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Negate": 2,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Negate*1,Tear Asunder*1|out:Day of Judgment*2",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Day of Judgment": 2
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Negate*2,Nissa, Ascended Animist*1,Obstinate Baloth*1,Rest in Peace*1,Stock Up*1,Tear Asunder*1|out:Day of Judgment*2,Leyline Binding*4,Sunfall*1",
+     "in": {
+      "Negate": 2,
+      "Tear Asunder": 1,
+      "Rest in Peace": 1,
+      "Nissa, Ascended Animist": 1,
+      "Stock Up": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Leyline Binding": 4
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Sunfall (graveyard hate: they use their graveyard)",
+      "+Negate for Leyline Binding (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Leyline Binding (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Stock Up for Leyline Binding (better in this matchup)",
+      "+Obstinate Baloth for Leyline Binding (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Negate*2,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Negate": 2,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Negate*1,Tear Asunder*1|out:Day of Judgment*2",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Day of Judgment": 2
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Nissa, Ascended Animist*1,Tear Asunder*1|out:Day of Judgment*2,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Nissa, Ascended Animist": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Sunfall (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,Pawpatch Formation*1,Rest in Peace*1|out:Analyze the Pollen*1,Beza, the Bounding Spring*1,Zur, Eternal Schemer*1",
+     "in": {
+      "Rest in Peace": 1,
+      "Pawpatch Formation": 1,
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Beza, the Bounding Spring": 1,
+      "Analyze the Pollen": 1,
+      "Zur, Eternal Schemer": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Beza, the Bounding Spring (graveyard hate: they use their graveyard)",
+      "+Pawpatch Formation for Analyze the Pollen (life gain: they try to burn or race you)",
+      "+Elspeth's Smite for Zur, Eternal Schemer (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

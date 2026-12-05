@@ -358,5 +358,395 @@
   "Souls of the Lost": 12,
   "Gnawing Vermin": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*2|out:Duress*3",
+     "in": {
+      "Malicious Eclipse": 2,
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 3
+     },
+     "reasons": [
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*1|out:Duress*2",
+     "in": {
+      "Malicious Eclipse": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*2|out:Duress*3",
+     "in": {
+      "Malicious Eclipse": 2,
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 3
+     },
+     "reasons": [
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*1|out:Duress*2",
+     "in": {
+      "Malicious Eclipse": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 4,
+     "wins": 3
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Into the Flood Maw*2,Negate*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Cut Down": 1,
+      "Negate": 1,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Into the Flood Maw*2,Malicious Eclipse*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Cut Down": 1,
+      "Malicious Eclipse": 1,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Into the Flood Maw*2,Negate*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Cut Down": 1,
+      "Negate": 1,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Into the Flood Maw*2,Malicious Eclipse*1|out:Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Cut Down": 1,
+      "Malicious Eclipse": 1,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4
+     },
+     "reasons": [
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Into the Flood Maw for Unholy Annex // Ritual Chamber (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Negate*1|out:Unholy Annex // Ritual Chamber*2",
+     "in": {
+      "Negate": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 2
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*1|out:Unholy Annex // Ritual Chamber*2",
+     "in": {
+      "Cut Down": 1,
+      "Malicious Eclipse": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 2
+     },
+     "reasons": [
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)": {
+   "plans": [
+    {
+     "id": "in:Dreams of Steel and Oil*1,Into the Flood Maw*2,Negate*2,Sheoldred, the Apocalypse*2|out:Cut Down*1,Go for the Throat*2,Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 2,
+      "Dreams of Steel and Oil": 1,
+      "Sheoldred, the Apocalypse": 2,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4,
+      "Go for the Throat": 2,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Sheoldred, the Apocalypse for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Go for the Throat (better in this matchup)",
+      "+Into the Flood Maw for Go for the Throat (better in this matchup)",
+      "+Into the Flood Maw for Cut Down (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Dreams of Steel and Oil*1,Into the Flood Maw*2,Negate*2,Sheoldred, the Apocalypse*2|out:Cut Down*1,Go for the Throat*2,Unholy Annex // Ritual Chamber*4",
+     "in": {
+      "Negate": 2,
+      "Dreams of Steel and Oil": 1,
+      "Sheoldred, the Apocalypse": 2,
+      "Into the Flood Maw": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 4,
+      "Go for the Throat": 2,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Sheoldred, the Apocalypse for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Sheoldred, the Apocalypse for Go for the Throat (better in this matchup)",
+      "+Into the Flood Maw for Go for the Throat (better in this matchup)",
+      "+Into the Flood Maw for Cut Down (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*1|out:Duress*2",
+     "in": {
+      "Malicious Eclipse": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Cut Down*1,Negate*1|out:Unholy Annex // Ritual Chamber*2",
+     "in": {
+      "Negate": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 2
+     },
+     "reasons": [
+      "+Negate for Unholy Annex // Ritual Chamber (counterspell: they rely on key spells)",
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*1|out:Duress*2",
+     "in": {
+      "Malicious Eclipse": 1,
+      "Cut Down": 1
+     },
+     "out": {
+      "Duress": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Duress (sweeper: they go wide with creatures)",
+      "+Cut Down for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Cut Down*1,Malicious Eclipse*1|out:Unholy Annex // Ritual Chamber*2",
+     "in": {
+      "Cut Down": 1,
+      "Malicious Eclipse": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 2
+     },
+     "reasons": [
+      "+Cut Down for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Unholy Annex // Ritual Chamber (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

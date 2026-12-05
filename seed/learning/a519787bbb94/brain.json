@@ -376,5 +376,519 @@
   "Manifold Mouse": 4,
   "Monk Token": 38
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*1,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyroclasm*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*1,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pyroclasm*1|out:It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*2,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1|out:Accumulate Wisdom*1,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Abandon Attachments*1,Abrade*1,Negate*2,Quantum Riddler*2,Soul-Guide Lantern*1|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Negate": 2,
+      "Abrade": 1,
+      "Soul-Guide Lantern": 1,
+      "Abandon Attachments": 1,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Abandon Attachments for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abandon Attachments*1,Abrade*1,Negate*2,Quantum Riddler*1,Soul-Guide Lantern*2|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Negate": 2,
+      "Abrade": 1,
+      "Abandon Attachments": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Combustion Technique (counterspell: they rely on key spells)",
+      "+Abandon Attachments for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Abandon Attachments*1,Abrade*1,Negate*2,Quantum Riddler*2,Soul-Guide Lantern*1|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Negate": 2,
+      "Abrade": 1,
+      "Soul-Guide Lantern": 1,
+      "Abandon Attachments": 1,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Abandon Attachments for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abandon Attachments*1,Abrade*1,Negate*2,Quantum Riddler*1,Soul-Guide Lantern*2|out:Combustion Technique*3,Firebending Lesson*4",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Negate": 2,
+      "Abrade": 1,
+      "Abandon Attachments": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "Firebending Lesson": 4,
+      "Combustion Technique": 3
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Firebending Lesson (graveyard hate: they use their graveyard)",
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)",
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Combustion Technique (counterspell: they rely on key spells)",
+      "+Abandon Attachments for Combustion Technique (better in this matchup)",
+      "+Quantum Riddler for Combustion Technique (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*2,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Torch the Tower": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Abrade*1,Negate*1|out:Firebending Lesson*2",
+     "in": {
+      "Abrade": 1,
+      "Negate": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1|out:Firebending Lesson*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Firebending Lesson": 1
+     },
+     "reasons": [
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Quantum Riddler*1,Torch the Tower*1|out:Accumulate Wisdom*3,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Quantum Riddler": 1,
+      "Torch the Tower": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 3
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Quantum Riddler for Accumulate Wisdom (answers flyers: they attack in the air)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pyroclasm*1,Quantum Riddler*1,Torch the Tower*1|out:Accumulate Wisdom*2,It'll Quench Ya!*1",
+     "in": {
+      "Quantum Riddler": 1,
+      "Pyroclasm": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Quantum Riddler for It'll Quench Ya! (answers flyers: they attack in the air)",
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Quantum Riddler*1,Torch the Tower*1|out:Accumulate Wisdom*1,It'll Quench Ya!*1",
+     "in": {
+      "Quantum Riddler": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Quantum Riddler for It'll Quench Ya! (answers flyers: they attack in the air)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Ian Robb (Pro Tour Final Fantasy, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Torch the Tower*1|out:Accumulate Wisdom*2,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Abrade*1,Negate*1|out:Firebending Lesson*2",
+     "in": {
+      "Abrade": 1,
+      "Negate": 1
+     },
+     "out": {
+      "Firebending Lesson": 2
+     },
+     "reasons": [
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Firebending Lesson (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Abrade*1|out:Firebending Lesson*1",
+     "in": {
+      "Abrade": 1
+     },
+     "out": {
+      "Firebending Lesson": 1
+     },
+     "reasons": [
+      "+Abrade for Firebending Lesson (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1|out:Accumulate Wisdom*1,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Iroh's Demonstration*1,Pyroclasm*1,Quantum Riddler*1,Torch the Tower*1|out:Accumulate Wisdom*3,It'll Quench Ya!*1",
+     "in": {
+      "Pyroclasm": 1,
+      "Quantum Riddler": 1,
+      "Torch the Tower": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 3
+     },
+     "reasons": [
+      "+Pyroclasm for It'll Quench Ya! (sweeper: they go wide with creatures)",
+      "+Quantum Riddler for Accumulate Wisdom (answers flyers: they attack in the air)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)",
+      "+Iroh's Demonstration for Accumulate Wisdom (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Pixie — Kellen Pastore (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pyroclasm*1,Quantum Riddler*1,Torch the Tower*1|out:Accumulate Wisdom*2,It'll Quench Ya!*1",
+     "in": {
+      "Quantum Riddler": 1,
+      "Pyroclasm": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 2
+     },
+     "reasons": [
+      "+Quantum Riddler for It'll Quench Ya! (answers flyers: they attack in the air)",
+      "+Pyroclasm for Accumulate Wisdom (sweeper: they go wide with creatures)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Quantum Riddler*1,Torch the Tower*1|out:Accumulate Wisdom*1,It'll Quench Ya!*1",
+     "in": {
+      "Quantum Riddler": 1,
+      "Torch the Tower": 1
+     },
+     "out": {
+      "It'll Quench Ya!": 1,
+      "Accumulate Wisdom": 1
+     },
+     "reasons": [
+      "+Quantum Riddler for It'll Quench Ya! (answers flyers: they attack in the air)",
+      "+Torch the Tower for Accumulate Wisdom (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

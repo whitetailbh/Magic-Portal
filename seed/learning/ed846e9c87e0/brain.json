@@ -364,5 +364,302 @@
   "Shambling Ghast": 2,
   "Primeval Titan": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grist, the Hunger Tide*1|out:Thoughtseize*1",
+     "in": {
+      "Grist, the Hunger Tide": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Grist, the Hunger Tide for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Grist, the Hunger Tide*1|out:Thoughtseize*1",
+     "in": {
+      "Grist, the Hunger Tide": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Grist, the Hunger Tide for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Reclamation Sage*1|out:Thoughtseize*1",
+     "in": {
+      "Reclamation Sage": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Haywire Mite*1,Reclamation Sage*1|out:Thassa's Oracle*1,Thoughtseize*1",
+     "in": {
+      "Reclamation Sage": 1,
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Thoughtseize": 1,
+      "Thassa's Oracle": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Thassa's Oracle (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Reclamation Sage*1|out:Thoughtseize*1",
+     "in": {
+      "Reclamation Sage": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)": {
+   "plans": [
+    {
+     "id": "in:Grist, the Hunger Tide*1|out:Thoughtseize*1",
+     "in": {
+      "Grist, the Hunger Tide": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Grist, the Hunger Tide for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Thoughtseize*1|out:Nadu, Winged Wisdom*1",
+     "in": {
+      "Thoughtseize": 1
+     },
+     "out": {
+      "Nadu, Winged Wisdom": 1
+     },
+     "reasons": [
+      "+Thoughtseize for Nadu, Winged Wisdom (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Reclamation Sage*1|out:Thoughtseize*1",
+     "in": {
+      "Reclamation Sage": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Thoughtseize*1|out:Nadu, Winged Wisdom*1",
+     "in": {
+      "Thoughtseize": 1
+     },
+     "out": {
+      "Nadu, Winged Wisdom": 1
+     },
+     "reasons": [
+      "+Thoughtseize for Nadu, Winged Wisdom (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Reclamation Sage*1,Thoughtseize*1|out:Chord of Calling*1,Nadu, Winged Wisdom*1",
+     "in": {
+      "Reclamation Sage": 1,
+      "Thoughtseize": 1
+     },
+     "out": {
+      "Chord of Calling": 1,
+      "Nadu, Winged Wisdom": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Chord of Calling (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Thoughtseize for Nadu, Winged Wisdom (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Reclamation Sage*1,Thoughtseize*1|out:Chord of Calling*1,Nadu, Winged Wisdom*1",
+     "in": {
+      "Reclamation Sage": 1,
+      "Thoughtseize": 1
+     },
+     "out": {
+      "Chord of Calling": 1,
+      "Nadu, Winged Wisdom": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Chord of Calling (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Thoughtseize for Nadu, Winged Wisdom (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Haywire Mite*1,Reclamation Sage*1|out:Thassa's Oracle*1,Thoughtseize*1",
+     "in": {
+      "Reclamation Sage": 1,
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Thoughtseize": 1,
+      "Thassa's Oracle": 1
+     },
+     "reasons": [
+      "+Reclamation Sage for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Thassa's Oracle (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grist, the Hunger Tide*1|out:Thoughtseize*1",
+     "in": {
+      "Grist, the Hunger Tide": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Grist, the Hunger Tide for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Grist, the Hunger Tide*1|out:Thoughtseize*1",
+     "in": {
+      "Grist, the Hunger Tide": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Grist, the Hunger Tide for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

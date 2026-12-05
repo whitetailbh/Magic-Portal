@@ -374,5 +374,271 @@
   "Plant Token": 2,
   "Jegantha, the Wellspring": 50
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Teferi, Time Raveler*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1,Veil of Summer*1|out:Teferi, Time Raveler*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Veil of Summer": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Veil of Summer for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Teferi, Time Raveler*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1,Veil of Summer*1|out:Teferi, Time Raveler*2",
+     "in": {
+      "Spell Pierce": 1,
+      "Veil of Summer": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Veil of Summer for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Noble Hierarch*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Noble Hierarch": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Noble Hierarch (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Volatile Stormdrake*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Volatile Stormdrake": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Volatile Stormdrake (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*2|out:Teferi, Time Raveler*2",
+     "in": {
+      "Spell Pierce": 2
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Veil of Summer*2|out:Teferi, Time Raveler*2",
+     "in": {
+      "Veil of Summer": 2
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Veil of Summer for Teferi, Time Raveler (better in this matchup)",
+      "+Veil of Summer for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Veil of Summer*2|out:Teferi, Time Raveler*2",
+     "in": {
+      "Veil of Summer": 2
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Veil of Summer for Teferi, Time Raveler (better in this matchup)",
+      "+Veil of Summer for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Noble Hierarch*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Noble Hierarch": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Noble Hierarch (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Volatile Stormdrake*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Volatile Stormdrake": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Volatile Stormdrake (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*2|out:Teferi, Time Raveler*2",
+     "in": {
+      "Spell Pierce": 2
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Spell Pierce for Teferi, Time Raveler (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 4,
+     "wins": 2
+    }
+   ]
+  }
+ }
 }

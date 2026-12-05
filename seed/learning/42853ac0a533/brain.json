@@ -362,5 +362,383 @@
   "Valley Floodcaller": 8,
   "Rat Token": 14
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Webstrike Elite*1|out:Harvester of Misery*1",
+     "in": {
+      "Webstrike Elite": 1
+     },
+     "out": {
+      "Harvester of Misery": 1
+     },
+     "reasons": [
+      "+Webstrike Elite for Harvester of Misery (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Webstrike Elite*1|out:Harvester of Misery*1",
+     "in": {
+      "Webstrike Elite": 1
+     },
+     "out": {
+      "Harvester of Misery": 1
+     },
+     "reasons": [
+      "+Webstrike Elite for Harvester of Misery (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Webstrike Elite*1|out:Terror of the Peaks*1",
+     "in": {
+      "Webstrike Elite": 1
+     },
+     "out": {
+      "Terror of the Peaks": 1
+     },
+     "reasons": [
+      "+Webstrike Elite for Terror of the Peaks (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Intimidation Tactics*1|out:Broodspinner*1",
+     "in": {
+      "Intimidation Tactics": 1
+     },
+     "out": {
+      "Broodspinner": 1
+     },
+     "reasons": [
+      "+Intimidation Tactics for Broodspinner (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Soul-Guide Lantern*2|out:Harvester of Misery*2",
+     "in": {
+      "Soul-Guide Lantern": 2
+     },
+     "out": {
+      "Harvester of Misery": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Harvester of Misery (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Harvester of Misery (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1|out:Harvester of Misery*1",
+     "in": {
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Harvester of Misery": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Harvester of Misery (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Intimidation Tactics*1|out:Broodspinner*1",
+     "in": {
+      "Intimidation Tactics": 1
+     },
+     "out": {
+      "Broodspinner": 1
+     },
+     "reasons": [
+      "+Intimidation Tactics for Broodspinner (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Disruptive Stormbrood*1,Glarb, Calamity's Augur*2,Intimidation Tactics*2,Webstrike Elite*1|out:Awaken the Honored Dead*4,Bitter Triumph*2",
+     "in": {
+      "Intimidation Tactics": 2,
+      "Glarb, Calamity's Augur": 2,
+      "Webstrike Elite": 1,
+      "Disruptive Stormbrood": 1
+     },
+     "out": {
+      "Awaken the Honored Dead": 4,
+      "Bitter Triumph": 2
+     },
+     "reasons": [
+      "+Intimidation Tactics for Awaken the Honored Dead (hand disruption: they're a slower deck with key cards)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Webstrike Elite for Awaken the Honored Dead (better in this matchup)",
+      "+Disruptive Stormbrood for Bitter Triumph (better in this matchup)",
+      "+Intimidation Tactics for Bitter Triumph (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Disruptive Stormbrood*1,Glarb, Calamity's Augur*2,Intimidation Tactics*2,Webstrike Elite*1|out:Awaken the Honored Dead*4,Bitter Triumph*2",
+     "in": {
+      "Intimidation Tactics": 2,
+      "Glarb, Calamity's Augur": 2,
+      "Webstrike Elite": 1,
+      "Disruptive Stormbrood": 1
+     },
+     "out": {
+      "Awaken the Honored Dead": 4,
+      "Bitter Triumph": 2
+     },
+     "reasons": [
+      "+Intimidation Tactics for Awaken the Honored Dead (hand disruption: they're a slower deck with key cards)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Webstrike Elite for Awaken the Honored Dead (better in this matchup)",
+      "+Disruptive Stormbrood for Bitter Triumph (better in this matchup)",
+      "+Intimidation Tactics for Bitter Triumph (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Glarb, Calamity's Augur*2,Intimidation Tactics*1,Webstrike Elite*1|out:Awaken the Honored Dead*4",
+     "in": {
+      "Intimidation Tactics": 1,
+      "Webstrike Elite": 1,
+      "Glarb, Calamity's Augur": 2
+     },
+     "out": {
+      "Awaken the Honored Dead": 4
+     },
+     "reasons": [
+      "+Intimidation Tactics for Awaken the Honored Dead (hand disruption: they're a slower deck with key cards)",
+      "+Webstrike Elite for Awaken the Honored Dead (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Glarb, Calamity's Augur*2,Intimidation Tactics*2,Webstrike Elite*1|out:Awaken the Honored Dead*4,Bitter Triumph*1",
+     "in": {
+      "Intimidation Tactics": 2,
+      "Webstrike Elite": 1,
+      "Glarb, Calamity's Augur": 2
+     },
+     "out": {
+      "Awaken the Honored Dead": 4,
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Intimidation Tactics for Awaken the Honored Dead (hand disruption: they're a slower deck with key cards)",
+      "+Webstrike Elite for Awaken the Honored Dead (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Intimidation Tactics for Bitter Triumph (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Glarb, Calamity's Augur*2,Intimidation Tactics*1,Webstrike Elite*1|out:Awaken the Honored Dead*4",
+     "in": {
+      "Intimidation Tactics": 1,
+      "Webstrike Elite": 1,
+      "Glarb, Calamity's Augur": 2
+     },
+     "out": {
+      "Awaken the Honored Dead": 4
+     },
+     "reasons": [
+      "+Intimidation Tactics for Awaken the Honored Dead (hand disruption: they're a slower deck with key cards)",
+      "+Webstrike Elite for Awaken the Honored Dead (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*2|out:Harvester of Misery*2",
+     "in": {
+      "Soul-Guide Lantern": 2
+     },
+     "out": {
+      "Harvester of Misery": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Harvester of Misery (graveyard hate: they use their graveyard)",
+      "+Soul-Guide Lantern for Harvester of Misery (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*1|out:Harvester of Misery*1",
+     "in": {
+      "Soul-Guide Lantern": 1
+     },
+     "out": {
+      "Harvester of Misery": 1
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Harvester of Misery (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Derrick Davis (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Glarb, Calamity's Augur*2,Intimidation Tactics*2,Webstrike Elite*1|out:Awaken the Honored Dead*4,Bitter Triumph*1",
+     "in": {
+      "Intimidation Tactics": 2,
+      "Webstrike Elite": 1,
+      "Glarb, Calamity's Augur": 2
+     },
+     "out": {
+      "Awaken the Honored Dead": 4,
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Intimidation Tactics for Awaken the Honored Dead (hand disruption: they're a slower deck with key cards)",
+      "+Webstrike Elite for Awaken the Honored Dead (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Glarb, Calamity's Augur for Awaken the Honored Dead (better in this matchup)",
+      "+Intimidation Tactics for Bitter Triumph (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Webstrike Elite*1|out:Terror of the Peaks*1",
+     "in": {
+      "Webstrike Elite": 1
+     },
+     "out": {
+      "Terror of the Peaks": 1
+     },
+     "reasons": [
+      "+Webstrike Elite for Terror of the Peaks (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

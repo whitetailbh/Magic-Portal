@@ -344,5 +344,366 @@
   "Restless Reef": 4,
   "Elusive Otter": 10
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:Erode*2,Insidious Fungus*1|out:Ouroboroid*1,Sage of the Skies*2",
+     "in": {
+      "Erode": 2,
+      "Insidious Fungus": 1
+     },
+     "out": {
+      "Ouroboroid": 1,
+      "Sage of the Skies": 2
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)",
+      "+Erode for Sage of the Skies (creature removal: they play many creatures)",
+      "+Insidious Fungus for Sage of the Skies (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Erode*2|out:Ouroboroid*1,Sage of the Skies*1",
+     "in": {
+      "Erode": 2
+     },
+     "out": {
+      "Ouroboroid": 1,
+      "Sage of the Skies": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)",
+      "+Erode for Sage of the Skies (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1|out:Ouroboroid*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Erode*2,Insidious Fungus*1|out:Ouroboroid*1,Sage of the Skies*2",
+     "in": {
+      "Erode": 2,
+      "Insidious Fungus": 1
+     },
+     "out": {
+      "Ouroboroid": 1,
+      "Sage of the Skies": 2
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)",
+      "+Erode for Sage of the Skies (creature removal: they play many creatures)",
+      "+Insidious Fungus for Sage of the Skies (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Erode*2|out:Ouroboroid*1,Sage of the Skies*1",
+     "in": {
+      "Erode": 2
+     },
+     "out": {
+      "Ouroboroid": 1,
+      "Sage of the Skies": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)",
+      "+Erode for Sage of the Skies (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1|out:Ouroboroid*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Craterhoof Behemoth*1,Nature's Rhythm*2|out:Seam Rip*3",
+     "in": {
+      "Craterhoof Behemoth": 1,
+      "Nature's Rhythm": 2
+     },
+     "out": {
+      "Seam Rip": 3
+     },
+     "reasons": [
+      "+Craterhoof Behemoth for Seam Rip (better in this matchup)",
+      "+Nature's Rhythm for Seam Rip (better in this matchup)",
+      "+Nature's Rhythm for Seam Rip (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Craterhoof Behemoth*1,Nature's Rhythm*2|out:Seam Rip*3",
+     "in": {
+      "Craterhoof Behemoth": 1,
+      "Nature's Rhythm": 2
+     },
+     "out": {
+      "Seam Rip": 3
+     },
+     "reasons": [
+      "+Craterhoof Behemoth for Seam Rip (better in this matchup)",
+      "+Nature's Rhythm for Seam Rip (better in this matchup)",
+      "+Nature's Rhythm for Seam Rip (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*2|out:Ouroboroid*2",
+     "in": {
+      "Rest in Peace": 2
+     },
+     "out": {
+      "Ouroboroid": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*1|out:Ouroboroid*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Insidious Fungus*1,Rest in Peace*2|out:Ouroboroid*2,Sage of the Skies*1",
+     "in": {
+      "Insidious Fungus": 1,
+      "Rest in Peace": 2
+     },
+     "out": {
+      "Ouroboroid": 2,
+      "Sage of the Skies": 1
+     },
+     "reasons": [
+      "+Insidious Fungus for Ouroboroid (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Sage of the Skies (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Erode*1|out:Ouroboroid*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*2|out:Ouroboroid*2",
+     "in": {
+      "Rest in Peace": 2
+     },
+     "out": {
+      "Ouroboroid": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Rest in Peace*1|out:Ouroboroid*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Insidious Fungus*1,Rest in Peace*2|out:Ouroboroid*2,Sage of the Skies*1",
+     "in": {
+      "Insidious Fungus": 1,
+      "Rest in Peace": 2
+     },
+     "out": {
+      "Ouroboroid": 2,
+      "Sage of the Skies": 1
+     },
+     "reasons": [
+      "+Insidious Fungus for Ouroboroid (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rest in Peace for Ouroboroid (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Sage of the Skies (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:Erode*1|out:Ouroboroid*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1|out:Ouroboroid*1",
+     "in": {
+      "Erode": 1
+     },
+     "out": {
+      "Ouroboroid": 1
+     },
+     "reasons": [
+      "+Erode for Ouroboroid (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

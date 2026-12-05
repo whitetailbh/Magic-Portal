@@ -372,5 +372,417 @@
   "Dennick, Pious Apprentice": 16,
   "Sheoldred, the Apocalypse": 24
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Dimir Aggro — Kai Budde (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,Tocasia's Welcome*3|out:Make Disappear*4",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Tocasia's Welcome": 3
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elspeth's Smite*2,Tocasia's Welcome*2|out:Make Disappear*4",
+     "in": {
+      "Elspeth's Smite": 2,
+      "Tocasia's Welcome": 2
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,Tocasia's Welcome*3|out:Make Disappear*4",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Tocasia's Welcome": 3
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elspeth's Smite*2,Tocasia's Welcome*2|out:Make Disappear*4",
+     "in": {
+      "Elspeth's Smite": 2,
+      "Tocasia's Welcome": 2
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elspeth's Smite*1,The Wandering Emperor*2,Tocasia's Welcome*1|out:Make Disappear*4",
+     "in": {
+      "The Wandering Emperor": 2,
+      "Elspeth's Smite": 1,
+      "Tocasia's Welcome": 1
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+The Wandering Emperor for Make Disappear (life gain: they try to burn or race you)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+The Wandering Emperor for Make Disappear (life gain: they try to burn or race you)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elspeth's Smite*1,Tocasia's Welcome*1|out:Make Disappear*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Tocasia's Welcome": 1
+     },
+     "out": {
+      "Make Disappear": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Elspeth's Smite*2|out:Make Disappear*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Elspeth's Smite": 2
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Destroy Evil for Make Disappear (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Protect the Negotiators*1|out:Lunarch Veteran*1",
+     "in": {
+      "Protect the Negotiators": 1
+     },
+     "out": {
+      "Lunarch Veteran": 1
+     },
+     "reasons": [
+      "+Protect the Negotiators for Lunarch Veteran (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Protect the Negotiators*1|out:Lunarch Veteran*1",
+     "in": {
+      "Protect the Negotiators": 1
+     },
+     "out": {
+      "Lunarch Veteran": 1
+     },
+     "reasons": [
+      "+Protect the Negotiators for Lunarch Veteran (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1|out:Harbin, Vanguard Aviator*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Harbin, Vanguard Aviator (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Protect the Negotiators*1|out:Harbin, Vanguard Aviator*2",
+     "in": {
+      "Protect the Negotiators": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 2
+     },
+     "reasons": [
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)",
+      "+Destroy Evil for Harbin, Vanguard Aviator (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Protect the Negotiators*1|out:Harbin, Vanguard Aviator*1",
+     "in": {
+      "Protect the Negotiators": 1
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 1
+     },
+     "reasons": [
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:5cc — Reid Duke (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Protect the Negotiators*2|out:Harbin, Vanguard Aviator*2",
+     "in": {
+      "Protect the Negotiators": 2
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 2
+     },
+     "reasons": [
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)",
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Protect the Negotiators*2|out:Harbin, Vanguard Aviator*2",
+     "in": {
+      "Protect the Negotiators": 2
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 2
+     },
+     "reasons": [
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)",
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,The Wandering Emperor*2,Tocasia's Welcome*1|out:Make Disappear*4",
+     "in": {
+      "The Wandering Emperor": 2,
+      "Elspeth's Smite": 1,
+      "Tocasia's Welcome": 1
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+The Wandering Emperor for Make Disappear (life gain: they try to burn or race you)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+The Wandering Emperor for Make Disappear (life gain: they try to burn or race you)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1,Tocasia's Welcome*1|out:Make Disappear*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Tocasia's Welcome": 1
+     },
+     "out": {
+      "Make Disappear": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Tocasia's Welcome for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Elspeth's Smite*2|out:Make Disappear*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Elspeth's Smite": 2
+     },
+     "out": {
+      "Make Disappear": 4
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)",
+      "+Destroy Evil for Make Disappear (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Elspeth's Smite for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1|out:Harbin, Vanguard Aviator*1",
+     "in": {
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 1
+     },
+     "reasons": [
+      "+Destroy Evil for Harbin, Vanguard Aviator (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Protect the Negotiators*1|out:Harbin, Vanguard Aviator*2",
+     "in": {
+      "Protect the Negotiators": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 2
+     },
+     "reasons": [
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)",
+      "+Destroy Evil for Harbin, Vanguard Aviator (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Protect the Negotiators*1|out:Harbin, Vanguard Aviator*1",
+     "in": {
+      "Protect the Negotiators": 1
+     },
+     "out": {
+      "Harbin, Vanguard Aviator": 1
+     },
+     "reasons": [
+      "+Protect the Negotiators for Harbin, Vanguard Aviator (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

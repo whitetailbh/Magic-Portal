@@ -400,5 +400,461 @@
   "Superior Spider-Man": 16,
   "Slickshot Show-Off": 15
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*1,Emperor of Bones*1,Faerie Macabre*1,Lavinia, Azorius Renegade*1,Oust*2,Pest Control*1|out:Consign to Memory*3,Force of Negation*2,Teferi, Time Raveler*2",
+     "in": {
+      "Emperor of Bones": 1,
+      "Clarion Conqueror": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2,
+      "Lavinia, Azorius Renegade": 1,
+      "Pest Control": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2,
+      "Consign to Memory": 3,
+      "Force of Negation": 2
+     },
+     "reasons": [
+      "+Emperor of Bones for Teferi, Time Raveler (graveyard hate: they use their graveyard)",
+      "+Clarion Conqueror for Teferi, Time Raveler (answers flyers: they attack in the air)",
+      "+Faerie Macabre for Consign to Memory (graveyard hate: they use their graveyard)",
+      "+Oust for Consign to Memory (better in this matchup)",
+      "+Oust for Consign to Memory (better in this matchup)",
+      "+Lavinia, Azorius Renegade for Force of Negation (better in this matchup)",
+      "+Pest Control for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*1,Emperor of Bones*1,Faerie Macabre*1,Lavinia, Azorius Renegade*1,Oust*2,Pest Control*1|out:Consign to Memory*3,Force of Negation*2,Teferi, Time Raveler*2",
+     "in": {
+      "Emperor of Bones": 1,
+      "Clarion Conqueror": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2,
+      "Lavinia, Azorius Renegade": 1,
+      "Pest Control": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2,
+      "Consign to Memory": 3,
+      "Force of Negation": 2
+     },
+     "reasons": [
+      "+Emperor of Bones for Teferi, Time Raveler (graveyard hate: they use their graveyard)",
+      "+Clarion Conqueror for Teferi, Time Raveler (answers flyers: they attack in the air)",
+      "+Faerie Macabre for Consign to Memory (graveyard hate: they use their graveyard)",
+      "+Oust for Consign to Memory (better in this matchup)",
+      "+Oust for Consign to Memory (better in this matchup)",
+      "+Lavinia, Azorius Renegade for Force of Negation (better in this matchup)",
+      "+Pest Control for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Faerie Macabre*1,Lavinia, Azorius Renegade*1,Oust*2|out:Consign to Memory*3,Force of Negation*4",
+     "in": {
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2,
+      "Lavinia, Azorius Renegade": 1
+     },
+     "out": {
+      "Consign to Memory": 3,
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Faerie Macabre for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Lavinia, Azorius Renegade for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Faerie Macabre*1,Oust*2,Teferi, Time Raveler*1|out:Consign to Memory*3,Force of Negation*4",
+     "in": {
+      "Teferi, Time Raveler": 1,
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2
+     },
+     "out": {
+      "Consign to Memory": 3,
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Consign to Memory (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Emperor of Bones for Force of Negation (better in this matchup)",
+      "+Faerie Macabre for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Teferi, Time Raveler*1|out:Consign to Memory*3,Force of Negation*1",
+     "in": {
+      "Teferi, Time Raveler": 1,
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Consign to Memory": 3,
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Consign to Memory (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Emperor of Bones for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Faerie Macabre*1,Lavinia, Azorius Renegade*1,Oust*2|out:Consign to Memory*3,Force of Negation*2,Teferi, Time Raveler*2",
+     "in": {
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2,
+      "Lavinia, Azorius Renegade": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2,
+      "Consign to Memory": 3,
+      "Force of Negation": 2
+     },
+     "reasons": [
+      "+Clarion Conqueror for Teferi, Time Raveler (better in this matchup)",
+      "+Clarion Conqueror for Teferi, Time Raveler (better in this matchup)",
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Faerie Macabre for Consign to Memory (better in this matchup)",
+      "+Oust for Consign to Memory (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Lavinia, Azorius Renegade for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Faerie Macabre*1,Lavinia, Azorius Renegade*1,Oust*2|out:Consign to Memory*3,Force of Negation*4",
+     "in": {
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2,
+      "Lavinia, Azorius Renegade": 1
+     },
+     "out": {
+      "Consign to Memory": 3,
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Faerie Macabre for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Lavinia, Azorius Renegade for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1|out:Ephemerate*1",
+     "in": {
+      "Consign to Memory": 1
+     },
+     "out": {
+      "Ephemerate": 1
+     },
+     "reasons": [
+      "+Consign to Memory for Ephemerate (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1|out:Ephemerate*1",
+     "in": {
+      "Consign to Memory": 1
+     },
+     "out": {
+      "Ephemerate": 1
+     },
+     "reasons": [
+      "+Consign to Memory for Ephemerate (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Clarion Conqueror*1,Consign to Memory*1|out:Teferi, Time Raveler*2",
+     "in": {
+      "Consign to Memory": 1,
+      "Clarion Conqueror": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Consign to Memory for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Clarion Conqueror for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Consign to Memory*1,Teferi, Time Raveler*1|out:Ephemerate*2",
+     "in": {
+      "Consign to Memory": 1,
+      "Teferi, Time Raveler": 1
+     },
+     "out": {
+      "Ephemerate": 2
+     },
+     "reasons": [
+      "+Consign to Memory for Ephemerate (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Ephemerate (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1,Lavinia, Azorius Renegade*1|out:Teferi, Time Raveler*2",
+     "in": {
+      "Consign to Memory": 1,
+      "Lavinia, Azorius Renegade": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Consign to Memory for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Lavinia, Azorius Renegade for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1,Lavinia, Azorius Renegade*1|out:Teferi, Time Raveler*2",
+     "in": {
+      "Consign to Memory": 1,
+      "Lavinia, Azorius Renegade": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Consign to Memory for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Lavinia, Azorius Renegade for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Faerie Macabre*1,Oust*2,Teferi, Time Raveler*1|out:Consign to Memory*3,Force of Negation*4",
+     "in": {
+      "Teferi, Time Raveler": 1,
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2
+     },
+     "out": {
+      "Consign to Memory": 3,
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Consign to Memory (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Emperor of Bones for Force of Negation (better in this matchup)",
+      "+Faerie Macabre for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Teferi, Time Raveler*1|out:Consign to Memory*3,Force of Negation*1",
+     "in": {
+      "Teferi, Time Raveler": 1,
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1
+     },
+     "out": {
+      "Consign to Memory": 3,
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Teferi, Time Raveler for Consign to Memory (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Clarion Conqueror for Consign to Memory (better in this matchup)",
+      "+Emperor of Bones for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*2,Emperor of Bones*1,Faerie Macabre*1,Lavinia, Azorius Renegade*1,Oust*2|out:Consign to Memory*3,Force of Negation*2,Teferi, Time Raveler*2",
+     "in": {
+      "Clarion Conqueror": 2,
+      "Emperor of Bones": 1,
+      "Faerie Macabre": 1,
+      "Oust": 2,
+      "Lavinia, Azorius Renegade": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2,
+      "Consign to Memory": 3,
+      "Force of Negation": 2
+     },
+     "reasons": [
+      "+Clarion Conqueror for Teferi, Time Raveler (better in this matchup)",
+      "+Clarion Conqueror for Teferi, Time Raveler (better in this matchup)",
+      "+Emperor of Bones for Consign to Memory (better in this matchup)",
+      "+Faerie Macabre for Consign to Memory (better in this matchup)",
+      "+Oust for Consign to Memory (better in this matchup)",
+      "+Oust for Force of Negation (better in this matchup)",
+      "+Lavinia, Azorius Renegade for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Clarion Conqueror*1,Consign to Memory*1|out:Teferi, Time Raveler*2",
+     "in": {
+      "Consign to Memory": 1,
+      "Clarion Conqueror": 1
+     },
+     "out": {
+      "Teferi, Time Raveler": 2
+     },
+     "reasons": [
+      "+Consign to Memory for Teferi, Time Raveler (counterspell: they rely on key spells)",
+      "+Clarion Conqueror for Teferi, Time Raveler (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UR Cutter Prowess — Justin Schabel (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Consign to Memory*1,Teferi, Time Raveler*1|out:Ephemerate*2",
+     "in": {
+      "Consign to Memory": 1,
+      "Teferi, Time Raveler": 1
+     },
+     "out": {
+      "Ephemerate": 2
+     },
+     "reasons": [
+      "+Consign to Memory for Ephemerate (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Ephemerate (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

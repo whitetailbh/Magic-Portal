@@ -394,5 +394,673 @@
   "Overlord of the Mistmoors": 12,
   "Zur, Eternal Schemer": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Legends Aggro — Jason Ye (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*2,Rest in Peace*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Long Goodbye": 2,
+      "Rest in Peace": 2,
+      "Chrome Host Seedshark": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*2,Rest in Peace*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Long Goodbye": 2,
+      "Rest in Peace": 2,
+      "Chrome Host Seedshark": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*3,Tranquil Frillback*1|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Long Goodbye": 3,
+      "Chrome Host Seedshark": 2,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Temporary Lockdown*1,Tranquil Frillback*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Long Goodbye": 1,
+      "Chrome Host Seedshark": 2,
+      "Tranquil Frillback": 2,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Spelunking (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Long Goodbye*1,Negate*1,Temporary Lockdown*2,Tranquil Frillback*2|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Negate": 1,
+      "Chrome Host Seedshark": 1,
+      "Long Goodbye": 1,
+      "Tranquil Frillback": 2,
+      "Temporary Lockdown": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Negate for Spelunking (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Spelunking (answers flyers: they attack in the air)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Negate*1,Temporary Lockdown*1,Tranquil Frillback*2|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Negate": 1,
+      "Long Goodbye": 1,
+      "Chrome Host Seedshark": 2,
+      "Tranquil Frillback": 2,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Negate for Spelunking (counterspell: they rely on key spells)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Negate*1,Nissa, Ascended Animist*1,Temporary Lockdown*2|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Negate": 1,
+      "Nissa, Ascended Animist": 1,
+      "Chrome Host Seedshark": 2,
+      "Long Goodbye": 1,
+      "Temporary Lockdown": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Negate for Spelunking (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Spelunking (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Temporary Lockdown for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Negate*1,Rest in Peace*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Long Goodbye": 1,
+      "Negate": 1,
+      "Chrome Host Seedshark": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*2,Tranquil Frillback*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Chrome Host Seedshark": 2,
+      "Long Goodbye": 2,
+      "Tranquil Frillback": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Chrome Host Seedshark for Spelunking (answers flyers: they attack in the air)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (answers flyers: they attack in the air)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Negate*1,Nissa, Ascended Animist*1,Rest in Peace*2,Tranquil Frillback*1|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Negate": 1,
+      "Tranquil Frillback": 1,
+      "Nissa, Ascended Animist": 1,
+      "Chrome Host Seedshark": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Nissa, Ascended Animist for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Long Goodbye*1,Negate*1,Nissa, Ascended Animist*1,Rest in Peace*2,Tranquil Frillback*1|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Negate": 1,
+      "Tranquil Frillback": 1,
+      "Nissa, Ascended Animist": 1,
+      "Long Goodbye": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Nissa, Ascended Animist for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*3,Tranquil Frillback*1|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Long Goodbye": 3,
+      "Chrome Host Seedshark": 2,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Temporary Lockdown*1,Tranquil Frillback*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Long Goodbye": 1,
+      "Chrome Host Seedshark": 2,
+      "Tranquil Frillback": 2,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Spelunking (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Dimir Control — Javier Dominguez (World Championship 30, 1)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Long Goodbye*1,Negate*1,Temporary Lockdown*2,Tranquil Frillback*2|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Negate": 1,
+      "Chrome Host Seedshark": 1,
+      "Long Goodbye": 1,
+      "Tranquil Frillback": 2,
+      "Temporary Lockdown": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Negate for Spelunking (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Spelunking (answers flyers: they attack in the air)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Negate*1,Temporary Lockdown*1,Tranquil Frillback*2|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Negate": 1,
+      "Long Goodbye": 1,
+      "Chrome Host Seedshark": 2,
+      "Tranquil Frillback": 2,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Negate for Spelunking (counterspell: they rely on key spells)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Negate*1,Nissa, Ascended Animist*1,Temporary Lockdown*2|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Negate": 1,
+      "Nissa, Ascended Animist": 1,
+      "Chrome Host Seedshark": 2,
+      "Long Goodbye": 1,
+      "Temporary Lockdown": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Negate for Spelunking (counterspell: they rely on key spells)",
+      "+Nissa, Ascended Animist for Spelunking (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Temporary Lockdown for Herd Migration (better in this matchup)",
+      "+Temporary Lockdown for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*1,Negate*1,Rest in Peace*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Long Goodbye": 1,
+      "Negate": 1,
+      "Chrome Host Seedshark": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Rest in Peace for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Long Goodbye*2|out:Atraxa, Grand Unifier*2",
+     "in": {
+      "Long Goodbye": 2
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Long Goodbye for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Long Goodbye for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Long Goodbye*1|out:Atraxa, Grand Unifier*1",
+     "in": {
+      "Long Goodbye": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Long Goodbye for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Long Goodbye*2|out:Atraxa, Grand Unifier*2",
+     "in": {
+      "Long Goodbye": 2
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Long Goodbye for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Long Goodbye for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Long Goodbye*1|out:Atraxa, Grand Unifier*1",
+     "in": {
+      "Long Goodbye": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Long Goodbye for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Long Goodbye*2|out:Herd Migration*3",
+     "in": {
+      "Long Goodbye": 2,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Herd Migration": 3
+     },
+     "reasons": [
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Long Goodbye*2|out:Herd Migration*3",
+     "in": {
+      "Long Goodbye": 2,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Herd Migration": 3
+     },
+     "reasons": [
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*2,Long Goodbye*2,Tranquil Frillback*2|out:Herd Migration*4,Spelunking*2",
+     "in": {
+      "Chrome Host Seedshark": 2,
+      "Long Goodbye": 2,
+      "Tranquil Frillback": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Chrome Host Seedshark for Spelunking (answers flyers: they attack in the air)",
+      "+Long Goodbye for Spelunking (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Herd Migration (answers flyers: they attack in the air)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)",
+      "+Tranquil Frillback for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*2,Negate*1,Nissa, Ascended Animist*1,Rest in Peace*2,Tranquil Frillback*1|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Negate": 1,
+      "Tranquil Frillback": 1,
+      "Nissa, Ascended Animist": 1,
+      "Chrome Host Seedshark": 2
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Nissa, Ascended Animist for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Long Goodbye*1,Negate*1,Nissa, Ascended Animist*1,Rest in Peace*2,Tranquil Frillback*1|out:Depopulate*1,Herd Migration*4,Spelunking*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Negate": 1,
+      "Tranquil Frillback": 1,
+      "Nissa, Ascended Animist": 1,
+      "Long Goodbye": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Spelunking": 2,
+      "Herd Migration": 4,
+      "Depopulate": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Spelunking (graveyard hate: they use their graveyard)",
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Tranquil Frillback for Herd Migration (graveyard hate: they use their graveyard)",
+      "+Nissa, Ascended Animist for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Long Goodbye for Herd Migration (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Depopulate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

@@ -376,5 +376,487 @@
   "Rat Token": 8,
   "Hired Claw": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Hydro-Man, Fluid Felon*1,Ruinous Rampage*1,Spell Pierce*2|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*2,Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 2,
+      "Hydro-Man, Fluid Felon": 1,
+      "Ruinous Rampage": 1
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Pyroclasm (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Hydro-Man, Fluid Felon for Torch the Tower (better in this matchup)",
+      "+Ruinous Rampage for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Hydro-Man, Fluid Felon*1,Ruinous Rampage*1,Spell Pierce*2|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*2,Torch the Tower*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 2,
+      "Hydro-Man, Fluid Felon": 1,
+      "Ruinous Rampage": 1
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Pyroclasm (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Hydro-Man, Fluid Felon for Torch the Tower (better in this matchup)",
+      "+Ruinous Rampage for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Hydro-Man, Fluid Felon*1,Ruinous Rampage*1,Spell Pierce*2|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*2,Torch the Tower*1",
+     "in": {
+      "Spell Pierce": 2,
+      "Hydro-Man, Fluid Felon": 1,
+      "Ruinous Rampage": 1
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Pyroclasm (counterspell: they rely on key spells)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Hydro-Man, Fluid Felon for Roaring Furnace // Steaming Sauna (better in this matchup)",
+      "+Ruinous Rampage for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Spell Pierce*2|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Spell Pierce": 2
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Pyroclasm (counterspell: they rely on key spells)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Fire Magic*1,Ghost Vacuum*1,Pyroclasm*1|out:Duelist of the Mind*1,Fear of Missing Out*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Fear of Missing Out": 2,
+      "Duelist of the Mind": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Fear of Missing Out (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Fear of Missing Out (sweeper: they go wide with creatures)",
+      "+Fire Magic for Duelist of the Mind (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Pyroclasm*1|out:Fear of Missing Out*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Fear of Missing Out": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Fear of Missing Out (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Fear of Missing Out (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Spell Pierce*1|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Pyroclasm (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:Pyroclasm*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Pyroclasm": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Pyroclasm (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Pierce*1|out:Pyroclasm*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Pyroclasm": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Pyroclasm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Hydro-Man, Fluid Felon*1,Ruinous Rampage*1,Spell Pierce*2|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*2,Torch the Tower*1",
+     "in": {
+      "Spell Pierce": 2,
+      "Hydro-Man, Fluid Felon": 1,
+      "Ruinous Rampage": 1
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 2,
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Pyroclasm (counterspell: they rely on key spells)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)",
+      "+Hydro-Man, Fluid Felon for Roaring Furnace // Steaming Sauna (better in this matchup)",
+      "+Ruinous Rampage for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Spell Pierce*2|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Spell Pierce": 2
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Pyroclasm (counterspell: they rely on key spells)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Aggro — Eduardo Sajgalik (Magic World Championship 32, 2)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Fire Magic*1,Iroh's Demonstration*1,Pyroclasm*1|out:Quantum Riddler*4",
+     "in": {
+      "Pyroclasm": 1,
+      "Fire Magic": 1,
+      "Iroh's Demonstration": 1,
+      "Annul": 1
+     },
+     "out": {
+      "Quantum Riddler": 4
+     },
+     "reasons": [
+      "+Pyroclasm for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Fire Magic for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Annul for Quantum Riddler (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Fire Magic*1,Iroh's Demonstration*1,Pyroclasm*1|out:Quantum Riddler*4",
+     "in": {
+      "Pyroclasm": 1,
+      "Fire Magic": 1,
+      "Iroh's Demonstration": 1,
+      "Annul": 1
+     },
+     "out": {
+      "Quantum Riddler": 4
+     },
+     "reasons": [
+      "+Pyroclasm for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Fire Magic for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Annul for Quantum Riddler (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fire Magic*1,Iroh's Demonstration*1,Pyroclasm*1|out:Quantum Riddler*3",
+     "in": {
+      "Pyroclasm": 1,
+      "Fire Magic": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "Quantum Riddler": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Fire Magic for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Quantum Riddler (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Fire Magic*1,Pyroclasm*1|out:Quantum Riddler*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Quantum Riddler": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Fire Magic for Quantum Riddler (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Iroh's Demonstration*1|out:Pyroclasm*1",
+     "in": {
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "Pyroclasm": 1
+     },
+     "reasons": [
+      "+Iroh's Demonstration for Pyroclasm (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — James Drake (Magic World Championship 32, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*1,Iroh's Demonstration*1,Pyroclasm*1|out:Quantum Riddler*3",
+     "in": {
+      "Pyroclasm": 1,
+      "Fire Magic": 1,
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "Quantum Riddler": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Fire Magic for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Iroh's Demonstration for Quantum Riddler (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Matthew Stefansson (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*1,Pyroclasm*1|out:Quantum Riddler*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Quantum Riddler": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Quantum Riddler (sweeper: they go wide with creatures)",
+      "+Fire Magic for Quantum Riddler (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Fire Magic*1,Ghost Vacuum*1,Pyroclasm*1|out:Duelist of the Mind*1,Fear of Missing Out*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "Fear of Missing Out": 2,
+      "Duelist of the Mind": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Fear of Missing Out (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Fear of Missing Out (sweeper: they go wide with creatures)",
+      "+Fire Magic for Duelist of the Mind (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1,Pyroclasm*1|out:Fear of Missing Out*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 1
+     },
+     "out": {
+      "Fear of Missing Out": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Fear of Missing Out (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Fear of Missing Out (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ghost Vacuum*1,Spell Pierce*1|out:Pyroclasm*1,Roaring Furnace // Steaming Sauna*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Pyroclasm": 1,
+      "Roaring Furnace // Steaming Sauna": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Pyroclasm (graveyard hate: they use their graveyard)",
+      "+Spell Pierce for Roaring Furnace // Steaming Sauna (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:Pyroclasm*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Pyroclasm": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Pyroclasm (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Pierce*1|out:Pyroclasm*1",
+     "in": {
+      "Spell Pierce": 1
+     },
+     "out": {
+      "Pyroclasm": 1
+     },
+     "reasons": [
+      "+Spell Pierce for Pyroclasm (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Iroh's Demonstration*1|out:Pyroclasm*1",
+     "in": {
+      "Iroh's Demonstration": 1
+     },
+     "out": {
+      "Pyroclasm": 1
+     },
+     "reasons": [
+      "+Iroh's Demonstration for Pyroclasm (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

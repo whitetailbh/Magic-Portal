@@ -387,5 +387,399 @@
   "Rona, Tolarian Obliterator": 12,
   "Raffine, Scheming Seer": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Disdainful Stroke*1,Withering Torment*2|out:Bitter Triumph*1,Cut Down*3",
+     "in": {
+      "Withering Torment": 2,
+      "Disdainful Stroke": 1,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 3
+     },
+     "reasons": [
+      "+Withering Torment for Bitter Triumph (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Aclazotz, Deepest Betrayal for Cut Down (hand disruption: they're a slower deck with key cards)",
+      "+Withering Torment for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Disdainful Stroke*1,Withering Torment*2|out:Bitter Triumph*1,Cut Down*3",
+     "in": {
+      "Withering Torment": 2,
+      "Disdainful Stroke": 1,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 3
+     },
+     "reasons": [
+      "+Withering Torment for Bitter Triumph (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)",
+      "+Aclazotz, Deepest Betrayal for Cut Down (hand disruption: they're a slower deck with key cards)",
+      "+Withering Torment for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Disdainful Stroke*1,Withering Torment*1|out:Bitter Triumph*1,Cut Down*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Withering Torment": 1,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Bitter Triumph (counterspell: they rely on key spells)",
+      "+Withering Torment for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Aclazotz, Deepest Betrayal for Cut Down (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Bitter Triumph*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Bitter Triumph (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Bitter Triumph*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Bitter Triumph (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1|out:Bitter Triumph*1,Cut Down*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Bitter Triumph (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:Bitter Triumph*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Bitter Triumph (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Faerie Mastermind*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Faerie Mastermind (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Malicious Eclipse*2,Withering Torment*2|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Malicious Eclipse": 2,
+      "Withering Torment": 2
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Withering Torment for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Phantom Interference (sweeper: they go wide with creatures)",
+      "+Withering Torment for Phantom Interference (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Malicious Eclipse*1,Withering Torment*1|out:Three Steps Ahead*2",
+     "in": {
+      "Malicious Eclipse": 1,
+      "Withering Torment": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Withering Torment for Three Steps Ahead (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Malicious Eclipse*2,Withering Torment*2|out:Phantom Interference*2,Three Steps Ahead*2",
+     "in": {
+      "Malicious Eclipse": 2,
+      "Withering Torment": 2
+     },
+     "out": {
+      "Three Steps Ahead": 2,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Withering Torment for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Malicious Eclipse for Phantom Interference (sweeper: they go wide with creatures)",
+      "+Withering Torment for Phantom Interference (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Malicious Eclipse*1,Withering Torment*1|out:Three Steps Ahead*2",
+     "in": {
+      "Malicious Eclipse": 1,
+      "Withering Torment": 1
+     },
+     "out": {
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Malicious Eclipse for Three Steps Ahead (sweeper: they go wide with creatures)",
+      "+Withering Torment for Three Steps Ahead (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1|out:Bitter Triumph*1,Cut Down*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Bitter Triumph (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Ghost Vacuum*1|out:Bitter Triumph*1",
+     "in": {
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Bitter Triumph (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4_5C Control — Yoshihiko Ikawa (Pro Tour Thunder Junction, 1)": {
+   "plans": [
+    {
+     "id": "in:Aclazotz, Deepest Betrayal*1,Disdainful Stroke*1,Withering Torment*1|out:Bitter Triumph*1,Cut Down*2",
+     "in": {
+      "Disdainful Stroke": 1,
+      "Withering Torment": 1,
+      "Aclazotz, Deepest Betrayal": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for Bitter Triumph (counterspell: they rely on key spells)",
+      "+Withering Torment for Cut Down (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Aclazotz, Deepest Betrayal for Cut Down (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Disdainful Stroke*1|out:Bitter Triumph*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Bitter Triumph": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Bitter Triumph (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Marcio Carvalho (World Championship 30, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Disdainful Stroke*1,Ghost Vacuum*1|out:Bitter Triumph*1,Cut Down*1",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Bitter Triumph": 1,
+      "Cut Down": 1
+     },
+     "reasons": [
+      "+Ghost Vacuum for Bitter Triumph (graveyard hate: they use their graveyard)",
+      "+Disdainful Stroke for Cut Down (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Midrange — Ha Pham (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Disdainful Stroke*1|out:Faerie Mastermind*1",
+     "in": {
+      "Disdainful Stroke": 1
+     },
+     "out": {
+      "Faerie Mastermind": 1
+     },
+     "reasons": [
+      "+Disdainful Stroke for Faerie Mastermind (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

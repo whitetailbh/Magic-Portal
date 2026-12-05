@@ -391,5 +391,519 @@
   "Magebane Lizard": 2,
   "Bloodletter of Aclazotz": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Get Lost*1,Negate*1,Obstinate Baloth*1,Tear Asunder*1|out:Day of Judgment*2,Herd Migration*1,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Get Lost": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Get Lost for Sunfall (creature removal: they play many creatures)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Obstinate Baloth*2,Tear Asunder*1|out:Day of Judgment*2,Herd Migration*1,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Obstinate Baloth": 2
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Get Lost*1,Negate*1,Obstinate Baloth*1,Tear Asunder*1|out:Day of Judgment*2,Herd Migration*1,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Get Lost": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Get Lost for Sunfall (creature removal: they play many creatures)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Obstinate Baloth*2,Tear Asunder*1|out:Day of Judgment*2,Herd Migration*1,Sunfall*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Negate": 1,
+      "Obstinate Baloth": 2
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Herd Migration": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunfall*1,Tear Asunder*1|out:Herd Migration*1,Overlord of the Mistmoors*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Sunfall": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Overlord of the Mistmoors": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Herd Migration (creature removal: they play many creatures)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Negate*1,Tear Asunder*1|out:Day of Judgment*1,Herd Migration*1",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Get Lost*1,Sunfall*1,Tear Asunder*1|out:Herd Migration*1,Lumbering Worldwagon*1,Overlord of the Mistmoors*1",
+     "in": {
+      "Sunfall": 1,
+      "Tear Asunder": 1,
+      "Get Lost": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Lumbering Worldwagon": 1,
+      "Overlord of the Mistmoors": 1
+     },
+     "reasons": [
+      "+Sunfall for Herd Migration (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Lumbering Worldwagon (creature removal: they play many creatures)",
+      "+Get Lost for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunfall*1,Tear Asunder*1|out:Herd Migration*1,Lumbering Worldwagon*1",
+     "in": {
+      "Sunfall": 1,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Lumbering Worldwagon": 1
+     },
+     "reasons": [
+      "+Sunfall for Herd Migration (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Lumbering Worldwagon (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Sunfall*1,Tear Asunder*1|out:Herd Migration*1,Overlord of the Mistmoors*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Sunfall": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Overlord of the Mistmoors": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Herd Migration (creature removal: they play many creatures)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Rest in Peace*1,Sunfall*1,Tear Asunder*1|out:Atraxa, Grand Unifier*1,Overlord of the Mistmoors*3",
+     "in": {
+      "Tear Asunder": 1,
+      "Rest in Peace": 1,
+      "Sunfall": 1,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Rest in Peace for Overlord of the Mistmoors (graveyard hate: they use their graveyard)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)",
+      "+Authority of the Consuls for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunfall*1,Tear Asunder*1|out:Overlord of the Mistmoors*2",
+     "in": {
+      "Tear Asunder": 1,
+      "Sunfall": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Authority of the Consuls*1,Rest in Peace*1,Sunfall*1,Tear Asunder*1|out:Atraxa, Grand Unifier*1,Overlord of the Mistmoors*3",
+     "in": {
+      "Tear Asunder": 1,
+      "Rest in Peace": 1,
+      "Sunfall": 1,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Rest in Peace for Overlord of the Mistmoors (graveyard hate: they use their graveyard)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)",
+      "+Authority of the Consuls for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Get Lost*1,Sunfall*1,Tear Asunder*1|out:Atraxa, Grand Unifier*1,Overlord of the Mistmoors*3",
+     "in": {
+      "Sunfall": 1,
+      "Tear Asunder": 1,
+      "Get Lost": 1,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Get Lost for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Sunfall*1,Tear Asunder*1|out:Overlord of the Mistmoors*3",
+     "in": {
+      "Tear Asunder": 1,
+      "Authority of the Consuls": 1,
+      "Sunfall": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3
+     },
+     "reasons": [
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Overlord of the Mistmoors (life gain: they try to burn or race you)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Sunfall*1,Tear Asunder*1|out:Overlord of the Mistmoors*2",
+     "in": {
+      "Tear Asunder": 1,
+      "Sunfall": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Negate*1,Tear Asunder*1|out:Day of Judgment*1,Herd Migration*1",
+     "in": {
+      "Negate": 1,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Negate for Herd Migration (counterspell: they rely on key spells)",
+      "+Tear Asunder for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Get Lost*1,Sunfall*1,Tear Asunder*1|out:Herd Migration*1,Lumbering Worldwagon*1,Overlord of the Mistmoors*1",
+     "in": {
+      "Sunfall": 1,
+      "Tear Asunder": 1,
+      "Get Lost": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Lumbering Worldwagon": 1,
+      "Overlord of the Mistmoors": 1
+     },
+     "reasons": [
+      "+Sunfall for Herd Migration (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Lumbering Worldwagon (creature removal: they play many creatures)",
+      "+Get Lost for Overlord of the Mistmoors (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunfall*1,Tear Asunder*1|out:Herd Migration*1,Lumbering Worldwagon*1",
+     "in": {
+      "Sunfall": 1,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Herd Migration": 1,
+      "Lumbering Worldwagon": 1
+     },
+     "reasons": [
+      "+Sunfall for Herd Migration (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Lumbering Worldwagon (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Authority of the Consuls*1,Get Lost*1,Sunfall*1,Tear Asunder*1|out:Atraxa, Grand Unifier*1,Overlord of the Mistmoors*3",
+     "in": {
+      "Sunfall": 1,
+      "Tear Asunder": 1,
+      "Get Lost": 1,
+      "Authority of the Consuls": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3,
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Get Lost for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Atraxa, Grand Unifier (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Authority of the Consuls*1,Sunfall*1,Tear Asunder*1|out:Overlord of the Mistmoors*3",
+     "in": {
+      "Tear Asunder": 1,
+      "Authority of the Consuls": 1,
+      "Sunfall": 1
+     },
+     "out": {
+      "Overlord of the Mistmoors": 3
+     },
+     "reasons": [
+      "+Tear Asunder for Overlord of the Mistmoors (creature removal: they play many creatures)",
+      "+Authority of the Consuls for Overlord of the Mistmoors (life gain: they try to burn or race you)",
+      "+Sunfall for Overlord of the Mistmoors (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Doppelgang*1,Negate*2,Obstinate Baloth*3|out:Day of Judgment*2,Elspeth's Smite*2,Herd Migration*1,Sunfall*1",
+     "in": {
+      "Negate": 2,
+      "Obstinate Baloth": 3,
+      "Doppelgang": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Herd Migration": 1,
+      "Elspeth's Smite": 2
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Obstinate Baloth for Elspeth's Smite (better in this matchup)",
+      "+Doppelgang for Elspeth's Smite (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Doppelgang*1,Negate*2,Obstinate Baloth*3|out:Day of Judgment*2,Elspeth's Smite*2,Herd Migration*1,Sunfall*1",
+     "in": {
+      "Negate": 2,
+      "Obstinate Baloth": 3,
+      "Doppelgang": 1
+     },
+     "out": {
+      "Day of Judgment": 2,
+      "Sunfall": 1,
+      "Herd Migration": 1,
+      "Elspeth's Smite": 2
+     },
+     "reasons": [
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Negate for Day of Judgment (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Obstinate Baloth for Elspeth's Smite (better in this matchup)",
+      "+Doppelgang for Elspeth's Smite (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

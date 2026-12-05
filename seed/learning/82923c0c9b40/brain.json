@@ -364,5 +364,338 @@
   "Haywire Mite": 2,
   "Cat Token": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1,Vexing Bauble*2|out:Spelunking*4",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1,Vexing Bauble*2|out:Spelunking*4",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1|out:Spelunking*2",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1
+     },
+     "out": {
+      "Spelunking": 2
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Elvish Reclaimer*1,Soul-Guide Lantern*1,Tireless Tracker*1,Vexing Bauble*1|out:Spelunking*4",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Vexing Bauble": 1
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Spelunking (graveyard hate: they use their graveyard)",
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UW Control — Francisco Sanchez (Pro Tour Edge of Eternities, 2)": {
+   "plans": [
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1|out:Spelunking*2",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1
+     },
+     "out": {
+      "Spelunking": 2
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1,Vexing Bauble*2|out:Spelunking*4",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Vexing Bauble": 2
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Elvish Reclaimer*1,Soul-Guide Lantern*1,Tireless Tracker*1,Vexing Bauble*1|out:Spelunking*4",
+     "in": {
+      "Soul-Guide Lantern": 1,
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Vexing Bauble": 1
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Spelunking (graveyard hate: they use their graveyard)",
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Vexing Bauble for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:Collector Ouphe*1,Elvish Reclaimer*1,Icetill Explorer*1,Tireless Tracker*1|out:Spelunking*4",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Collector Ouphe": 1,
+      "Icetill Explorer": 1
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Collector Ouphe for Spelunking (better in this matchup)",
+      "+Icetill Explorer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1|out:Spelunking*2",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1
+     },
+     "out": {
+      "Spelunking": 2
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Collector Ouphe*1,Elvish Reclaimer*1,Icetill Explorer*1,Tireless Tracker*1|out:Spelunking*4",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1,
+      "Collector Ouphe": 1,
+      "Icetill Explorer": 1
+     },
+     "out": {
+      "Spelunking": 4
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)",
+      "+Collector Ouphe for Spelunking (better in this matchup)",
+      "+Icetill Explorer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1|out:Spelunking*2",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1
+     },
+     "out": {
+      "Spelunking": 2
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elvish Reclaimer*1,Tireless Tracker*1|out:Spelunking*2",
+     "in": {
+      "Tireless Tracker": 1,
+      "Elvish Reclaimer": 1
+     },
+     "out": {
+      "Spelunking": 2
+     },
+     "reasons": [
+      "+Tireless Tracker for Spelunking (better in this matchup)",
+      "+Elvish Reclaimer for Spelunking (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

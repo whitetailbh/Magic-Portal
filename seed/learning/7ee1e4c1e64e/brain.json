@@ -361,5 +361,385 @@
   "Restless Fortress": 10,
   "Hired Claw": 5
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Ur Cutter — Toni Portolan (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*3,Urabrask's Forge*4|out:Scorching Shot*1,Shock*4,Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 3,
+      "Urabrask's Forge": 4
+     },
+     "out": {
+      "Torch the Tower": 2,
+      "Shock": 4,
+      "Scorching Shot": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Shock (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Scorching Shot (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*3,Urabrask's Forge*4|out:Scorching Shot*1,Shock*4,Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 3,
+      "Urabrask's Forge": 4
+     },
+     "out": {
+      "Torch the Tower": 2,
+      "Shock": 4,
+      "Scorching Shot": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Shock (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Scorching Shot (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 4,
+     "wins": 2
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Scorching Shot*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Scorching Shot": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Scorching Shot for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Scorching Shot*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Scorching Shot": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Scorching Shot for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Scorching Shot*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Scorching Shot": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Scorching Shot for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Scorching Shot*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Scorching Shot": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Scorching Shot for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*3,Questing Druid*1|out:Shock*2,Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 3,
+      "Questing Druid": 1
+     },
+     "out": {
+      "Torch the Tower": 2,
+      "Shock": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Shock (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Questing Druid for Shock (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Questing Druid*1|out:Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Questing Druid": 1
+     },
+     "out": {
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Questing Druid for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*3,Questing Druid*1|out:Shock*2,Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 3,
+      "Questing Druid": 1
+     },
+     "out": {
+      "Torch the Tower": 2,
+      "Shock": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Shock (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Questing Druid for Shock (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Questing Druid*1|out:Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Questing Druid": 1
+     },
+     "out": {
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Questing Druid for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Scorching Shot*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Scorching Shot": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Scorching Shot for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Monastery Swiftspear (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Scorching Shot*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Scorching Shot": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Scorching Shot for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*3,Urabrask's Forge*4|out:Scorching Shot*1,Shock*4,Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 3,
+      "Urabrask's Forge": 4
+     },
+     "out": {
+      "Torch the Tower": 2,
+      "Shock": 4,
+      "Scorching Shot": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Shock (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Scorching Shot (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*3,Urabrask's Forge*4|out:Scorching Shot*1,Shock*4,Torch the Tower*2",
+     "in": {
+      "Pawpatch Formation": 3,
+      "Urabrask's Forge": 4
+     },
+     "out": {
+      "Torch the Tower": 2,
+      "Shock": 4,
+      "Scorching Shot": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Shock (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Shock (better in this matchup)",
+      "+Urabrask's Forge for Scorching Shot (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

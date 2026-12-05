@@ -355,5 +355,353 @@
   "Questing Beast": 8,
   "Murktide Regent": 28
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)": {
+   "plans": [
+    {
+     "id": "in:Fatal Push*2,Force of Despair*1|out:Inquisition of Kozilek*3",
+     "in": {
+      "Fatal Push": 2,
+      "Force of Despair": 1
+     },
+     "out": {
+      "Inquisition of Kozilek": 3
+     },
+     "reasons": [
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)",
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Fatal Push*2,Force of Despair*1|out:Inquisition of Kozilek*3",
+     "in": {
+      "Fatal Push": 2,
+      "Force of Despair": 1
+     },
+     "out": {
+      "Inquisition of Kozilek": 3
+     },
+     "reasons": [
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)",
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Fatal Push*1,Force of Despair*1|out:Inquisition of Kozilek*2",
+     "in": {
+      "Force of Despair": 1,
+      "Fatal Push": 1
+     },
+     "out": {
+      "Inquisition of Kozilek": 2
+     },
+     "reasons": [
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fatal Push*1|out:Force of Despair*1",
+     "in": {
+      "Fatal Push": 1
+     },
+     "out": {
+      "Force of Despair": 1
+     },
+     "reasons": [
+      "+Fatal Push for Force of Despair (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dauthi Voidwalker*2,Soulless Jailer*4,Surgical Extraction*1|out:Fell the Profane*4,Force of Despair*1,Soul Spike*2",
+     "in": {
+      "Dauthi Voidwalker": 2,
+      "Surgical Extraction": 1,
+      "Soulless Jailer": 4
+     },
+     "out": {
+      "Force of Despair": 1,
+      "Fell the Profane": 4,
+      "Soul Spike": 2
+     },
+     "reasons": [
+      "+Dauthi Voidwalker for Force of Despair (better in this matchup)",
+      "+Dauthi Voidwalker for Fell the Profane (better in this matchup)",
+      "+Surgical Extraction for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Soul Spike (better in this matchup)",
+      "+Soulless Jailer for Soul Spike (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Dauthi Voidwalker*2,Soulless Jailer*1,Surgical Extraction*1|out:Fell the Profane*3,Force of Despair*1",
+     "in": {
+      "Dauthi Voidwalker": 2,
+      "Surgical Extraction": 1,
+      "Soulless Jailer": 1
+     },
+     "out": {
+      "Force of Despair": 1,
+      "Fell the Profane": 3
+     },
+     "reasons": [
+      "+Dauthi Voidwalker for Force of Despair (better in this matchup)",
+      "+Dauthi Voidwalker for Fell the Profane (better in this matchup)",
+      "+Surgical Extraction for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Fell the Profane (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dauthi Voidwalker*1|out:Force of Despair*1",
+     "in": {
+      "Dauthi Voidwalker": 1
+     },
+     "out": {
+      "Force of Despair": 1
+     },
+     "reasons": [
+      "+Dauthi Voidwalker for Force of Despair (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)": {
+   "plans": [
+    {
+     "id": "in:Fatal Push*1,Force of Despair*1|out:Inquisition of Kozilek*2",
+     "in": {
+      "Force of Despair": 1,
+      "Fatal Push": 1
+     },
+     "out": {
+      "Inquisition of Kozilek": 2
+     },
+     "reasons": [
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fatal Push*2,Force of Despair*1|out:Inquisition of Kozilek*3",
+     "in": {
+      "Force of Despair": 1,
+      "Fatal Push": 2
+     },
+     "out": {
+      "Inquisition of Kozilek": 3
+     },
+     "reasons": [
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Fatal Push*1,Force of Despair*1|out:Inquisition of Kozilek*2",
+     "in": {
+      "Force of Despair": 1,
+      "Fatal Push": 1
+     },
+     "out": {
+      "Inquisition of Kozilek": 2
+     },
+     "reasons": [
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Fatal Push*2,Force of Despair*1|out:Inquisition of Kozilek*3",
+     "in": {
+      "Force of Despair": 1,
+      "Fatal Push": 2
+     },
+     "out": {
+      "Inquisition of Kozilek": 3
+     },
+     "reasons": [
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Fatal Push*1,Force of Despair*1|out:Inquisition of Kozilek*2",
+     "in": {
+      "Force of Despair": 1,
+      "Fatal Push": 1
+     },
+     "out": {
+      "Inquisition of Kozilek": 2
+     },
+     "reasons": [
+      "+Force of Despair for Inquisition of Kozilek (sweeper: they go wide with creatures)",
+      "+Fatal Push for Inquisition of Kozilek (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Fatal Push*1|out:Force of Despair*1",
+     "in": {
+      "Fatal Push": 1
+     },
+     "out": {
+      "Force of Despair": 1
+     },
+     "reasons": [
+      "+Fatal Push for Force of Despair (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Dauthi Voidwalker*2,Soulless Jailer*4,Surgical Extraction*1|out:Fell the Profane*4,Force of Despair*1,Soul Spike*2",
+     "in": {
+      "Dauthi Voidwalker": 2,
+      "Surgical Extraction": 1,
+      "Soulless Jailer": 4
+     },
+     "out": {
+      "Force of Despair": 1,
+      "Fell the Profane": 4,
+      "Soul Spike": 2
+     },
+     "reasons": [
+      "+Dauthi Voidwalker for Force of Despair (better in this matchup)",
+      "+Dauthi Voidwalker for Fell the Profane (better in this matchup)",
+      "+Surgical Extraction for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Soul Spike (better in this matchup)",
+      "+Soulless Jailer for Soul Spike (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Dauthi Voidwalker*2,Soulless Jailer*1,Surgical Extraction*1|out:Fell the Profane*3,Force of Despair*1",
+     "in": {
+      "Dauthi Voidwalker": 2,
+      "Surgical Extraction": 1,
+      "Soulless Jailer": 1
+     },
+     "out": {
+      "Force of Despair": 1,
+      "Fell the Profane": 3
+     },
+     "reasons": [
+      "+Dauthi Voidwalker for Force of Despair (better in this matchup)",
+      "+Dauthi Voidwalker for Fell the Profane (better in this matchup)",
+      "+Surgical Extraction for Fell the Profane (better in this matchup)",
+      "+Soulless Jailer for Fell the Profane (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dauthi Voidwalker*1|out:Force of Despair*1",
+     "in": {
+      "Dauthi Voidwalker": 1
+     },
+     "out": {
+      "Force of Despair": 1
+     },
+     "reasons": [
+      "+Dauthi Voidwalker for Force of Despair (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

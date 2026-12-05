@@ -430,5 +430,619 @@
   "Faerie Mastermind": 8,
   "Aclazotz, Deepest Betrayal": 16
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Elspeth's Smite*1,Hullbreaker Horror*1,Memory Deluge*1,Sunset Revelry*1|out:Make Disappear*2,March of Otherworldly Light*2,Negate*1,Syncopate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Chrome Host Seedshark": 1,
+      "Memory Deluge": 1,
+      "Hullbreaker Horror": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Chrome Host Seedshark for Negate (answers flyers: they attack in the air)",
+      "+Memory Deluge for Make Disappear (better in this matchup)",
+      "+Hullbreaker Horror for Make Disappear (better in this matchup)",
+      "+Destroy Evil for Syncopate (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Elspeth's Smite*1,Hullbreaker Horror*1,Memory Deluge*1,Sunset Revelry*1|out:Make Disappear*2,March of Otherworldly Light*2,Negate*1,Syncopate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Chrome Host Seedshark": 1,
+      "Memory Deluge": 1,
+      "Hullbreaker Horror": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Chrome Host Seedshark for Negate (answers flyers: they attack in the air)",
+      "+Memory Deluge for Make Disappear (better in this matchup)",
+      "+Hullbreaker Horror for Make Disappear (better in this matchup)",
+      "+Destroy Evil for Syncopate (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*3,Destroy Evil*1,Elspeth's Smite*1,Memory Deluge*1,Sunset Revelry*1|out:Dissipate*1,Make Disappear*2,Negate*1,Syncopate*3",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 3,
+      "Memory Deluge": 1
+     },
+     "out": {
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 3,
+      "Dissipate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)",
+      "+Sunset Revelry for Make Disappear (life gain: they try to burn or race you)",
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Memory Deluge for Dissipate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*3,Destroy Evil*1,Elspeth's Smite*1,Memory Deluge*1,Sunset Revelry*1|out:Make Disappear*2,March of Otherworldly Light*2,Negate*1,Syncopate*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 3,
+      "Memory Deluge": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Destroy Evil for Negate (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Make Disappear (better in this matchup)",
+      "+Chrome Host Seedshark for Make Disappear (better in this matchup)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Memory Deluge for Syncopate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Elspeth's Smite*1,Sunset Revelry*1|out:Make Disappear*2,Negate*1,Syncopate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)",
+      "+Sunset Revelry for Make Disappear (life gain: they try to burn or race you)",
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Elspeth's Smite*1,Sunset Revelry*1|out:Make Disappear*1,March of Otherworldly Light*2,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1,
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Destroy Evil for Negate (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Elspeth's Smite*1,Sunset Revelry*1|out:March of Otherworldly Light*2,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Chrome Host Seedshark for Negate (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Elspeth's Smite*1,Sunset Revelry*1|out:March of Otherworldly Light*2,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Destroy Evil for Negate (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*3,Disdainful Stroke*2,Memory Deluge*1,Negate*1|out:Lay Down Arms*2,March of Otherworldly Light*2,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Negate": 1,
+      "Chrome Host Seedshark": 3,
+      "Memory Deluge": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Sunfall": 3,
+      "Lay Down Arms": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Chrome Host Seedshark for Lay Down Arms (better in this matchup)",
+      "+Memory Deluge for Lay Down Arms (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Disdainful Stroke*2,Negate*1|out:March of Otherworldly Light*2,Sunfall*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Negate": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Sunfall": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*3,Disdainful Stroke*2,Memory Deluge*1,Negate*1|out:Lay Down Arms*2,March of Otherworldly Light*2,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Negate": 1,
+      "Chrome Host Seedshark": 3,
+      "Memory Deluge": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Sunfall": 3,
+      "Lay Down Arms": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Chrome Host Seedshark for Lay Down Arms (better in this matchup)",
+      "+Memory Deluge for Lay Down Arms (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Disdainful Stroke*2,Negate*1|out:March of Otherworldly Light*2,Sunfall*2",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Negate": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Sunfall": 2
+     },
+     "reasons": [
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Negate for Sunfall (counterspell: they rely on key spells)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Elspeth's Smite*1|out:March of Otherworldly Light*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*3,Destroy Evil*1,Elspeth's Smite*1,Memory Deluge*1,Sunset Revelry*1|out:Dissipate*1,Make Disappear*2,Negate*1,Syncopate*3",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 3,
+      "Memory Deluge": 1
+     },
+     "out": {
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 3,
+      "Dissipate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)",
+      "+Sunset Revelry for Make Disappear (life gain: they try to burn or race you)",
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Memory Deluge for Dissipate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Elspeth's Smite*1|out:March of Otherworldly Light*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Elspeth's Smite*1|out:Negate*1",
+     "in": {
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Negate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*1,Elspeth's Smite*1|out:Make Disappear*1,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Negate": 1,
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)",
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Elspeth's Smite*1|out:March of Otherworldly Light*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*3,Destroy Evil*1,Elspeth's Smite*1,Memory Deluge*1,Sunset Revelry*1|out:Make Disappear*2,March of Otherworldly Light*2,Negate*1,Syncopate*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 3,
+      "Memory Deluge": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Destroy Evil for Negate (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Make Disappear (better in this matchup)",
+      "+Chrome Host Seedshark for Make Disappear (better in this matchup)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)",
+      "+Memory Deluge for Syncopate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Elspeth's Smite*1,Sunset Revelry*1|out:Make Disappear*2,Negate*1,Syncopate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Negate": 1,
+      "Make Disappear": 2,
+      "Syncopate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)",
+      "+Sunset Revelry for Make Disappear (life gain: they try to burn or race you)",
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Syncopate (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Elspeth's Smite*1|out:Negate*1",
+     "in": {
+      "Elspeth's Smite": 1
+     },
+     "out": {
+      "Negate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*1,Elspeth's Smite*1|out:Make Disappear*1,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Negate": 1,
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for Negate (creature removal: they play many creatures)",
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Elspeth's Smite*1,Sunset Revelry*1|out:Make Disappear*1,March of Otherworldly Light*2,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1,
+      "Make Disappear": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Destroy Evil for Negate (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Make Disappear (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Elspeth's Smite*1|out:March of Otherworldly Light*2",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Elspeth's Smite*1,Sunset Revelry*1|out:March of Otherworldly Light*2,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Chrome Host Seedshark for Negate (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Elspeth's Smite*1,Sunset Revelry*1|out:March of Otherworldly Light*2,Negate*1",
+     "in": {
+      "Elspeth's Smite": 1,
+      "Sunset Revelry": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2,
+      "Negate": 1
+     },
+     "reasons": [
+      "+Elspeth's Smite for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Sunset Revelry for March of Otherworldly Light (life gain: they try to burn or race you)",
+      "+Destroy Evil for Negate (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

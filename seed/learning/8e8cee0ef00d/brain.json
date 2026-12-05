@@ -350,5 +350,290 @@
   "Multiversal Passage": 2,
   "Explosive Prodigy": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1|out:Bushwhack*1",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1|out:Bushwhack*1",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 6,
+     "wins": 5
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Bushwhack*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Bushwhack (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1,Pawpatch Formation*1|out:Bushwhack*2",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Bushwhack (life gain: they try to burn or race you)"
+     ],
+     "source": "variant",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)": {
+   "plans": [
+    {
+     "id": "in:Sandman, Shifting Scoundrel*1|out:Bushwhack*1",
+     "in": {
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Sandman, Shifting Scoundrel for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Sandman, Shifting Scoundrel*1|out:Bushwhack*1",
+     "in": {
+      "Sandman, Shifting Scoundrel": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Sandman, Shifting Scoundrel for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — David Rood (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1|out:Bushwhack*1",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Sapling Nursery*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sapling Nursery": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sapling Nursery (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Sapling Nursery*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Sapling Nursery": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Sapling Nursery (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1|out:Bushwhack*1",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 3
+    }
+   ]
+  },
+  "vs:Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)": {
+   "plans": [
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1|out:Bushwhack*1",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Ur Aggro — Christian Baker (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1|out:Bushwhack*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Bushwhack": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Bushwhack (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Leatherhead, Swamp Stalker*1,Pawpatch Formation*1|out:Bushwhack*2",
+     "in": {
+      "Leatherhead, Swamp Stalker": 1,
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Bushwhack": 2
+     },
+     "reasons": [
+      "+Leatherhead, Swamp Stalker for Bushwhack (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Bushwhack (life gain: they try to burn or race you)"
+     ],
+     "source": "variant",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

@@ -379,5 +379,377 @@
   "Hooting Mandrills": 4,
   "Thief of Existence": 18
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Solitude*1|out:Force of Negation*1",
+     "in": {
+      "Solitude": 1
+     },
+     "out": {
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Solitude for Force of Negation (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Quantum Riddler*2,Solitude*1|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Solitude": 1,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Solitude for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Solitude*1|out:Force of Negation*1",
+     "in": {
+      "Solitude": 1
+     },
+     "out": {
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Solitude for Force of Negation (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Solitude*1|out:March of Otherworldly Light*1",
+     "in": {
+      "Solitude": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1
+     },
+     "reasons": [
+      "+Solitude for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Solitude*1|out:Faithful Mending*2",
+     "in": {
+      "Solitude": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Solitude for Faithful Mending (creature removal: they play many creatures)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Solitude*1|out:Faithful Mending*2",
+     "in": {
+      "Solitude": 1,
+      "Mystical Dispute": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Solitude for Faithful Mending (creature removal: they play many creatures)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Quantum Riddler*2,Solitude*1|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Solitude": 1,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Solitude for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*1,Teferi, Time Raveler*1|out:Faithful Mending*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Teferi, Time Raveler": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Faithful Mending (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Mystical Dispute*1,Quantum Riddler*2|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 1,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Faithful Mending": 2,
+      "March of Otherworldly Light": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)",
+      "+Quantum Riddler for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Mystical Dispute*1,Quantum Riddler*1,Solitude*1|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 1,
+      "Solitude": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Solitude for Faithful Mending (creature removal: they play many creatures)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Boros Aggro — Timo Bertram (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Solitude*1|out:March of Otherworldly Light*1",
+     "in": {
+      "Solitude": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1
+     },
+     "reasons": [
+      "+Solitude for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Amulet Titan — Mason Buonadonna (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Teferi, Time Raveler*1|out:Faithful Mending*2",
+     "in": {
+      "Mystical Dispute": 1,
+      "Teferi, Time Raveler": 1
+     },
+     "out": {
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Teferi, Time Raveler for Faithful Mending (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Quantum Riddler*2|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 1,
+      "Quantum Riddler": 2
+     },
+     "out": {
+      "Faithful Mending": 2,
+      "March of Otherworldly Light": 1
+     },
+     "reasons": [
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)",
+      "+Quantum Riddler for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*1,Quantum Riddler*1,Solitude*1|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 1,
+      "Solitude": 1,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Solitude for Faithful Mending (creature removal: they play many creatures)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*3,Quantum Riddler*2,Solitude*1|out:Ephemerate*3,Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 3,
+      "Quantum Riddler": 2,
+      "Solitude": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2,
+      "Ephemerate": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Quantum Riddler for Ephemerate (better in this matchup)",
+      "+Quantum Riddler for Ephemerate (better in this matchup)",
+      "+Solitude for Ephemerate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*2,Quantum Riddler*1|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Mystical Dispute*3,Quantum Riddler*2,Solitude*1|out:Ephemerate*3,Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 3,
+      "Quantum Riddler": 2,
+      "Solitude": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2,
+      "Ephemerate": 3
+     },
+     "reasons": [
+      "+Mystical Dispute for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Quantum Riddler for Ephemerate (better in this matchup)",
+      "+Quantum Riddler for Ephemerate (better in this matchup)",
+      "+Solitude for Ephemerate (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Mystical Dispute*2,Quantum Riddler*1|out:Faithful Mending*2,March of Otherworldly Light*1",
+     "in": {
+      "Mystical Dispute": 2,
+      "Quantum Riddler": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 1,
+      "Faithful Mending": 2
+     },
+     "reasons": [
+      "+Mystical Dispute for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Mystical Dispute for Faithful Mending (counterspell: they rely on key spells)",
+      "+Quantum Riddler for Faithful Mending (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

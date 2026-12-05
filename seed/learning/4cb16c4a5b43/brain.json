@@ -392,5 +392,421 @@
   "Insect Token": 1,
   "Suncleanser": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Flame of Anor*1|out:Force of Negation*1",
+     "in": {
+      "Flame of Anor": 1
+     },
+     "out": {
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Endurance*3,Flame of Anor*3,Force of Vigor*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 3,
+      "Force of Vigor": 1,
+      "Endurance": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Flame of Anor*1|out:Force of Negation*1",
+     "in": {
+      "Flame of Anor": 1
+     },
+     "out": {
+      "Force of Negation": 1
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Scam — Jake Beardsley (Pro Tour The Lord of The Rings, 1)": {
+   "plans": [
+    {
+     "id": "in:Endurance*4,Flame of Anor*2,Subtlety*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 2,
+      "Endurance": 4,
+      "Subtlety": 1
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Subtlety for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Endurance*4,Flame of Anor*2,Subtlety*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 2,
+      "Endurance": 4,
+      "Subtlety": 1
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Subtlety for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Endurance*4,Flame of Anor*2,Force of Vigor*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 2,
+      "Force of Vigor": 1,
+      "Endurance": 4
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Endurance*1,Flame of Anor*2,Force of Vigor*1|out:Force of Negation*4",
+     "in": {
+      "Flame of Anor": 2,
+      "Force of Vigor": 1,
+      "Endurance": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Endurance*4,Flame of Anor*1,Fury*1,Subtlety*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 1,
+      "Endurance": 4,
+      "Subtlety": 1,
+      "Fury": 1
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Subtlety for Mystical Dispute (better in this matchup)",
+      "+Fury for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Endurance*3,Flame of Anor*3,Force of Vigor*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 3,
+      "Force of Vigor": 1,
+      "Endurance": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Endurance*2,Flame of Anor*2|out:Force of Negation*4",
+     "in": {
+      "Flame of Anor": 2,
+      "Endurance": 2
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Flame of Anor*3,Force of Vigor*1|out:Force of Negation*4",
+     "in": {
+      "Flame of Anor": 3,
+      "Force of Vigor": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Samuel Pardee (Pro Tour Modern Horizons 3, 2)": {
+   "plans": [
+    {
+     "id": "in:Endurance*4,Flame of Anor*2,Force of Vigor*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 2,
+      "Force of Vigor": 1,
+      "Endurance": 4
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Endurance*1,Flame of Anor*2,Force of Vigor*1|out:Force of Negation*4",
+     "in": {
+      "Flame of Anor": 2,
+      "Force of Vigor": 1,
+      "Endurance": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Endurance*2,Flame of Anor*2|out:Force of Negation*4",
+     "in": {
+      "Flame of Anor": 2,
+      "Endurance": 2
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Endurance*4,Flame of Anor*1,Fury*1,Subtlety*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 1,
+      "Endurance": 4,
+      "Subtlety": 1,
+      "Fury": 1
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Force of Negation (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Subtlety for Mystical Dispute (better in this matchup)",
+      "+Fury for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Amulet Titan — Dominic Harvey (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Endurance*3,Flame of Anor*3,Force of Vigor*1|out:Force of Negation*4,Mystical Dispute*3",
+     "in": {
+      "Flame of Anor": 3,
+      "Force of Vigor": 1,
+      "Endurance": 3
+     },
+     "out": {
+      "Force of Negation": 4,
+      "Mystical Dispute": 3
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)",
+      "+Endurance for Mystical Dispute (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Flame of Anor*3,Force of Vigor*1|out:Force of Negation*4",
+     "in": {
+      "Flame of Anor": 3,
+      "Force of Vigor": 1
+     },
+     "out": {
+      "Force of Negation": 4
+     },
+     "reasons": [
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Force of Vigor for Force of Negation (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)",
+      "+Flame of Anor for Force of Negation (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

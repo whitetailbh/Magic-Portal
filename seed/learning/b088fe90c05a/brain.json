@@ -368,5 +368,545 @@
   "Bloodletter of Aclazotz": 8,
   "Unstoppable Slasher": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Esper Raffine — Kazune Kosaka (Magic World Championship XXIX, 2)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Disdainful Stroke*1,Obstinate Baloth*1|out:Herd Migration*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Disdainful Stroke": 1,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Herd Migration (creature removal: they play many creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Disdainful Stroke*2,Duress*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Obstinate Baloth": 1,
+      "Anoint with Affliction": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Anoint with Affliction for Sunfall (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Disdainful Stroke*1,Obstinate Baloth*1|out:Herd Migration*4",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Disdainful Stroke": 1,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Anoint with Affliction for Herd Migration (creature removal: they play many creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Disdainful Stroke*3,Duress*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 3,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1,
+      "Duress": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)",
+      "+Disdainful Stroke for Sunfall (counterspell: they rely on key spells)",
+      "+Duress for Sunfall (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Disdainful Stroke*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*1",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Disdainful Stroke": 1,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Anoint with Affliction for Herd Migration (creature removal: they play many creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Disdainful Stroke*2,Duress*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Obstinate Baloth": 1,
+      "Anoint with Affliction": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Anoint with Affliction for Sunfall (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Disdainful Stroke*2,Duress*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)",
+      "+Destroy Evil for Sunfall (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1|out:Atraxa, Grand Unifier*1",
+     "in": {
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Knockout Blow*2,Obstinate Baloth*1|out:Sunfall*4",
+     "in": {
+      "Knockout Blow": 2,
+      "Anoint with Affliction": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Sunfall": 4
+     },
+     "reasons": [
+      "+Knockout Blow for Sunfall (life gain: they try to burn or race you)",
+      "+Anoint with Affliction for Sunfall (creature removal: they play many creatures)",
+      "+Knockout Blow for Sunfall (life gain: they try to burn or race you)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1|out:Atraxa, Grand Unifier*1",
+     "in": {
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Knockout Blow*2,Obstinate Baloth*1|out:Sunfall*4",
+     "in": {
+      "Knockout Blow": 2,
+      "Anoint with Affliction": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Sunfall": 4
+     },
+     "reasons": [
+      "+Knockout Blow for Sunfall (life gain: they try to burn or race you)",
+      "+Anoint with Affliction for Sunfall (creature removal: they play many creatures)",
+      "+Knockout Blow for Sunfall (life gain: they try to burn or race you)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*2|out:Atraxa, Grand Unifier*2",
+     "in": {
+      "Anoint with Affliction": 2
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*2|out:Atraxa, Grand Unifier*2",
+     "in": {
+      "Anoint with Affliction": 2
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 2
+     },
+     "reasons": [
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)",
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Temur Control — Sean Goddard (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Disdainful Stroke*3,Duress*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 3,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1,
+      "Duress": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)",
+      "+Disdainful Stroke for Sunfall (counterspell: they rely on key spells)",
+      "+Duress for Sunfall (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Disdainful Stroke*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*1",
+     "in": {
+      "Anoint with Affliction": 1,
+      "Disdainful Stroke": 1,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 1
+     },
+     "reasons": [
+      "+Anoint with Affliction for Herd Migration (creature removal: they play many creatures)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Herd Migration (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:4_5C Control — Willy Edel (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Destroy Evil*1,Disdainful Stroke*2,Duress*1,Obstinate Baloth*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Destroy Evil": 1,
+      "Obstinate Baloth": 1,
+      "Anoint with Affliction": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Destroy Evil for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Anoint with Affliction for Sunfall (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Disdainful Stroke*2,Duress*1|out:Herd Migration*4",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Destroy Evil for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1,Chrome Host Seedshark*1,Destroy Evil*1,Disdainful Stroke*2,Duress*1,Obstinate Baloth*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Destroy Evil": 1,
+      "Obstinate Baloth": 1,
+      "Anoint with Affliction": 1,
+      "Chrome Host Seedshark": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Destroy Evil for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Obstinate Baloth for Sunfall (better in this matchup)",
+      "+Anoint with Affliction for Sunfall (creature removal: they play many creatures)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Disdainful Stroke*2,Duress*1|out:Herd Migration*4",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Herd Migration": 4
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Destroy Evil for Herd Migration (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Bant Beanstalk Control — Greg Orange (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chrome Host Seedshark*1,Destroy Evil*1,Disdainful Stroke*2,Duress*1,Obstinate Baloth*1,Up the Beanstalk*1|out:Herd Migration*4,Sunfall*3",
+     "in": {
+      "Disdainful Stroke": 2,
+      "Duress": 1,
+      "Obstinate Baloth": 1,
+      "Chrome Host Seedshark": 1,
+      "Up the Beanstalk": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "Herd Migration": 4,
+      "Sunfall": 3
+     },
+     "reasons": [
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Disdainful Stroke for Herd Migration (counterspell: they rely on key spells)",
+      "+Duress for Herd Migration (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Herd Migration (better in this matchup)",
+      "+Chrome Host Seedshark for Sunfall (better in this matchup)",
+      "+Up the Beanstalk for Sunfall (better in this matchup)",
+      "+Destroy Evil for Sunfall (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yoshihiko Ikawa (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Anoint with Affliction*1|out:Atraxa, Grand Unifier*1",
+     "in": {
+      "Anoint with Affliction": 1
+     },
+     "out": {
+      "Atraxa, Grand Unifier": 1
+     },
+     "reasons": [
+      "+Anoint with Affliction for Atraxa, Grand Unifier (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

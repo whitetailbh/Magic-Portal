@@ -365,5 +365,359 @@
   "Deep-Cavern Bat": 2,
   "Restless Cottage": 48
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Witchstalker Frenzy*1|out:Hired Claw*1",
+     "in": {
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Hired Claw": 1
+     },
+     "reasons": [
+      "+Witchstalker Frenzy for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Witchstalker Frenzy*1|out:Hired Claw*2",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Hired Claw": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Hired Claw (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Witchstalker Frenzy for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Witchstalker Frenzy*1|out:Hired Claw*1",
+     "in": {
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Hired Claw": 1
+     },
+     "reasons": [
+      "+Witchstalker Frenzy for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Witchstalker Frenzy*1|out:Hired Claw*2",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Hired Claw": 2
+     },
+     "reasons": [
+      "+Pawpatch Formation for Hired Claw (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Witchstalker Frenzy for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*2,Questing Druid*2,Sentinel of the Nameless City*2,Sunspine Lynx*1|out:Burst Lightning*1,Obliterating Bolt*1,Torch the Tower*4,Witchstalker Frenzy*1",
+     "in": {
+      "Pawpatch Formation": 2,
+      "Sentinel of the Nameless City": 2,
+      "Questing Druid": 2,
+      "Sunspine Lynx": 1
+     },
+     "out": {
+      "Torch the Tower": 4,
+      "Witchstalker Frenzy": 1,
+      "Burst Lightning": 1,
+      "Obliterating Bolt": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Witchstalker Frenzy (better in this matchup)",
+      "+Questing Druid for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Obliterating Bolt (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Torch the Tower*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*2,Questing Druid*2,Sentinel of the Nameless City*2,Sunspine Lynx*1|out:Burst Lightning*1,Obliterating Bolt*1,Torch the Tower*4,Witchstalker Frenzy*1",
+     "in": {
+      "Pawpatch Formation": 2,
+      "Sentinel of the Nameless City": 2,
+      "Questing Druid": 2,
+      "Sunspine Lynx": 1
+     },
+     "out": {
+      "Torch the Tower": 4,
+      "Witchstalker Frenzy": 1,
+      "Burst Lightning": 1,
+      "Obliterating Bolt": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Witchstalker Frenzy (better in this matchup)",
+      "+Questing Druid for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Obliterating Bolt (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1|out:Torch the Tower*1",
+     "in": {
+      "Pawpatch Formation": 1
+     },
+     "out": {
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Questing Druid*2,Sentinel of the Nameless City*2,Sunspine Lynx*2|out:Burst Lightning*1,Obliterating Bolt*1,Torch the Tower*4,Witchstalker Frenzy*1",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Sentinel of the Nameless City": 2,
+      "Questing Druid": 2,
+      "Sunspine Lynx": 2
+     },
+     "out": {
+      "Torch the Tower": 4,
+      "Witchstalker Frenzy": 1,
+      "Burst Lightning": 1,
+      "Obliterating Bolt": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Obliterating Bolt (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Pawpatch Formation*1,Questing Druid*1,Sentinel of the Nameless City*2|out:Torch the Tower*4",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Sentinel of the Nameless City": 2,
+      "Questing Druid": 1
+     },
+     "out": {
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Witchstalker Frenzy*1|out:Hired Claw*1",
+     "in": {
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Hired Claw": 1
+     },
+     "reasons": [
+      "+Witchstalker Frenzy for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Golgari Control — Seth Manfield (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1,Questing Druid*2,Sentinel of the Nameless City*2,Sunspine Lynx*2|out:Burst Lightning*1,Obliterating Bolt*1,Torch the Tower*4,Witchstalker Frenzy*1",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Sentinel of the Nameless City": 2,
+      "Questing Druid": 2,
+      "Sunspine Lynx": 2
+     },
+     "out": {
+      "Torch the Tower": 4,
+      "Witchstalker Frenzy": 1,
+      "Burst Lightning": 1,
+      "Obliterating Bolt": 1
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Obliterating Bolt (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Pawpatch Formation*1,Questing Druid*1,Sentinel of the Nameless City*2|out:Torch the Tower*4",
+     "in": {
+      "Pawpatch Formation": 1,
+      "Sentinel of the Nameless City": 2,
+      "Questing Druid": 1
+     },
+     "out": {
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Pawpatch Formation for Torch the Tower (life gain: they try to burn or race you)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Sentinel of the Nameless City for Torch the Tower (better in this matchup)",
+      "+Questing Druid for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Witchstalker Frenzy*1|out:Hired Claw*1",
+     "in": {
+      "Witchstalker Frenzy": 1
+     },
+     "out": {
+      "Hired Claw": 1
+     },
+     "reasons": [
+      "+Witchstalker Frenzy for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  }
+ }
 }

@@ -362,5 +362,357 @@
   "Faerie Mastermind": 8,
   "Phyrexian Mite Token": 1
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*1|out:Hollow Marauder*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Hollow Marauder": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*1|out:Hollow Marauder*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Hollow Marauder": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Haywire Mite*2|out:Hollow Marauder*2",
+     "in": {
+      "Haywire Mite": 2
+     },
+     "out": {
+      "Hollow Marauder": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)",
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Haywire Mite*1|out:Harvester of Misery*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Harvester of Misery": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Harvester of Misery (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Obstinate Baloth*2,Starving Revenant*1|out:Overwhelming Remorse*4",
+     "in": {
+      "Duress": 1,
+      "Obstinate Baloth": 2,
+      "Starving Revenant": 1
+     },
+     "out": {
+      "Overwhelming Remorse": 4
+     },
+     "reasons": [
+      "+Duress for Overwhelming Remorse (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Starving Revenant for Overwhelming Remorse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Obstinate Baloth*2,Starving Revenant*1|out:Overwhelming Remorse*4",
+     "in": {
+      "Duress": 1,
+      "Obstinate Baloth": 2,
+      "Starving Revenant": 1
+     },
+     "out": {
+      "Overwhelming Remorse": 4
+     },
+     "reasons": [
+      "+Duress for Overwhelming Remorse (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Starving Revenant for Overwhelming Remorse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Duress*1,Obstinate Baloth*1|out:Overwhelming Remorse*2",
+     "in": {
+      "Duress": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Overwhelming Remorse": 2
+     },
+     "reasons": [
+      "+Duress for Overwhelming Remorse (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Marcio Carvalho (World Championship 30, 2)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*1|out:Hollow Marauder*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Hollow Marauder": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*1|out:Hollow Marauder*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Hollow Marauder": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Harvester of Misery*1,Obstinate Baloth*2,Starving Revenant*1|out:Overwhelming Remorse*4",
+     "in": {
+      "Harvester of Misery": 1,
+      "Obstinate Baloth": 2,
+      "Starving Revenant": 1
+     },
+     "out": {
+      "Overwhelming Remorse": 4
+     },
+     "reasons": [
+      "+Harvester of Misery for Overwhelming Remorse (better in this matchup)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Starving Revenant for Overwhelming Remorse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Esper Raffine — Arne Huschenbeth (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Harvester of Misery*1,Obstinate Baloth*2,Starving Revenant*1|out:Overwhelming Remorse*4",
+     "in": {
+      "Harvester of Misery": 1,
+      "Obstinate Baloth": 2,
+      "Starving Revenant": 1
+     },
+     "out": {
+      "Overwhelming Remorse": 4
+     },
+     "reasons": [
+      "+Harvester of Misery for Overwhelming Remorse (better in this matchup)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)",
+      "+Starving Revenant for Overwhelming Remorse (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2|out:Hollow Marauder*2",
+     "in": {
+      "Haywire Mite": 2
+     },
+     "out": {
+      "Hollow Marauder": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)",
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*1|out:Harvester of Misery*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Harvester of Misery": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Harvester of Misery (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Haywire Mite*1|out:Hollow Marauder*1",
+     "in": {
+      "Haywire Mite": 1
+     },
+     "out": {
+      "Hollow Marauder": 1
+     },
+     "reasons": [
+      "+Haywire Mite for Hollow Marauder (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Obstinate Baloth*1|out:Overwhelming Remorse*2",
+     "in": {
+      "Duress": 1,
+      "Obstinate Baloth": 1
+     },
+     "out": {
+      "Overwhelming Remorse": 2
+     },
+     "reasons": [
+      "+Duress for Overwhelming Remorse (hand disruption: they're a slower deck with key cards)",
+      "+Obstinate Baloth for Overwhelming Remorse (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

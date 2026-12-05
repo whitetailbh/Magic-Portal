@@ -410,5 +410,559 @@
   "Officer Token": 14,
   "Nova Hellkite": 24
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Izzet Mission — Stefan Schütz (Magic World Championship 32, 1)": {
+   "plans": [
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Riverchurn Monument*1,Torpor Orb*2|out:Day of Judgment*2,Jeskai Revelation*3,Rest in Peace*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 2,
+      "Riverchurn Monument": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Jeskai Revelation": 3
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Torpor Orb for Jeskai Revelation (better in this matchup)",
+      "+Torpor Orb for Jeskai Revelation (better in this matchup)",
+      "+Riverchurn Monument for Jeskai Revelation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Tishana's Tidebinder*1,Voice of Victory*2|out:Abrade*1,Day of Judgment*2,Rest in Peace*2,Ultima*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Voice of Victory": 2,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Ultima": 2,
+      "Abrade": 1
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Tishana's Tidebinder for Abrade (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Tishana's Tidebinder*1,Voice of Victory*2|out:Day of Judgment*2,Jeskai Revelation*3,Rest in Peace*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Voice of Victory": 2,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Jeskai Revelation": 3
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for Jeskai Revelation (better in this matchup)",
+      "+Voice of Victory for Jeskai Revelation (better in this matchup)",
+      "+Tishana's Tidebinder for Jeskai Revelation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Riverchurn Monument*1,Torpor Orb*2|out:Day of Judgment*2,Jeskai Revelation*3,Rest in Peace*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 2,
+      "Riverchurn Monument": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Jeskai Revelation": 3
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Torpor Orb for Jeskai Revelation (better in this matchup)",
+      "+Torpor Orb for Jeskai Revelation (better in this matchup)",
+      "+Riverchurn Monument for Jeskai Revelation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*2,Exorcise*1|out:Day of Judgment*1,Rest in Peace*2",
+     "in": {
+      "Exorcise": 1,
+      "Annul": 2
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Exorcise for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Exorcise*1|out:Rest in Peace*2",
+     "in": {
+      "Exorcise": 1,
+      "Annul": 1
+     },
+     "out": {
+      "Rest in Peace": 2
+     },
+     "reasons": [
+      "+Exorcise for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Tishana's Tidebinder*1,Voice of Victory*2|out:Abrade*1,Day of Judgment*2,Rest in Peace*2,Ultima*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Voice of Victory": 2,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Ultima": 2,
+      "Abrade": 1
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Tishana's Tidebinder for Abrade (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Tishana's Tidebinder*1,Voice of Victory*2|out:Day of Judgment*2,Jeskai Revelation*3,Rest in Peace*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Voice of Victory": 2,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Jeskai Revelation": 3
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for Jeskai Revelation (better in this matchup)",
+      "+Voice of Victory for Jeskai Revelation (better in this matchup)",
+      "+Tishana's Tidebinder for Jeskai Revelation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Tishana's Tidebinder*1,Voice of Victory*2|out:Day of Judgment*2,Jeskai Revelation*1,Rest in Peace*2,Ultima*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Voice of Victory": 2,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Ultima": 2,
+      "Jeskai Revelation": 1
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Tishana's Tidebinder for Jeskai Revelation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Control — Toni Portolan (Pro Tour Lorwyn Eclipsed, 2)": {
+   "plans": [
+    {
+     "id": "in:Annul*2,Beza, the Bounding Spring*2,Tishana's Tidebinder*1,Voice of Victory*2|out:Day of Judgment*2,Jeskai Revelation*1,Rest in Peace*2,Ultima*2",
+     "in": {
+      "Annul": 2,
+      "Beza, the Bounding Spring": 2,
+      "Voice of Victory": 2,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 2,
+      "Ultima": 2,
+      "Jeskai Revelation": 1
+     },
+     "reasons": [
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Annul for Rest in Peace (counterspell: they rely on key spells)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Beza, the Bounding Spring for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Voice of Victory for Ultima (better in this matchup)",
+      "+Tishana's Tidebinder for Jeskai Revelation (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Nathan Steuer (Pro Tour Secrets of Strixhaven, 1)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Beza, the Bounding Spring*2,Day of Judgment*1,Exorcise*1,Pyroclasm*1,Torpor Orb*1|out:No More Lies*3,Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Exorcise": 1,
+      "Annul": 1,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Exorcise for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for No More Lies (better in this matchup)",
+      "+Beza, the Bounding Spring for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*2,Day of Judgment*1,Pyroclasm*1,Riverchurn Monument*1,Torpor Orb*2|out:No More Lies*3,Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 2,
+      "Riverchurn Monument": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)",
+      "+Riverchurn Monument for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*2,Day of Judgment*1,Exorcise*1,Pyroclasm*1,Torpor Orb*2|out:No More Lies*3,Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Exorcise": 1,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Exorcise for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Beza, the Bounding Spring for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Beza, the Bounding Spring*2,Day of Judgment*1,Exorcise*1,Pyroclasm*1,Torpor Orb*1|out:No More Lies*3,Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Exorcise": 1,
+      "Annul": 1,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Exorcise for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for No More Lies (better in this matchup)",
+      "+Beza, the Bounding Spring for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*2,Day of Judgment*1,Pyroclasm*1,Riverchurn Monument*1,Torpor Orb*2|out:No More Lies*3,Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 2,
+      "Riverchurn Monument": 1
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)",
+      "+Riverchurn Monument for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*2,Day of Judgment*1,Pyroclasm*1|out:Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Beza, the Bounding Spring": 2
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Beza, the Bounding Spring*2,Day of Judgment*1,Exorcise*1,Pyroclasm*1,Torpor Orb*2|out:No More Lies*3,Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Exorcise": 1,
+      "Beza, the Bounding Spring": 2,
+      "Torpor Orb": 2
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "No More Lies": 3
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Exorcise for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Beza, the Bounding Spring for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)",
+      "+Torpor Orb for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Green Landfall — Stefan Schütz (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Beza, the Bounding Spring*2,Day of Judgment*1,Pyroclasm*1|out:Rest in Peace*2,Spell Snare*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Day of Judgment": 1,
+      "Beza, the Bounding Spring": 2
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Day of Judgment for Rest in Peace (sweeper: they go wide with creatures)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)",
+      "+Beza, the Bounding Spring for Spell Snare (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Matt Nass (Pro Tour Aetherdrift, 1)": {
+   "plans": [
+    {
+     "id": "in:Annul*2,Exorcise*1|out:Day of Judgment*1,Rest in Peace*2",
+     "in": {
+      "Exorcise": 1,
+      "Annul": 2
+     },
+     "out": {
+      "Rest in Peace": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Exorcise for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Day of Judgment (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Exorcise*1|out:Rest in Peace*2",
+     "in": {
+      "Exorcise": 1,
+      "Annul": 1
+     },
+     "out": {
+      "Rest in Peace": 2
+     },
+     "reasons": [
+      "+Exorcise for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Annul for Rest in Peace (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

@@ -397,5 +397,338 @@
   "Insect Token": 24,
   "Zur, Eternal Schemer": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Chandra, Spark Hunter*2,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 2
+     },
+     "out": {
+      "Recommission": 2,
+      "Spell Pierce": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*1,Pyroclasm*1|out:Recommission*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Chandra, Spark Hunter*2,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 2
+     },
+     "out": {
+      "Recommission": 2,
+      "Spell Pierce": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 3,
+     "wins": 3
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*1,Pyroclasm*1|out:Recommission*2",
+     "in": {
+      "Pyroclasm": 1,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*1,Ghost Vacuum*1,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Spell Pierce (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chandra, Spark Hunter*1,Ghost Vacuum*1,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Spell Pierce (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Chandra, Spark Hunter*1,Ghost Vacuum*1,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Ghost Vacuum": 1,
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Spell Pierce": 2,
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Spell Pierce (graveyard hate: they use their graveyard)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*1,Negate*1|out:Recommission*2",
+     "in": {
+      "Negate": 1,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Negate for Recommission (counterspell: they rely on key spells)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*1|out:Recommission*1",
+     "in": {
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Recommission": 1
+     },
+     "reasons": [
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Kai Budde (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chandra, Spark Hunter*1,Negate*1|out:Recommission*2",
+     "in": {
+      "Negate": 1,
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Negate for Recommission (counterspell: they rely on key spells)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*2,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 2
+     },
+     "out": {
+      "Recommission": 2,
+      "Spell Pierce": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Chandra, Spark Hunter*1|out:Recommission*1",
+     "in": {
+      "Chandra, Spark Hunter": 1
+     },
+     "out": {
+      "Recommission": 1
+     },
+     "reasons": [
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Negate*2|out:Recommission*2",
+     "in": {
+      "Negate": 2
+     },
+     "out": {
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Negate for Recommission (counterspell: they rely on key spells)",
+      "+Negate for Recommission (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Negate*2|out:Recommission*2",
+     "in": {
+      "Negate": 2
+     },
+     "out": {
+      "Recommission": 2
+     },
+     "reasons": [
+      "+Negate for Recommission (counterspell: they rely on key spells)",
+      "+Negate for Recommission (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Chandra, Spark Hunter*2,Pyroclasm*2|out:Recommission*2,Spell Pierce*2",
+     "in": {
+      "Pyroclasm": 2,
+      "Chandra, Spark Hunter": 2
+     },
+     "out": {
+      "Recommission": 2,
+      "Spell Pierce": 2
+     },
+     "reasons": [
+      "+Pyroclasm for Recommission (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Recommission (creature removal: they play many creatures)",
+      "+Pyroclasm for Spell Pierce (sweeper: they go wide with creatures)",
+      "+Chandra, Spark Hunter for Spell Pierce (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

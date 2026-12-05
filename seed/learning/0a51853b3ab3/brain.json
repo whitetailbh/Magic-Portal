@@ -360,5 +360,379 @@
   "Voyaging Satyr": 5,
   "Arclight Phoenix": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Kolaghan's Command*2,Ritual of Soot*2|out:Thoughtseize*4",
+     "in": {
+      "Ritual of Soot": 2,
+      "Kolaghan's Command": 2
+     },
+     "out": {
+      "Thoughtseize": 4
+     },
+     "reasons": [
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)",
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)",
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)",
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Ritual of Soot*1|out:Thoughtseize*2",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Ritual of Soot": 1
+     },
+     "out": {
+      "Thoughtseize": 2
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)",
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Kolaghan's Command*2,Ritual of Soot*2|out:Thoughtseize*4",
+     "in": {
+      "Ritual of Soot": 2,
+      "Kolaghan's Command": 2
+     },
+     "out": {
+      "Thoughtseize": 4
+     },
+     "reasons": [
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)",
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)",
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)",
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Ritual of Soot*1|out:Thoughtseize*2",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Ritual of Soot": 1
+     },
+     "out": {
+      "Thoughtseize": 2
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)",
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Ritual of Soot*2|out:Thoughtseize*3",
+     "in": {
+      "Ritual of Soot": 2,
+      "Kolaghan's Command": 1
+     },
+     "out": {
+      "Thoughtseize": 3
+     },
+     "reasons": [
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)",
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)",
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Kolaghan's Command*2,Rending Volley*1|out:Thoughtseize*3",
+     "in": {
+      "Kolaghan's Command": 2,
+      "Rending Volley": 1
+     },
+     "out": {
+      "Thoughtseize": 3
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rending Volley for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Rending Volley*1|out:Thoughtseize*2",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Rending Volley": 1
+     },
+     "out": {
+      "Thoughtseize": 2
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rending Volley for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Kolaghan's Command*2,Rending Volley*1|out:Thoughtseize*3",
+     "in": {
+      "Kolaghan's Command": 2,
+      "Rending Volley": 1
+     },
+     "out": {
+      "Thoughtseize": 3
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rending Volley for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Rending Volley*1|out:Thoughtseize*2",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Rending Volley": 1
+     },
+     "out": {
+      "Thoughtseize": 2
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rending Volley for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Kolaghan's Command*1|out:Thoughtseize*1",
+     "in": {
+      "Kolaghan's Command": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Kolaghan's Command*1|out:Thoughtseize*1",
+     "in": {
+      "Kolaghan's Command": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Ritual of Soot*2|out:Thoughtseize*3",
+     "in": {
+      "Ritual of Soot": 2,
+      "Kolaghan's Command": 1
+     },
+     "out": {
+      "Thoughtseize": 3
+     },
+     "reasons": [
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)",
+      "+Kolaghan's Command for Thoughtseize (creature removal: they play many creatures)",
+      "+Ritual of Soot for Thoughtseize (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Extinction Event*2,Kolaghan's Command*1,Liliana of the Veil*1,Pithing Needle*1,Reckoner Bankbuster*1|out:Dreadbore*2,Fatal Push*4",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Pithing Needle": 1,
+      "Liliana of the Veil": 1,
+      "Reckoner Bankbuster": 1,
+      "Extinction Event": 2
+     },
+     "out": {
+      "Fatal Push": 4,
+      "Dreadbore": 2
+     },
+     "reasons": [
+      "+Kolaghan's Command for Fatal Push (hand disruption: they're a slower deck with key cards)",
+      "+Pithing Needle for Fatal Push (better in this matchup)",
+      "+Liliana of the Veil for Fatal Push (better in this matchup)",
+      "+Reckoner Bankbuster for Fatal Push (better in this matchup)",
+      "+Extinction Event for Dreadbore (better in this matchup)",
+      "+Extinction Event for Dreadbore (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Extinction Event*2,Kolaghan's Command*1,Liliana of the Veil*1,Pithing Needle*1,Reckoner Bankbuster*1|out:Dreadbore*2,Fatal Push*4",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Pithing Needle": 1,
+      "Liliana of the Veil": 1,
+      "Reckoner Bankbuster": 1,
+      "Extinction Event": 2
+     },
+     "out": {
+      "Fatal Push": 4,
+      "Dreadbore": 2
+     },
+     "reasons": [
+      "+Kolaghan's Command for Fatal Push (hand disruption: they're a slower deck with key cards)",
+      "+Pithing Needle for Fatal Push (better in this matchup)",
+      "+Liliana of the Veil for Fatal Push (better in this matchup)",
+      "+Reckoner Bankbuster for Fatal Push (better in this matchup)",
+      "+Extinction Event for Dreadbore (better in this matchup)",
+      "+Extinction Event for Dreadbore (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Kolaghan's Command*1,Liliana of the Veil*1,Pithing Needle*1|out:Fatal Push*3",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Pithing Needle": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Fatal Push": 3
+     },
+     "reasons": [
+      "+Kolaghan's Command for Fatal Push (hand disruption: they're a slower deck with key cards)",
+      "+Pithing Needle for Fatal Push (better in this matchup)",
+      "+Liliana of the Veil for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Kolaghan's Command*1,Liliana of the Veil*1,Pithing Needle*1|out:Fatal Push*3",
+     "in": {
+      "Kolaghan's Command": 1,
+      "Pithing Needle": 1,
+      "Liliana of the Veil": 1
+     },
+     "out": {
+      "Fatal Push": 3
+     },
+     "reasons": [
+      "+Kolaghan's Command for Fatal Push (hand disruption: they're a slower deck with key cards)",
+      "+Pithing Needle for Fatal Push (better in this matchup)",
+      "+Liliana of the Veil for Fatal Push (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Kolaghan's Command*2,Rending Volley*1|out:Thoughtseize*3",
+     "in": {
+      "Kolaghan's Command": 2,
+      "Rending Volley": 1
+     },
+     "out": {
+      "Thoughtseize": 3
+     },
+     "reasons": [
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Kolaghan's Command for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Rending Volley for Thoughtseize (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

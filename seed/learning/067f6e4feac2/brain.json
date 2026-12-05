@@ -371,5 +371,447 @@
   "Overlord of the Balemurk": 10,
   "Superior Spider-Man": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Guerrilla Gorilla*1|out:Smaug the Magnificent*1,The Ooze*1",
+     "in": {
+      "Bitter Triumph": 1,
+      "Guerrilla Gorilla": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for The Ooze (creature removal: they play many creatures)",
+      "+Guerrilla Gorilla for Smaug the Magnificent (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Guerrilla Gorilla*1|out:Smaug the Magnificent*1,The Ooze*1",
+     "in": {
+      "Bitter Triumph": 1,
+      "Guerrilla Gorilla": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for The Ooze (creature removal: they play many creatures)",
+      "+Guerrilla Gorilla for Smaug the Magnificent (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Test of Courage*1|out:The Ooze*1",
+     "in": {
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Ooze": 1
+     },
+     "reasons": [
+      "+Test of Courage for The Ooze (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Test of Courage*1|out:The Sackville-Bagginses*1",
+     "in": {
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Sackville-Bagginses": 1
+     },
+     "reasons": [
+      "+Test of Courage for The Sackville-Bagginses (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Reanimator — Ken Yukuhiro (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Fire Magic*1|out:Smaug the Magnificent*1,The Sackville-Bagginses*1",
+     "in": {
+      "Bitter Triumph": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "The Sackville-Bagginses": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for The Sackville-Bagginses (creature removal: they play many creatures)",
+      "+Fire Magic for Smaug the Magnificent (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Test of Courage*1,The Ooze*1|out:Smaug the Magnificent*1,The Sackville-Bagginses*1",
+     "in": {
+      "The Ooze": 1,
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Sackville-Bagginses": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+The Ooze for The Sackville-Bagginses (graveyard hate: they use their graveyard)",
+      "+Test of Courage for Smaug the Magnificent (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Fire Magic*1|out:Smaug the Magnificent*1,The Sackville-Bagginses*1",
+     "in": {
+      "Bitter Triumph": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "The Sackville-Bagginses": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for The Sackville-Bagginses (creature removal: they play many creatures)",
+      "+Fire Magic for Smaug the Magnificent (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Guerrilla Gorilla*1,Test of Courage*1|out:The Ooze*1,Torch the Tower*1",
+     "in": {
+      "Guerrilla Gorilla": 1,
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Guerrilla Gorilla for The Ooze (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Test of Courage for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Guerrilla Gorilla*1|out:The Ooze*1",
+     "in": {
+      "Guerrilla Gorilla": 1
+     },
+     "out": {
+      "The Ooze": 1
+     },
+     "reasons": [
+      "+Guerrilla Gorilla for The Ooze (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Test of Courage*1,The Ooze*1|out:Smaug the Magnificent*1,The Sackville-Bagginses*1",
+     "in": {
+      "The Ooze": 1,
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Sackville-Bagginses": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+The Ooze for The Sackville-Bagginses (graveyard hate: they use their graveyard)",
+      "+Test of Courage for Smaug the Magnificent (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Bitter Triumph*1,Fire Magic*1|out:Smaug the Magnificent*1,The Ooze*1",
+     "in": {
+      "Bitter Triumph": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for The Ooze (creature removal: they play many creatures)",
+      "+Fire Magic for Smaug the Magnificent (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Guerrilla Gorilla*1,Test of Courage*1|out:The Ooze*1,Torch the Tower*1",
+     "in": {
+      "Guerrilla Gorilla": 1,
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Torch the Tower": 1
+     },
+     "reasons": [
+      "+Guerrilla Gorilla for The Ooze (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Test of Courage for Torch the Tower (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Guerrilla Gorilla*1|out:The Ooze*1",
+     "in": {
+      "Guerrilla Gorilla": 1
+     },
+     "out": {
+      "The Ooze": 1
+     },
+     "reasons": [
+      "+Guerrilla Gorilla for The Ooze (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Test of Courage*1|out:The Ooze*1",
+     "in": {
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Ooze": 1
+     },
+     "reasons": [
+      "+Test of Courage for The Ooze (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Engineered Explosives*2,Test of Courage*1,Wolverine, Fierce Fighter*1|out:The Ooze*1,Torch the Tower*4",
+     "in": {
+      "Test of Courage": 1,
+      "Duress": 1,
+      "Wolverine, Fierce Fighter": 1,
+      "Engineered Explosives": 2
+     },
+     "out": {
+      "The Ooze": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Test of Courage for The Ooze (life gain: they try to burn or race you)",
+      "+Duress for Torch the Tower (hand disruption: they're a slower deck with key cards)",
+      "+Wolverine, Fierce Fighter for Torch the Tower (better in this matchup)",
+      "+Engineered Explosives for Torch the Tower (better in this matchup)",
+      "+Engineered Explosives for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Duress*1,Test of Courage*1,Wolverine, Fierce Fighter*1|out:The Ooze*1,Torch the Tower*2",
+     "in": {
+      "Test of Courage": 1,
+      "Duress": 1,
+      "Wolverine, Fierce Fighter": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Test of Courage for The Ooze (life gain: they try to burn or race you)",
+      "+Duress for Torch the Tower (hand disruption: they're a slower deck with key cards)",
+      "+Wolverine, Fierce Fighter for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Duress*1,Engineered Explosives*2,Test of Courage*1,Wolverine, Fierce Fighter*1|out:The Ooze*1,Torch the Tower*4",
+     "in": {
+      "Test of Courage": 1,
+      "Duress": 1,
+      "Wolverine, Fierce Fighter": 1,
+      "Engineered Explosives": 2
+     },
+     "out": {
+      "The Ooze": 1,
+      "Torch the Tower": 4
+     },
+     "reasons": [
+      "+Test of Courage for The Ooze (life gain: they try to burn or race you)",
+      "+Duress for Torch the Tower (hand disruption: they're a slower deck with key cards)",
+      "+Wolverine, Fierce Fighter for Torch the Tower (better in this matchup)",
+      "+Engineered Explosives for Torch the Tower (better in this matchup)",
+      "+Engineered Explosives for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Duress*1,Test of Courage*1,Wolverine, Fierce Fighter*1|out:The Ooze*1,Torch the Tower*2",
+     "in": {
+      "Test of Courage": 1,
+      "Duress": 1,
+      "Wolverine, Fierce Fighter": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Torch the Tower": 2
+     },
+     "reasons": [
+      "+Test of Courage for The Ooze (life gain: they try to burn or race you)",
+      "+Duress for Torch the Tower (hand disruption: they're a slower deck with key cards)",
+      "+Wolverine, Fierce Fighter for Torch the Tower (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Test of Courage*1|out:The Sackville-Bagginses*1",
+     "in": {
+      "Test of Courage": 1
+     },
+     "out": {
+      "The Sackville-Bagginses": 1
+     },
+     "reasons": [
+      "+Test of Courage for The Sackville-Bagginses (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Roaming Elementals — Eduardo Sajgalik (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Bitter Triumph*1,Fire Magic*1|out:Smaug the Magnificent*1,The Ooze*1",
+     "in": {
+      "Bitter Triumph": 1,
+      "Fire Magic": 1
+     },
+     "out": {
+      "The Ooze": 1,
+      "Smaug the Magnificent": 1
+     },
+     "reasons": [
+      "+Bitter Triumph for The Ooze (creature removal: they play many creatures)",
+      "+Fire Magic for Smaug the Magnificent (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

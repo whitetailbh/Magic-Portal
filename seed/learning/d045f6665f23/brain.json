@@ -358,5 +358,367 @@
   "Overlord of the Balemurk": 10,
   "Ardyn, the Usurper": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Red Deck Wins — Andy Garcia-romo (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Suplex*1|out:Twinmaw Stormbrood*1",
+     "in": {
+      "Suplex": 1
+     },
+     "out": {
+      "Twinmaw Stormbrood": 1
+     },
+     "reasons": [
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Suplex*2|out:Twinmaw Stormbrood*2",
+     "in": {
+      "Suplex": 2
+     },
+     "out": {
+      "Twinmaw Stormbrood": 2
+     },
+     "reasons": [
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)",
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Suplex*1|out:Twinmaw Stormbrood*1",
+     "in": {
+      "Suplex": 1
+     },
+     "out": {
+      "Twinmaw Stormbrood": 1
+     },
+     "reasons": [
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Suplex*2|out:Twinmaw Stormbrood*2",
+     "in": {
+      "Suplex": 2
+     },
+     "out": {
+      "Twinmaw Stormbrood": 2
+     },
+     "reasons": [
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)",
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Samuel Pardee (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Case of the Crimson Pulse*2,Soul-Guide Lantern*1,Suplex*2|out:Burst Lightning*4,Lightning Strike*1",
+     "in": {
+      "Suplex": 2,
+      "Soul-Guide Lantern": 1,
+      "Case of the Crimson Pulse": 2
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 4
+     },
+     "reasons": [
+      "+Suplex for Lightning Strike (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Suplex for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Case of the Crimson Pulse*2,Soul-Guide Lantern*1,Suplex*2|out:Burst Lightning*4,Lightning Strike*1",
+     "in": {
+      "Suplex": 2,
+      "Soul-Guide Lantern": 1,
+      "Case of the Crimson Pulse": 2
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 4
+     },
+     "reasons": [
+      "+Suplex for Lightning Strike (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Suplex for Burst Lightning (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Soul-Guide Lantern for Burst Lightning (graveyard hate: they use their graveyard)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Suplex*1|out:Hired Claw*1",
+     "in": {
+      "Suplex": 1
+     },
+     "out": {
+      "Hired Claw": 1
+     },
+     "reasons": [
+      "+Suplex for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Case of the Crimson Pulse*2,Magebane Lizard*1,Sunspine Lynx*1,Suplex*1|out:Burst Lightning*4,Lightning Strike*1",
+     "in": {
+      "Suplex": 1,
+      "Case of the Crimson Pulse": 2,
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 1
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 4
+     },
+     "reasons": [
+      "+Suplex for Lightning Strike (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Magebane Lizard for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Case of the Crimson Pulse*2,Suplex*1|out:Burst Lightning*2,Lightning Strike*1",
+     "in": {
+      "Suplex": 1,
+      "Case of the Crimson Pulse": 2
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Suplex for Lightning Strike (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Suplex*1|out:Twinmaw Stormbrood*1",
+     "in": {
+      "Suplex": 1
+     },
+     "out": {
+      "Twinmaw Stormbrood": 1
+     },
+     "reasons": [
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Luis Salvatto (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Suplex*1|out:Hired Claw*1",
+     "in": {
+      "Suplex": 1
+     },
+     "out": {
+      "Hired Claw": 1
+     },
+     "reasons": [
+      "+Suplex for Hired Claw (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Case of the Crimson Pulse*2,Magebane Lizard*1,Sunspine Lynx*1,Suplex*1|out:Burst Lightning*4,Lightning Strike*1",
+     "in": {
+      "Suplex": 1,
+      "Case of the Crimson Pulse": 2,
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 1
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 4
+     },
+     "reasons": [
+      "+Suplex for Lightning Strike (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Magebane Lizard for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Percy Fang (Pro Tour Final Fantasy, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Case of the Crimson Pulse*1,Magebane Lizard*1,Sunspine Lynx*3|out:Burst Lightning*4,Lightning Strike*1",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 3,
+      "Case of the Crimson Pulse": 1
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 4
+     },
+     "reasons": [
+      "+Magebane Lizard for Lightning Strike (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Case of the Crimson Pulse*1,Magebane Lizard*1,Sunspine Lynx*3|out:Burst Lightning*4,Lightning Strike*1",
+     "in": {
+      "Magebane Lizard": 1,
+      "Sunspine Lynx": 3,
+      "Case of the Crimson Pulse": 1
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 4
+     },
+     "reasons": [
+      "+Magebane Lizard for Lightning Strike (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Sunspine Lynx for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Rui Zhang (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Case of the Crimson Pulse*2,Suplex*1|out:Burst Lightning*2,Lightning Strike*1",
+     "in": {
+      "Suplex": 1,
+      "Case of the Crimson Pulse": 2
+     },
+     "out": {
+      "Lightning Strike": 1,
+      "Burst Lightning": 2
+     },
+     "reasons": [
+      "+Suplex for Lightning Strike (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)",
+      "+Case of the Crimson Pulse for Burst Lightning (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Kai Budde (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Suplex*1|out:Twinmaw Stormbrood*1",
+     "in": {
+      "Suplex": 1
+     },
+     "out": {
+      "Twinmaw Stormbrood": 1
+     },
+     "reasons": [
+      "+Suplex for Twinmaw Stormbrood (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

@@ -385,5 +385,203 @@
   "Gladecover Scout": 20,
   "Dragonlord Dromoka": 42
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Arclight Phoenix — Jean-emmanuel Depraz (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Ritual of Soot*1,Sphinx of the Final Word*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Ritual of Soot": 1,
+      "Sphinx of the Final Word": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Ritual of Soot for Emergent Ultimatum (sweeper: they go wide with creatures)",
+      "+Sphinx of the Final Word for Emergent Ultimatum (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Natural State*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Natural State": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Natural State for Emergent Ultimatum (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Ritual of Soot*1,Sphinx of the Final Word*1|out:Emergent Ultimatum*2",
+     "in": {
+      "Ritual of Soot": 1,
+      "Sphinx of the Final Word": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 2
+     },
+     "reasons": [
+      "+Ritual of Soot for Emergent Ultimatum (sweeper: they go wide with creatures)",
+      "+Sphinx of the Final Word for Emergent Ultimatum (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Ritual of Soot*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Ritual of Soot": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Ritual of Soot for Emergent Ultimatum (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Ritual of Soot*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Ritual of Soot": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Ritual of Soot for Emergent Ultimatum (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Alex Friedrichsen (Pro Tour Murders at Karlov Manor, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 0
+    },
+    {
+     "id": "in:Natural State*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Natural State": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Natural State for Emergent Ultimatum (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Natural State*1|out:Emergent Ultimatum*1",
+     "in": {
+      "Natural State": 1
+     },
+     "out": {
+      "Emergent Ultimatum": 1
+     },
+     "reasons": [
+      "+Natural State for Emergent Ultimatum (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Heroic — Simon Nielsen (Pro Tour Murders at Karlov Manor, 2)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

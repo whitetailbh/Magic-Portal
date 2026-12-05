@@ -416,5 +416,547 @@
   "Human Token": 2,
   "Monastery Swiftspear": 28
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Boon-Bringer Valkyrie*1,Destroy Evil*1,Hullbreaker Horror*1,Negate*1|out:March of Otherworldly Light*4",
+     "in": {
+      "Destroy Evil": 1,
+      "Negate": 1,
+      "Boon-Bringer Valkyrie": 1,
+      "Hullbreaker Horror": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Negate for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Boon-Bringer Valkyrie for March of Otherworldly Light (answers flyers: they attack in the air)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Boon-Bringer Valkyrie*1,Destroy Evil*1,Hullbreaker Horror*1,Negate*1|out:March of Otherworldly Light*4",
+     "in": {
+      "Destroy Evil": 1,
+      "Negate": 1,
+      "Boon-Bringer Valkyrie": 1,
+      "Hullbreaker Horror": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Negate for March of Otherworldly Light (counterspell: they rely on key spells)",
+      "+Boon-Bringer Valkyrie for March of Otherworldly Light (answers flyers: they attack in the air)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2,Unlicensed Hearse*2|out:March of Otherworldly Light*4",
+     "in": {
+      "Unlicensed Hearse": 2,
+      "Destroy Evil": 2
+     },
+     "out": {
+      "March of Otherworldly Light": 4
+     },
+     "reasons": [
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Unlicensed Hearse*1|out:March of Otherworldly Light*2",
+     "in": {
+      "Unlicensed Hearse": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2
+     },
+     "reasons": [
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:4c Legends — Rei Zhang (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*3,Unlicensed Hearse*1|out:Make Disappear*1,Phantom Interference*2,Three Steps Ahead*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Unlicensed Hearse": 1,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Three Steps Ahead": 4,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*2,Unlicensed Hearse*2|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Unlicensed Hearse": 2,
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 2
+     },
+     "out": {
+      "March of Otherworldly Light": 4,
+      "Make Disappear": 1,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Make Disappear (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Unlicensed Hearse*1|out:Make Disappear*1,Three Steps Ahead*3",
+     "in": {
+      "Destroy Evil": 2,
+      "Unlicensed Hearse": 1,
+      "Hullbreaker Horror": 1
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Three Steps Ahead": 3
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*3,Unlicensed Hearse*1|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Destroy Evil": 2,
+      "Unlicensed Hearse": 1,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3
+     },
+     "out": {
+      "Make Disappear": 1,
+      "March of Otherworldly Light": 4,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*3,Unlicensed Hearse*1|out:Make Disappear*1,Phantom Interference*2,Three Steps Ahead*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Unlicensed Hearse": 1,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Three Steps Ahead": 4,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*2,Unlicensed Hearse*2|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Unlicensed Hearse": 2,
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 2
+     },
+     "out": {
+      "March of Otherworldly Light": 4,
+      "Make Disappear": 1,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Make Disappear (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Unlicensed Hearse*1|out:Make Disappear*1,Three Steps Ahead*3",
+     "in": {
+      "Destroy Evil": 2,
+      "Unlicensed Hearse": 1,
+      "Hullbreaker Horror": 1
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Three Steps Ahead": 3
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for Three Steps Ahead (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*3,Unlicensed Hearse*1|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Destroy Evil": 2,
+      "Unlicensed Hearse": 1,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3
+     },
+     "out": {
+      "Make Disappear": 1,
+      "March of Otherworldly Light": 4,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Temporary Lockdown*1,Tishana's Tidebinder*3|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4,
+      "Make Disappear": 1,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for Make Disappear (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Temporary Lockdown for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Temporary Lockdown*1,Tishana's Tidebinder*3|out:Make Disappear*1,Phantom Interference*2,Three Steps Ahead*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Three Steps Ahead": 4,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Destroy Evil for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Temporary Lockdown for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*1|out:March of Otherworldly Light*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Convoke — Takumi Matsuura (Pro Tour Thunder Junction, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Temporary Lockdown*1,Tishana's Tidebinder*3|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4,
+      "Make Disappear": 1,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for Make Disappear (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Temporary Lockdown for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Temporary Lockdown*1,Tishana's Tidebinder*3|out:Make Disappear*1,Phantom Interference*2,Three Steps Ahead*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "Make Disappear": 1,
+      "Three Steps Ahead": 4,
+      "Phantom Interference": 2
+     },
+     "reasons": [
+      "+Destroy Evil for Make Disappear (creature removal: they play many creatures)",
+      "+Destroy Evil for Three Steps Ahead (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Tishana's Tidebinder for Phantom Interference (better in this matchup)",
+      "+Temporary Lockdown for Phantom Interference (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ian Robb (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Tishana's Tidebinder*1|out:March of Otherworldly Light*4",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)"
+     ],
+     "source": "heuristic-4",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Anthony Lee (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Hullbreaker Horror*1,Temporary Lockdown*1,Tishana's Tidebinder*3|out:Make Disappear*1,March of Otherworldly Light*4,Three Steps Ahead*2",
+     "in": {
+      "Destroy Evil": 2,
+      "Hullbreaker Horror": 1,
+      "Tishana's Tidebinder": 3,
+      "Temporary Lockdown": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 4,
+      "Make Disappear": 1,
+      "Three Steps Ahead": 2
+     },
+     "reasons": [
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Hullbreaker Horror for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for March of Otherworldly Light (better in this matchup)",
+      "+Tishana's Tidebinder for Make Disappear (better in this matchup)",
+      "+Tishana's Tidebinder for Three Steps Ahead (better in this matchup)",
+      "+Temporary Lockdown for Three Steps Ahead (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Destroy Evil*2,Unlicensed Hearse*2|out:March of Otherworldly Light*4",
+     "in": {
+      "Unlicensed Hearse": 2,
+      "Destroy Evil": 2
+     },
+     "out": {
+      "March of Otherworldly Light": 4
+     },
+     "reasons": [
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Destroy Evil*1,Unlicensed Hearse*1|out:March of Otherworldly Light*2",
+     "in": {
+      "Unlicensed Hearse": 1,
+      "Destroy Evil": 1
+     },
+     "out": {
+      "March of Otherworldly Light": 2
+     },
+     "reasons": [
+      "+Unlicensed Hearse for March of Otherworldly Light (graveyard hate: they use their graveyard)",
+      "+Destroy Evil for March of Otherworldly Light (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

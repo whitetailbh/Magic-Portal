@@ -625,5 +625,706 @@
   "Sheoldred, the Apocalypse": 16,
   "Eldrazi Scion Token": 1
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:The One Ring Jeskai — Javier Dominguez (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grafdigger's Cage*1,The Stone Brain*1,Walking Ballista*1|out:Relic of Progenitus*3",
+     "in": {
+      "Walking Ballista": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:The Stone Brain*1,Walking Ballista*1|out:Relic of Progenitus*2",
+     "in": {
+      "Walking Ballista": 1,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Tormod's Crypt*1,Walking Ballista*1|out:Dismember*1,Karn Liberated*1",
+     "in": {
+      "Tormod's Crypt": 1,
+      "Walking Ballista": 1
+     },
+     "out": {
+      "Karn Liberated": 1,
+      "Dismember": 1
+     },
+     "reasons": [
+      "+Tormod's Crypt for Karn Liberated (graveyard hate: they use their graveyard)",
+      "+Walking Ballista for Dismember (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Tormod's Crypt*1|out:Karn Liberated*1",
+     "in": {
+      "Tormod's Crypt": 1
+     },
+     "out": {
+      "Karn Liberated": 1
+     },
+     "reasons": [
+      "+Tormod's Crypt for Karn Liberated (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Grafdigger's Cage*1,The Stone Brain*1,Walking Ballista*1|out:Relic of Progenitus*3",
+     "in": {
+      "Walking Ballista": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:The Stone Brain*1,Walking Ballista*1|out:Relic of Progenitus*2",
+     "in": {
+      "Walking Ballista": 1,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Tormod's Crypt*1,Walking Ballista*1|out:Dismember*1,Karn Liberated*1",
+     "in": {
+      "Tormod's Crypt": 1,
+      "Walking Ballista": 1
+     },
+     "out": {
+      "Karn Liberated": 1,
+      "Dismember": 1
+     },
+     "reasons": [
+      "+Tormod's Crypt for Karn Liberated (graveyard hate: they use their graveyard)",
+      "+Walking Ballista for Dismember (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Tormod's Crypt*1|out:Karn Liberated*1",
+     "in": {
+      "Tormod's Crypt": 1
+     },
+     "out": {
+      "Karn Liberated": 1
+     },
+     "reasons": [
+      "+Tormod's Crypt for Karn Liberated (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Chalice of the Void*1,Grafdigger's Cage*1,Haywire Mite*1,Sundering Titan*1,The Stone Brain*1,Walking Ballista*1,Wurmcoil Engine*1|out:Dismember*3,Karn Liberated*1,Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "Walking Ballista": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1,
+      "Wurmcoil Engine": 1,
+      "Sundering Titan": 1,
+      "Chalice of the Void": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3,
+      "Karn Liberated": 1,
+      "Dismember": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Karn Liberated (better in this matchup)",
+      "+Wurmcoil Engine for Dismember (better in this matchup)",
+      "+Sundering Titan for Dismember (better in this matchup)",
+      "+Chalice of the Void for Dismember (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Javier Dominguez (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Grafdigger's Cage*1,Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (creature removal: they play many creatures)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*2",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Grafdigger's Cage*1,The Stone Brain*1,Wurmcoil Engine*1|out:Relic of Progenitus*3",
+     "in": {
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1,
+      "Wurmcoil Engine": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)",
+      "+Wurmcoil Engine for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Grafdigger's Cage*1,The Stone Brain*1|out:Relic of Progenitus*2",
+     "in": {
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Haywire Mite*2|out:Relic of Progenitus*2",
+     "in": {
+      "Haywire Mite": 2
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Simon Nielsen (Pro Tour Modern Horizons 3, 1)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Grafdigger's Cage*1,Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (creature removal: they play many creatures)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Haywire Mite*2|out:Relic of Progenitus*2",
+     "in": {
+      "Haywire Mite": 2
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Jason Ye (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grafdigger's Cage*1,Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (creature removal: they play many creatures)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*2",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Daniel Goetschel (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2|out:Relic of Progenitus*2",
+     "in": {
+      "Haywire Mite": 2
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Seth Manfield (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grafdigger's Cage*1,Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (creature removal: they play many creatures)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UrzaTron — Christian Calcano (Pro Tour The Lord of The Rings, 2)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,Walking Ballista*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "Walking Ballista": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Grafdigger's Cage*1,Haywire Mite*1,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Ramp": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,Walking Ballista*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "Walking Ballista": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Cascade Crash — Marco Del Pivo (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grafdigger's Cage*1,The Stone Brain*1,Wurmcoil Engine*1|out:Relic of Progenitus*3",
+     "in": {
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1,
+      "Wurmcoil Engine": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)",
+      "+Wurmcoil Engine for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Cascade Crash — Stefano Vinci (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Cascade Crash — Kai Budde (Pro Tour The Lord of The Rings, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Grafdigger's Cage*1,The Stone Brain*1|out:Relic of Progenitus*2",
+     "in": {
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:UrzaTron — Simon Nielsen (Pro Tour The Lord of The Rings, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Chalice of the Void*1,Grafdigger's Cage*1,Haywire Mite*1,Sundering Titan*1,The Stone Brain*1,Walking Ballista*1,Wurmcoil Engine*1|out:Dismember*3,Karn Liberated*1,Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 1,
+      "Walking Ballista": 1,
+      "The Stone Brain": 1,
+      "Grafdigger's Cage": 1,
+      "Wurmcoil Engine": 1,
+      "Sundering Titan": 1,
+      "Chalice of the Void": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3,
+      "Karn Liberated": 1,
+      "Dismember": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Walking Ballista for Relic of Progenitus (better in this matchup)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)",
+      "+Grafdigger's Cage for Karn Liberated (better in this matchup)",
+      "+Wurmcoil Engine for Dismember (better in this matchup)",
+      "+Sundering Titan for Dismember (better in this matchup)",
+      "+Chalice of the Void for Dismember (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Haywire Mite*2|out:Relic of Progenitus*2",
+     "in": {
+      "Haywire Mite": 2
+     },
+     "out": {
+      "Relic of Progenitus": 2
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Haywire Mite for Relic of Progenitus (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Nadu Toolbox — Eli Kassis (Pro Tour Modern Horizons 3, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Mono Black Aggro — Noah Ma (Pro Tour Modern Horizons 3, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Haywire Mite*2,The Stone Brain*1|out:Relic of Progenitus*3",
+     "in": {
+      "Haywire Mite": 2,
+      "The Stone Brain": 1
+     },
+     "out": {
+      "Relic of Progenitus": 3
+     },
+     "reasons": [
+      "+Haywire Mite for Relic of Progenitus (creature removal: they play many creatures)",
+      "+Haywire Mite for Relic of Progenitus (creature removal: they play many creatures)",
+      "+The Stone Brain for Relic of Progenitus (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

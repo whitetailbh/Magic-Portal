@@ -392,5 +392,269 @@
   "Dusk Legion Zealot": 2,
   "Bonecrusher Giant": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Creativity — Reid Duke (Pro Tour Phyrexia, 1)": {
+   "plans": [
+    {
+     "id": "in:Tamiyo's Safekeeping*1|out:Thoughtseize*1",
+     "in": {
+      "Tamiyo's Safekeeping": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Tamiyo's Safekeeping for Thoughtseize (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Tamiyo's Safekeeping*1,Thoughtseize*1|out:Chord of Calling*1,Haywire Mite*1",
+     "in": {
+      "Tamiyo's Safekeeping": 1,
+      "Thoughtseize": 1
+     },
+     "out": {
+      "Chord of Calling": 1,
+      "Haywire Mite": 1
+     },
+     "reasons": [
+      "+Tamiyo's Safekeeping for Chord of Calling (life gain: they try to burn or race you)",
+      "+Thoughtseize for Haywire Mite (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Tamiyo's Safekeeping*1|out:Thoughtseize*1",
+     "in": {
+      "Tamiyo's Safekeeping": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Tamiyo's Safekeeping for Thoughtseize (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Loran of the Third Path*1|out:Thoughtseize*1",
+     "in": {
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Loran of the Third Path for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Tamiyo's Safekeeping*1,Thoughtseize*1|out:Chord of Calling*1,Haywire Mite*1",
+     "in": {
+      "Tamiyo's Safekeeping": 1,
+      "Thoughtseize": 1
+     },
+     "out": {
+      "Chord of Calling": 1,
+      "Haywire Mite": 1
+     },
+     "reasons": [
+      "+Tamiyo's Safekeeping for Chord of Calling (life gain: they try to burn or race you)",
+      "+Thoughtseize for Haywire Mite (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Rakdos Midrange — Seth Manfield (Pro Tour Murders at Karlov Manor, 1)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Lotus Field — Nathan Steuer (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Thrun, Breaker of Silence*1|out:Aetherflux Reservoir*1",
+     "in": {
+      "Thrun, Breaker of Silence": 1
+     },
+     "out": {
+      "Aetherflux Reservoir": 1
+     },
+     "reasons": [
+      "+Thrun, Breaker of Silence for Aetherflux Reservoir (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Loran of the Third Path*2|out:Amalia Benavides Aguirre*1,Thoughtseize*1",
+     "in": {
+      "Loran of the Third Path": 2
+     },
+     "out": {
+      "Thoughtseize": 1,
+      "Amalia Benavides Aguirre": 1
+     },
+     "reasons": [
+      "+Loran of the Third Path for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Loran of the Third Path for Amalia Benavides Aguirre (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Thrun, Breaker of Silence*1|out:Aetherflux Reservoir*1",
+     "in": {
+      "Thrun, Breaker of Silence": 1
+     },
+     "out": {
+      "Aetherflux Reservoir": 1
+     },
+     "reasons": [
+      "+Thrun, Breaker of Silence for Aetherflux Reservoir (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Auras — Benton Madsen (Pro Tour Phyrexia, 2)": {
+   "plans": [
+    {
+     "id": "in:Loran of the Third Path*1|out:Thoughtseize*1",
+     "in": {
+      "Loran of the Third Path": 1
+     },
+     "out": {
+      "Thoughtseize": 1
+     },
+     "reasons": [
+      "+Loran of the Third Path for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Loran of the Third Path*2|out:Amalia Benavides Aguirre*1,Thoughtseize*1",
+     "in": {
+      "Loran of the Third Path": 2
+     },
+     "out": {
+      "Thoughtseize": 1,
+      "Amalia Benavides Aguirre": 1
+     },
+     "reasons": [
+      "+Loran of the Third Path for Thoughtseize (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Loran of the Third Path for Amalia Benavides Aguirre (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Lotus Field — Chris Ferber (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Thrun, Breaker of Silence*1|out:Aetherflux Reservoir*1",
+     "in": {
+      "Thrun, Breaker of Silence": 1
+     },
+     "out": {
+      "Aetherflux Reservoir": 1
+     },
+     "reasons": [
+      "+Thrun, Breaker of Silence for Aetherflux Reservoir (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

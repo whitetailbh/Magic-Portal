@@ -368,5 +368,384 @@
   "Superior Spider-Man": 8,
   "Overlord of the Balemurk": 10
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Instant Reanimator — Bernardo Torres (Pro Tour Marvel Super Heroes, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Firespout*1,Unholy Heat*1|out:Basking Broodscale*1,Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1,
+      "Firespout": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Basking Broodscale": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Firespout for Basking Broodscale (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Firespout*1,Unholy Heat*1|out:Basking Broodscale*1,Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1,
+      "Firespout": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Basking Broodscale": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Firespout for Basking Broodscale (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Nature's Claim*1,Warping Wail*1|out:Emrakul, the Promised End*1,Soul-Guide Lantern*1",
+     "in": {
+      "Nature's Claim": 1,
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Nature's Claim for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Warping Wail for Emrakul, the Promised End (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Nature's Claim*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Nature's Claim": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Nature's Claim for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Nature's Claim*1,Warping Wail*1|out:Kozilek's Command*1,Soul-Guide Lantern*1",
+     "in": {
+      "Warping Wail": 1,
+      "Nature's Claim": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Kozilek's Command": 1
+     },
+     "reasons": [
+      "+Warping Wail for Soul-Guide Lantern (counterspell: they rely on key spells)",
+      "+Nature's Claim for Kozilek's Command (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Warping Wail*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Warping Wail for Soul-Guide Lantern (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Eduardo Sajgalik (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Nature's Claim*1,Warping Wail*1|out:Emrakul, the Promised End*1,Soul-Guide Lantern*1",
+     "in": {
+      "Nature's Claim": 1,
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Nature's Claim for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Warping Wail for Emrakul, the Promised End (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Nature's Claim*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Nature's Claim": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Nature's Claim for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Nature's Claim*1,Warping Wail*1|out:Kozilek's Command*1,Soul-Guide Lantern*1",
+     "in": {
+      "Warping Wail": 1,
+      "Nature's Claim": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Kozilek's Command": 1
+     },
+     "reasons": [
+      "+Warping Wail for Soul-Guide Lantern (counterspell: they rely on key spells)",
+      "+Nature's Claim for Kozilek's Command (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Firespout*1,Unholy Heat*1,Warping Wail*1|out:Emrakul, the Promised End*2,Soul-Guide Lantern*1",
+     "in": {
+      "Firespout": 1,
+      "Unholy Heat": 1,
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 2
+     },
+     "reasons": [
+      "+Firespout for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Unholy Heat for Emrakul, the Promised End (creature removal: they play many creatures)",
+      "+Warping Wail for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Firespout*1,Unholy Heat*1,Warping Wail*1|out:Emrakul, the Promised End*2,Soul-Guide Lantern*1",
+     "in": {
+      "Firespout": 1,
+      "Unholy Heat": 1,
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 2
+     },
+     "reasons": [
+      "+Firespout for Soul-Guide Lantern (sweeper: they go wide with creatures)",
+      "+Unholy Heat for Emrakul, the Promised End (creature removal: they play many creatures)",
+      "+Warping Wail for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Firespout*1,Unholy Heat*1|out:Emrakul, the Promised End*1,Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1,
+      "Firespout": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Firespout for Emrakul, the Promised End (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Emrakul, the Promised End*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Emrakul, the Promised End (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Lorenzo Gruppi (Pro Tour Marvel Super Heroes, 2)": {
+   "plans": [
+    {
+     "id": "in:Firespout*1,Unholy Heat*1|out:Emrakul, the Promised End*1,Soul-Guide Lantern*1",
+     "in": {
+      "Unholy Heat": 1,
+      "Firespout": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Emrakul, the Promised End": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Firespout for Emrakul, the Promised End (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)": {
+   "plans": [
+    {
+     "id": "in:Warping Wail*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Warping Wail for Soul-Guide Lantern (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Landless Belcher — Mikko Airaksinen (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Warping Wail*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Warping Wail": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Warping Wail for Soul-Guide Lantern (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

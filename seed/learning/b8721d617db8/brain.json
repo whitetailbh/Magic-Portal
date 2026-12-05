@@ -369,5 +369,236 @@
   "Fauna Shaman": 4,
   "Luminous Phantom": 2
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Lotus Field — Mingyang Chen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 3
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Light of Hope*2,Showdown of the Skalds*2|out:Reckless Rage*2,Spikefield Hazard*2",
+     "in": {
+      "Light of Hope": 2,
+      "Showdown of the Skalds": 2
+     },
+     "out": {
+      "Reckless Rage": 2,
+      "Spikefield Hazard": 2
+     },
+     "reasons": [
+      "+Light of Hope for Reckless Rage (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Light of Hope for Reckless Rage (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Weenie White — Takumi Matsuura (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Reckless Rage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Reckless Rage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Reckless Rage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Reckless Rage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Reckless Rage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Reckless Rage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 3,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Amalia Life — Christoffer Larsen (Pro Tour Murders at Karlov Manor, 3-4)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Enigmatic Fire — Derrick Davis (Pro Tour Phyrexia, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Light of Hope*2,Showdown of the Skalds*2|out:Reckless Rage*2,Spikefield Hazard*2",
+     "in": {
+      "Light of Hope": 2,
+      "Showdown of the Skalds": 2
+     },
+     "out": {
+      "Reckless Rage": 2,
+      "Spikefield Hazard": 2
+     },
+     "reasons": [
+      "+Light of Hope for Reckless Rage (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Light of Hope for Reckless Rage (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Creativity — Gabriel Nassif (Pro Tour Phyrexia, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Light of Hope*2,Showdown of the Skalds*2|out:Reckless Rage*2,Spikefield Hazard*2",
+     "in": {
+      "Light of Hope": 2,
+      "Showdown of the Skalds": 2
+     },
+     "out": {
+      "Reckless Rage": 2,
+      "Spikefield Hazard": 2
+     },
+     "reasons": [
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)",
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Light of Hope*2|out:Reckless Rage*2",
+     "in": {
+      "Light of Hope": 2
+     },
+     "out": {
+      "Reckless Rage": 2
+     },
+     "reasons": [
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)",
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Light of Hope*2,Showdown of the Skalds*2|out:Reckless Rage*2,Spikefield Hazard*2",
+     "in": {
+      "Light of Hope": 2,
+      "Showdown of the Skalds": 2
+     },
+     "out": {
+      "Reckless Rage": 2,
+      "Spikefield Hazard": 2
+     },
+     "reasons": [
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)",
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)",
+      "+Showdown of the Skalds for Spikefield Hazard (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Light of Hope*2|out:Reckless Rage*2",
+     "in": {
+      "Light of Hope": 2
+     },
+     "out": {
+      "Reckless Rage": 2
+     },
+     "reasons": [
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)",
+      "+Light of Hope for Reckless Rage (life gain: they try to burn or race you)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

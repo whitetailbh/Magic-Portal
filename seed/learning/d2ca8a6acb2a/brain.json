@@ -346,5 +346,291 @@
   "Appa, Steadfast Guardian": 6,
   "Aang, Destined Savior": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Dimir Aggro — Max Rappaport (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunspine Lynx*4|out:Witchstalker Frenzy*4",
+     "in": {
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 4
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Lithomantic Barrage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Lithomantic Barrage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — James Dimitrov (Pro Tour Aetherdrift, 2)": {
+   "plans": [
+    {
+     "id": "in:Sunspine Lynx*4|out:Witchstalker Frenzy*4",
+     "in": {
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 4
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunspine Lynx*2|out:Witchstalker Frenzy*2",
+     "in": {
+      "Sunspine Lynx": 2
+     },
+     "out": {
+      "Witchstalker Frenzy": 2
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Sunspine Lynx*4|out:Witchstalker Frenzy*4",
+     "in": {
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 4
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunspine Lynx*2|out:Witchstalker Frenzy*2",
+     "in": {
+      "Sunspine Lynx": 2
+     },
+     "out": {
+      "Witchstalker Frenzy": 2
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Sunspine Lynx*4|out:Witchstalker Frenzy*4",
+     "in": {
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 4
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Bant Airbending — Cyprien Tron (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Lithomantic Barrage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Lithomantic Barrage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Lithomantic Barrage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Lithomantic Barrage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Lithomantic Barrage*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Lithomantic Barrage": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Lithomantic Barrage for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Sunspine Lynx*4|out:Witchstalker Frenzy*4",
+     "in": {
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 4
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Dimir Aggro — Kai Budde (World Championship 30, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Akira Shibata (World Championship 2025, 2)": {
+   "plans": [
+    {
+     "id": "in:Sunspine Lynx*4|out:Witchstalker Frenzy*4",
+     "in": {
+      "Sunspine Lynx": 4
+     },
+     "out": {
+      "Witchstalker Frenzy": 4
+     },
+     "reasons": [
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)",
+      "+Sunspine Lynx for Witchstalker Frenzy (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

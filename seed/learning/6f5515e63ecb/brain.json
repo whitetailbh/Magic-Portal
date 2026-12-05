@@ -358,5 +358,489 @@
   "Slogurk, the Overslime": 14,
   "Titania, Voice of Gaea": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Esper Raffine — Lorenzo Terlizzi (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*2,Ghost Vacuum*1,Tear Asunder*1|out:Dreams of Steel and Oil*1,Duress*3",
+     "in": {
+      "Choking Miasma": 2,
+      "Tear Asunder": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 3
+     },
+     "reasons": [
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Duress (graveyard hate: they use their graveyard)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*2,Ghost Vacuum*1,Tear Asunder*1|out:Dreams of Steel and Oil*1,Duress*3",
+     "in": {
+      "Choking Miasma": 2,
+      "Tear Asunder": 1,
+      "Ghost Vacuum": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 3
+     },
+     "reasons": [
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Duress (graveyard hate: they use their graveyard)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Choking Miasma*1,Tear Asunder*2|out:Dreams of Steel and Oil*1,Duress*2",
+     "in": {
+      "Tear Asunder": 2,
+      "Choking Miasma": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Dreams of Steel and Oil (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tear Asunder for Duress (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Choking Miasma*1,Tear Asunder*1|out:Dreams of Steel and Oil*1,Duress*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Choking Miasma": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Dreams of Steel and Oil (creature removal: they play many creatures)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Choking Miasma*2,Tear Asunder*1|out:Dreams of Steel and Oil*1,Duress*2",
+     "in": {
+      "Choking Miasma": 2,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 2
+     },
+     "reasons": [
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Tear Asunder*1|out:Dreams of Steel and Oil*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Dreams of Steel and Oil (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:UW Control — Yuta Takahashi (Pro Tour Thunder Junction, 2)": {
+   "plans": [
+    {
+     "id": "in:Dreams of Steel and Oil*1,Duress*1,Harvester of Misery*1,Liliana of the Veil*2,Tranquil Frillback*1|out:Go for the Throat*3,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Dreams of Steel and Oil": 1,
+      "Harvester of Misery": 1,
+      "Liliana of the Veil": 2,
+      "Tranquil Frillback": 1,
+      "Duress": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Go for the Throat": 3
+     },
+     "reasons": [
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Harvester of Misery for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Go for the Throat (better in this matchup)",
+      "+Tranquil Frillback for Go for the Throat (better in this matchup)",
+      "+Duress for Go for the Throat (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dreams of Steel and Oil*1,Ghost Vacuum*2|out:Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Dreams of Steel and Oil": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Dreams of Steel and Oil*1,Duress*1,Harvester of Misery*1,Liliana of the Veil*2,Tranquil Frillback*1|out:Go for the Throat*3,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Dreams of Steel and Oil": 1,
+      "Harvester of Misery": 1,
+      "Liliana of the Veil": 2,
+      "Tranquil Frillback": 1,
+      "Duress": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Go for the Throat": 3
+     },
+     "reasons": [
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Harvester of Misery for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Go for the Throat (better in this matchup)",
+      "+Tranquil Frillback for Go for the Throat (better in this matchup)",
+      "+Duress for Go for the Throat (hand disruption: they're a slower deck with key cards)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Dreams of Steel and Oil*1,Ghost Vacuum*2|out:Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Dreams of Steel and Oil": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Dreams of Steel and Oil for Unholy Annex // Ritual Chamber (hand disruption: they're a slower deck with key cards)",
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jeskai Aggro — Kenta Harane (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*1,Tear Asunder*2|out:Dreams of Steel and Oil*1,Duress*2",
+     "in": {
+      "Tear Asunder": 2,
+      "Choking Miasma": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Dreams of Steel and Oil (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tear Asunder for Duress (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Soldiers — Simon Nielsen (Magic World Championship XXIX, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*1,Tear Asunder*1|out:Dreams of Steel and Oil*1,Duress*1",
+     "in": {
+      "Tear Asunder": 1,
+      "Choking Miasma": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Dreams of Steel and Oil (creature removal: they play many creatures)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Quinn Tonole (World Championship 30, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*2,Tear Asunder*1|out:Dreams of Steel and Oil*1,Duress*2",
+     "in": {
+      "Choking Miasma": 2,
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1,
+      "Duress": 2
+     },
+     "reasons": [
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Tear Asunder*1|out:Dreams of Steel and Oil*1",
+     "in": {
+      "Tear Asunder": 1
+     },
+     "out": {
+      "Dreams of Steel and Oil": 1
+     },
+     "reasons": [
+      "+Tear Asunder for Dreams of Steel and Oil (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Esper Raffine — Lucas Duchow (Pro Tour Thunder Junction, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*2,Ghost Vacuum*2,Tear Asunder*2,Tranquil Frillback*1|out:Dreams of Steel and Oil*1,Duress*3,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Tear Asunder": 2,
+      "Choking Miasma": 2,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Dreams of Steel and Oil": 1,
+      "Duress": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Duress (graveyard hate: they use their graveyard)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Choking Miasma*1,Ghost Vacuum*2,Tear Asunder*2,Tranquil Frillback*1|out:Dreams of Steel and Oil*1,Duress*2,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Tear Asunder": 2,
+      "Choking Miasma": 1,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Dreams of Steel and Oil": 1,
+      "Duress": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tranquil Frillback for Duress (graveyard hate: they use their graveyard)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Choking Miasma*2,Ghost Vacuum*2,Tear Asunder*2,Tranquil Frillback*1|out:Dreams of Steel and Oil*1,Duress*3,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Tear Asunder": 2,
+      "Choking Miasma": 2,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Dreams of Steel and Oil": 1,
+      "Duress": 3
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)",
+      "+Tranquil Frillback for Duress (graveyard hate: they use their graveyard)",
+      "+Choking Miasma for Duress (sweeper: they go wide with creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Choking Miasma*1,Ghost Vacuum*2,Tear Asunder*2,Tranquil Frillback*1|out:Dreams of Steel and Oil*1,Duress*2,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Ghost Vacuum": 2,
+      "Tear Asunder": 2,
+      "Choking Miasma": 1,
+      "Tranquil Frillback": 1
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Dreams of Steel and Oil": 1,
+      "Duress": 2
+     },
+     "reasons": [
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Ghost Vacuum for Unholy Annex // Ritual Chamber (graveyard hate: they use their graveyard)",
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (creature removal: they play many creatures)",
+      "+Choking Miasma for Dreams of Steel and Oil (sweeper: they go wide with creatures)",
+      "+Tranquil Frillback for Duress (graveyard hate: they use their graveyard)",
+      "+Tear Asunder for Duress (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Harvester of Misery*1,Liliana of the Veil*2,Tear Asunder*2|out:Cut Down*2,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Tear Asunder": 2,
+      "Harvester of Misery": 1,
+      "Liliana of the Veil": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Cut Down": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Harvester of Misery for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Cut Down (better in this matchup)",
+      "+Liliana of the Veil for Cut Down (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:5cc — Reid Duke (Magic World Championship XXIX, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Harvester of Misery*1,Liliana of the Veil*2,Tear Asunder*2|out:Cut Down*2,Unholy Annex // Ritual Chamber*3",
+     "in": {
+      "Tear Asunder": 2,
+      "Harvester of Misery": 1,
+      "Liliana of the Veil": 2
+     },
+     "out": {
+      "Unholy Annex // Ritual Chamber": 3,
+      "Cut Down": 2
+     },
+     "reasons": [
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Tear Asunder for Unholy Annex // Ritual Chamber (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Harvester of Misery for Unholy Annex // Ritual Chamber (better in this matchup)",
+      "+Liliana of the Veil for Cut Down (better in this matchup)",
+      "+Liliana of the Veil for Cut Down (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

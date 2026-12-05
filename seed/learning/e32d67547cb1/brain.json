@@ -395,5 +395,387 @@
   "Monk Token": 24,
   "Thundertrap Trainer": 8
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Golgari Aggro — Zevin Faust (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*2,Soul-Guide Lantern*2|out:Quantum Riddler*4",
+     "in": {
+      "Seam Rip": 2,
+      "Soul-Guide Lantern": 2
+     },
+     "out": {
+      "Quantum Riddler": 4
+     },
+     "reasons": [
+      "+Seam Rip for Quantum Riddler (creature removal: they play many creatures)",
+      "+Soul-Guide Lantern for Quantum Riddler (graveyard hate: they use their graveyard)",
+      "+Seam Rip for Quantum Riddler (creature removal: they play many creatures)",
+      "+Soul-Guide Lantern for Quantum Riddler (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*2,Soul-Guide Lantern*2|out:Quantum Riddler*4",
+     "in": {
+      "Seam Rip": 2,
+      "Soul-Guide Lantern": 2
+     },
+     "out": {
+      "Quantum Riddler": 4
+     },
+     "reasons": [
+      "+Seam Rip for Quantum Riddler (creature removal: they play many creatures)",
+      "+Soul-Guide Lantern for Quantum Riddler (graveyard hate: they use their graveyard)",
+      "+Seam Rip for Quantum Riddler (creature removal: they play many creatures)",
+      "+Soul-Guide Lantern for Quantum Riddler (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Seam Rip*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Seam Rip for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Insidious Fungus*1,Seam Rip*1|out:Quantum Riddler*1,Soul-Guide Lantern*1",
+     "in": {
+      "Seam Rip": 1,
+      "Insidious Fungus": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Quantum Riddler": 1
+     },
+     "reasons": [
+      "+Seam Rip for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Insidious Fungus for Quantum Riddler (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Seam Rip*2|out:Quantum Riddler*1,Soul-Guide Lantern*1",
+     "in": {
+      "Seam Rip": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Quantum Riddler": 1
+     },
+     "reasons": [
+      "+Seam Rip for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Seam Rip for Quantum Riddler (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Prowess — Charis Kikidis (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Seam Rip for Soul-Guide Lantern (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Jeskai Control — Marco Belacca (Pro Tour Lorwyn Eclipsed, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*2|out:Seam Rip*1,Soul-Guide Lantern*1",
+     "in": {
+      "Spider-Sense": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Seam Rip": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Soul-Guide Lantern (counterspell: they rely on key spells)",
+      "+Spider-Sense for Seam Rip (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*2|out:Seam Rip*1,Soul-Guide Lantern*1",
+     "in": {
+      "Spider-Sense": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Seam Rip": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Soul-Guide Lantern (counterspell: they rely on key spells)",
+      "+Spider-Sense for Seam Rip (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spider-Sense*2|out:Explosive Prodigy*1,Seam Rip*1",
+     "in": {
+      "Spider-Sense": 2
+     },
+     "out": {
+      "Seam Rip": 1,
+      "Explosive Prodigy": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Seam Rip (counterspell: they rely on key spells)",
+      "+Spider-Sense for Explosive Prodigy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Francisco Sanchez (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*2|out:Explosive Prodigy*1,Seam Rip*1",
+     "in": {
+      "Spider-Sense": 2
+     },
+     "out": {
+      "Seam Rip": 1,
+      "Explosive Prodigy": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Seam Rip (counterspell: they rely on key spells)",
+      "+Spider-Sense for Explosive Prodigy (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Soul-Guide Lantern*2,Spider-Sense*1|out:Nature's Rhythm*2,Seam Rip*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Seam Rip": 1,
+      "Nature's Rhythm": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Seam Rip (graveyard hate: they use their graveyard)",
+      "+Spider-Sense for Nature's Rhythm (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Nature's Rhythm (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Soul-Guide Lantern*2,Spider-Sense*1|out:Nature's Rhythm*2,Seam Rip*1",
+     "in": {
+      "Soul-Guide Lantern": 2,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Seam Rip": 1,
+      "Nature's Rhythm": 2
+     },
+     "reasons": [
+      "+Soul-Guide Lantern for Seam Rip (graveyard hate: they use their graveyard)",
+      "+Spider-Sense for Nature's Rhythm (counterspell: they rely on key spells)",
+      "+Soul-Guide Lantern for Nature's Rhythm (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Insidious Fungus*1,Seam Rip*1,Spider-Sense*1|out:Quantum Riddler*2,Soul-Guide Lantern*1",
+     "in": {
+      "Insidious Fungus": 1,
+      "Seam Rip": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Quantum Riddler": 2
+     },
+     "reasons": [
+      "+Insidious Fungus for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Seam Rip for Quantum Riddler (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Quantum Riddler (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spider-Sense*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Soul-Guide Lantern (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Jund Sacrifice — Abe Schnake (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Insidious Fungus*1,Seam Rip*1|out:Quantum Riddler*1,Soul-Guide Lantern*1",
+     "in": {
+      "Seam Rip": 1,
+      "Insidious Fungus": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Quantum Riddler": 1
+     },
+     "reasons": [
+      "+Seam Rip for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Insidious Fungus for Quantum Riddler (artifact/enchantment removal: they rely on artifacts/enchantments)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Zur, Eternal Schemer — Christopher Leonard (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Insidious Fungus*1,Seam Rip*1,Spider-Sense*1|out:Quantum Riddler*2,Soul-Guide Lantern*1",
+     "in": {
+      "Insidious Fungus": 1,
+      "Seam Rip": 1,
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Quantum Riddler": 2
+     },
+     "reasons": [
+      "+Insidious Fungus for Soul-Guide Lantern (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Seam Rip for Quantum Riddler (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Spider-Sense for Quantum Riddler (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Lucas Duchow (Pro Tour Aetherdrift, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*2|out:Quantum Riddler*1,Soul-Guide Lantern*1",
+     "in": {
+      "Seam Rip": 2
+     },
+     "out": {
+      "Soul-Guide Lantern": 1,
+      "Quantum Riddler": 1
+     },
+     "reasons": [
+      "+Seam Rip for Soul-Guide Lantern (creature removal: they play many creatures)",
+      "+Seam Rip for Quantum Riddler (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*1|out:Soul-Guide Lantern*1",
+     "in": {
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Soul-Guide Lantern": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Soul-Guide Lantern (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

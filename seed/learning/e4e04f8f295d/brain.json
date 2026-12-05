@@ -361,5 +361,295 @@
   "Mightform Harmonizer": 8,
   "Great Hall of the Biblioplex": 4
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Temur Otters — Arne Huschenbeth (World Championship 2025, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*1|out:Airbender Ascension*1",
+     "in": {
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Airbender Ascension": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Airbender Ascension (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*1|out:Airbender Ascension*1",
+     "in": {
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Airbender Ascension": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Airbender Ascension (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    },
+    {
+     "id": "in:Seam Rip*1|out:Interdimensional Web Watch*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Interdimensional Web Watch": 1
+     },
+     "reasons": [
+      "+Seam Rip for Interdimensional Web Watch (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Rest in Peace*1|out:Interdimensional Web Watch*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Interdimensional Web Watch": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Interdimensional Web Watch (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Gruul Aggro — Yuchen Liu (Pro Tour Aetherdrift, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*2|out:Aang, at the Crossroads*2",
+     "in": {
+      "Seam Rip": 2
+     },
+     "out": {
+      "Aang, at the Crossroads": 2
+     },
+     "reasons": [
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)",
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Seam Rip*1|out:Aang, at the Crossroads*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Aang, at the Crossroads": 1
+     },
+     "reasons": [
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*2|out:Aang, at the Crossroads*2",
+     "in": {
+      "Seam Rip": 2
+     },
+     "out": {
+      "Aang, at the Crossroads": 2
+     },
+     "reasons": [
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)",
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:Seam Rip*1|out:Aang, at the Crossroads*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Aang, at the Crossroads": 1
+     },
+     "reasons": [
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-1",
+     "games": 2,
+     "wins": 2
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 2,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Ken Yukuhiro (Pro Tour Final Fantasy, 1)": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*1|out:Interdimensional Web Watch*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Interdimensional Web Watch": 1
+     },
+     "reasons": [
+      "+Seam Rip for Interdimensional Web Watch (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Red Deck Wins — Yuchen Liu (Pro Tour Final Fantasy, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Seam Rip*1|out:Aang, at the Crossroads*1",
+     "in": {
+      "Seam Rip": 1
+     },
+     "out": {
+      "Aang, at the Crossroads": 1
+     },
+     "reasons": [
+      "+Seam Rip for Aang, at the Crossroads (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Simic Aggro — Guglielmo Lupi (Pro Tour Lorwyn Eclipsed, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Rest in Peace*1|out:Interdimensional Web Watch*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Interdimensional Web Watch": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Interdimensional Web Watch (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:Spider-Sense*1|out:Airbender Ascension*1",
+     "in": {
+      "Spider-Sense": 1
+     },
+     "out": {
+      "Airbender Ascension": 1
+     },
+     "reasons": [
+      "+Spider-Sense for Airbender Ascension (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Rest in Peace*1|out:Interdimensional Web Watch*1",
+     "in": {
+      "Rest in Peace": 1
+     },
+     "out": {
+      "Interdimensional Web Watch": 1
+     },
+     "reasons": [
+      "+Rest in Peace for Interdimensional Web Watch (graveyard hate: they use their graveyard)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }

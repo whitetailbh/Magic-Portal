@@ -406,5 +406,671 @@
   "Great Hall of the Biblioplex": 5,
   "Ouroboroid": 6
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Superior Doomsday — Christoffer Larsen (Pro Tour Lorwyn Eclipsed, 1)": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Day of Judgment*1,Pinnacle Starcage*2,The Theorist, Jace Beleren*4",
+     "in": {
+      "Erode": 1,
+      "Spell Snare": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4,
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (better in this matchup)",
+      "+Doorkeeper Thrull for The Theorist, Jace Beleren (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Voice of Victory for Pinnacle Starcage (better in this matchup)",
+      "+Wan Shi Tong, Librarian for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Day of Judgment*1,Pinnacle Starcage*2,The Theorist, Jace Beleren*4",
+     "in": {
+      "Erode": 1,
+      "Spell Snare": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4,
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (better in this matchup)",
+      "+Doorkeeper Thrull for The Theorist, Jace Beleren (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Voice of Victory for Pinnacle Starcage (better in this matchup)",
+      "+Wan Shi Tong, Librarian for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*2,Rest in Peace*2,Spell Snare*2,Sphinx of False Conclusions*1|out:Day of Judgment*1,Pinnacle Starcage*2,The Theorist, Jace Beleren*4",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4,
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for Pinnacle Starcage (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*2,Rest in Peace*2,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1|out:Day of Judgment*1,Pinnacle Starcage*2,The Theorist, Jace Beleren*4",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4,
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Voice of Victory for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*2,Rest in Peace*2,Spell Snare*2,Sphinx of False Conclusions*1|out:Day of Judgment*3,Get Lost*2,Pinnacle Starcage*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 3,
+      "Get Lost": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Pinnacle Starcage (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Pinnacle Starcage (graveyard hate: they use their graveyard)",
+      "+Spell Snare for Day of Judgment (counterspell: they rely on key spells)",
+      "+Spell Snare for Day of Judgment (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Get Lost (better in this matchup)",
+      "+Doorkeeper Thrull for Get Lost (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*2,Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Day of Judgment*3,Pinnacle Starcage*2,The Theorist, Jace Beleren*2",
+     "in": {
+      "Spell Snare": 1,
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 3,
+      "The Theorist, Jace Beleren": 2
+     },
+     "reasons": [
+      "+Spell Snare for Pinnacle Starcage (counterspell: they rely on key spells)",
+      "+Erode for Pinnacle Starcage (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for The Theorist, Jace Beleren (better in this matchup)",
+      "+Wan Shi Tong, Librarian for The Theorist, Jace Beleren (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Doorkeeper Thrull*1,Rest in Peace*2,Spell Snare*1,Sphinx of False Conclusions*1|out:Day of Judgment*3,Pinnacle Starcage*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 1
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Pinnacle Starcage (graveyard hate: they use their graveyard)",
+      "+Spell Snare for Pinnacle Starcage (counterspell: they rely on key spells)",
+      "+Rest in Peace for Day of Judgment (graveyard hate: they use their graveyard)",
+      "+Sphinx of False Conclusions for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1|out:Day of Judgment*2,Pinnacle Starcage*2",
+     "in": {
+      "Sphinx of False Conclusions": 1,
+      "Erode": 1,
+      "Spell Snare": 1,
+      "Voice of Victory": 1
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 2
+     },
+     "reasons": [
+      "+Sphinx of False Conclusions for Pinnacle Starcage (answers flyers: they attack in the air)",
+      "+Erode for Pinnacle Starcage (creature removal: they play many creatures)",
+      "+Spell Snare for Day of Judgment (counterspell: they rely on key spells)",
+      "+Voice of Victory for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1|out:The Theorist, Jace Beleren*4",
+     "in": {
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Voice of Victory": 1,
+      "Spell Snare": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4
+     },
+     "reasons": [
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (answers flyers: they attack in the air)",
+      "+Voice of Victory for The Theorist, Jace Beleren (better in this matchup)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*1,Erode*1,Rest in Peace*1,Sphinx of False Conclusions*1|out:The Theorist, Jace Beleren*4",
+     "in": {
+      "Sphinx of False Conclusions": 1,
+      "Erode": 1,
+      "Rest in Peace": 1,
+      "Doorkeeper Thrull": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4
+     },
+     "reasons": [
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (answers flyers: they attack in the air)",
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)",
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Doorkeeper Thrull for The Theorist, Jace Beleren (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Sphinx of False Conclusions*1|out:The Theorist, Jace Beleren*2",
+     "in": {
+      "Sphinx of False Conclusions": 1,
+      "Erode": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 2
+     },
+     "reasons": [
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (answers flyers: they attack in the air)",
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Izzet Spellementals — Maxx Kominowski (Pro Tour Secrets of Strixhaven, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Rest in Peace*2,Spell Snare*2,Sphinx of False Conclusions*1|out:Day of Judgment*1,Pinnacle Starcage*2,The Theorist, Jace Beleren*4",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4,
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for Pinnacle Starcage (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*2,Rest in Peace*2,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1|out:Day of Judgment*1,Pinnacle Starcage*2,The Theorist, Jace Beleren*4",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4,
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 1
+     },
+     "reasons": [
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Doorkeeper Thrull for Pinnacle Starcage (better in this matchup)",
+      "+Voice of Victory for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Izzet Lesson — Seth Manfield (World Championship 2025, 1)": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Rest in Peace*2,Spell Snare*2,Sphinx of False Conclusions*1|out:Day of Judgment*3,Get Lost*2,Pinnacle Starcage*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 2,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 3,
+      "Get Lost": 2
+     },
+     "reasons": [
+      "+Rest in Peace for Pinnacle Starcage (graveyard hate: they use their graveyard)",
+      "+Rest in Peace for Pinnacle Starcage (graveyard hate: they use their graveyard)",
+      "+Spell Snare for Day of Judgment (counterspell: they rely on key spells)",
+      "+Spell Snare for Day of Judgment (counterspell: they rely on key spells)",
+      "+Sphinx of False Conclusions for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Get Lost (better in this matchup)",
+      "+Doorkeeper Thrull for Get Lost (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Temur Otters — Shaun Henry (World Championship 2025, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Day of Judgment*3,Pinnacle Starcage*2,The Theorist, Jace Beleren*2",
+     "in": {
+      "Spell Snare": 1,
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 3,
+      "The Theorist, Jace Beleren": 2
+     },
+     "reasons": [
+      "+Spell Snare for Pinnacle Starcage (counterspell: they rely on key spells)",
+      "+Erode for Pinnacle Starcage (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)",
+      "+Voice of Victory for The Theorist, Jace Beleren (better in this matchup)",
+      "+Wan Shi Tong, Librarian for The Theorist, Jace Beleren (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    },
+    {
+     "id": "in:Doorkeeper Thrull*1,Rest in Peace*2,Spell Snare*1,Sphinx of False Conclusions*1|out:Day of Judgment*3,Pinnacle Starcage*2",
+     "in": {
+      "Rest in Peace": 2,
+      "Spell Snare": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 1
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 3
+     },
+     "reasons": [
+      "+Rest in Peace for Pinnacle Starcage (graveyard hate: they use their graveyard)",
+      "+Spell Snare for Pinnacle Starcage (counterspell: they rely on key spells)",
+      "+Rest in Peace for Day of Judgment (graveyard hate: they use their graveyard)",
+      "+Sphinx of False Conclusions for Day of Judgment (better in this matchup)",
+      "+Doorkeeper Thrull for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Christoffer Larsen (Pro Tour Secrets of Strixhaven, 2)": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Erode*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Countersculpt*4,Spell Snare*2",
+     "in": {
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Countersculpt": 4
+     },
+     "reasons": [
+      "+Erode for Spell Snare (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for Spell Snare (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Voice of Victory for Countersculpt (better in this matchup)",
+      "+Wan Shi Tong, Librarian for Countersculpt (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*2,Erode*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Countersculpt*4,Spell Snare*2",
+     "in": {
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Countersculpt": 4
+     },
+     "reasons": [
+      "+Erode for Spell Snare (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for Spell Snare (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Voice of Victory for Countersculpt (better in this matchup)",
+      "+Wan Shi Tong, Librarian for Countersculpt (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Annul*1,Doorkeeper Thrull*2,Erode*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Countersculpt*4,No More Lies*1,Spell Snare*2",
+     "in": {
+      "Erode": 1,
+      "Annul": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Countersculpt": 4,
+      "No More Lies": 1
+     },
+     "reasons": [
+      "+Erode for Spell Snare (creature removal: they play many creatures)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sphinx of False Conclusions for Countersculpt (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Voice of Victory for Countersculpt (better in this matchup)",
+      "+Wan Shi Tong, Librarian for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*1,Erode*1,Sphinx of False Conclusions*1|out:Countersculpt*1,Spell Snare*2",
+     "in": {
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Countersculpt": 1
+     },
+     "reasons": [
+      "+Erode for Spell Snare (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for Spell Snare (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Azorius Aggro — Zevin Faust (Pro Tour Secrets of Strixhaven, 8)": {
+   "plans": [
+    {
+     "id": "in:Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1|out:Day of Judgment*2,Pinnacle Starcage*2",
+     "in": {
+      "Sphinx of False Conclusions": 1,
+      "Erode": 1,
+      "Spell Snare": 1,
+      "Voice of Victory": 1
+     },
+     "out": {
+      "Pinnacle Starcage": 2,
+      "Day of Judgment": 2
+     },
+     "reasons": [
+      "+Sphinx of False Conclusions for Pinnacle Starcage (answers flyers: they attack in the air)",
+      "+Erode for Pinnacle Starcage (creature removal: they play many creatures)",
+      "+Spell Snare for Day of Judgment (counterspell: they rely on key spells)",
+      "+Voice of Victory for Day of Judgment (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Spell Snare*1,Sphinx of False Conclusions*1,Voice of Victory*1|out:The Theorist, Jace Beleren*4",
+     "in": {
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Voice of Victory": 1,
+      "Spell Snare": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4
+     },
+     "reasons": [
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (answers flyers: they attack in the air)",
+      "+Voice of Victory for The Theorist, Jace Beleren (better in this matchup)",
+      "+Spell Snare for The Theorist, Jace Beleren (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Selesnya Landfall — Matt Nass (Pro Tour Secrets of Strixhaven, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Annul*1,Doorkeeper Thrull*2,Erode*1,Sphinx of False Conclusions*1,Voice of Victory*1,Wan Shi Tong, Librarian*1|out:Countersculpt*4,No More Lies*1,Spell Snare*2",
+     "in": {
+      "Erode": 1,
+      "Annul": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 2,
+      "Voice of Victory": 1,
+      "Wan Shi Tong, Librarian": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Countersculpt": 4,
+      "No More Lies": 1
+     },
+     "reasons": [
+      "+Erode for Spell Snare (creature removal: they play many creatures)",
+      "+Annul for Spell Snare (artifact/enchantment removal: they rely on artifacts/enchantments)",
+      "+Sphinx of False Conclusions for Countersculpt (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)",
+      "+Voice of Victory for Countersculpt (better in this matchup)",
+      "+Wan Shi Tong, Librarian for No More Lies (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Doorkeeper Thrull*1,Erode*1,Sphinx of False Conclusions*1|out:Countersculpt*1,Spell Snare*2",
+     "in": {
+      "Erode": 1,
+      "Sphinx of False Conclusions": 1,
+      "Doorkeeper Thrull": 1
+     },
+     "out": {
+      "Spell Snare": 2,
+      "Countersculpt": 1
+     },
+     "reasons": [
+      "+Erode for Spell Snare (creature removal: they play many creatures)",
+      "+Sphinx of False Conclusions for Spell Snare (better in this matchup)",
+      "+Doorkeeper Thrull for Countersculpt (better in this matchup)"
+     ],
+     "source": "heuristic-3",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Azorius Momo — Shuhei Nakamura (Magic World Championship 32, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Doorkeeper Thrull*1,Erode*1,Rest in Peace*1,Sphinx of False Conclusions*1|out:The Theorist, Jace Beleren*4",
+     "in": {
+      "Sphinx of False Conclusions": 1,
+      "Erode": 1,
+      "Rest in Peace": 1,
+      "Doorkeeper Thrull": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 4
+     },
+     "reasons": [
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (answers flyers: they attack in the air)",
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)",
+      "+Rest in Peace for The Theorist, Jace Beleren (graveyard hate: they use their graveyard)",
+      "+Doorkeeper Thrull for The Theorist, Jace Beleren (answers flyers: they attack in the air)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Erode*1,Sphinx of False Conclusions*1|out:The Theorist, Jace Beleren*2",
+     "in": {
+      "Sphinx of False Conclusions": 1,
+      "Erode": 1
+     },
+     "out": {
+      "The Theorist, Jace Beleren": 2
+     },
+     "reasons": [
+      "+Sphinx of False Conclusions for The Theorist, Jace Beleren (answers flyers: they attack in the air)",
+      "+Erode for The Theorist, Jace Beleren (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic-2",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  }
+ }
 }

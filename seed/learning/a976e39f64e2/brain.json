@@ -369,5 +369,303 @@
   "Cat Token": 20,
   "Ranger-Captain of Eos": 12
  },
- "builtinStarted": true
+ "builtinStarted": true,
+ "sideboard": {
+  "vs:Esper & Taxes — Horiuchi Makoto (Pro Tour Edge of Eternities, 3-4)": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Snare*1|out:Lightning Bolt*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Lightning Bolt": 1
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Midrange": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*1|out:Monastery Swiftspear*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Monastery Swiftspear": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Monastery Swiftspear (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Snare*1|out:Lightning Bolt*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Lightning Bolt": 1
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 4,
+     "wins": 3
+    },
+    {
+     "id": "in:Unholy Heat*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    },
+    {
+     "id": "in:Spell Snare*1,Unholy Heat*1|out:Lightning Bolt*1,Slickshot Show-Off*1",
+     "in": {
+      "Spell Snare": 1,
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Lightning Bolt": 1,
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Unholy Heat for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "variant",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Noe Offman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:|out:",
+     "in": {},
+     "out": {},
+     "reasons": [
+      "no changes"
+     ],
+     "source": "none",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Boros Aggro — Mattia Oneto (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "arch:Aggro": {
+   "plans": [
+    {
+     "id": "in:Unholy Heat*1|out:Slickshot Show-Off*1",
+     "in": {
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Unholy Heat for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  },
+  "vs:Landless Belcher — Michael Debenedetto-Plummer (Pro Tour Edge of Eternities, 1)": {
+   "plans": [
+    {
+     "id": "in:Spell Snare*1|out:Lightning Bolt*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Lightning Bolt": 1
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Allosaurus Combo — Yuuki Ichikawa (Pro Tour Marvel Super Heroes, 1)": {
+   "plans": [
+    {
+     "id": "in:Murktide Regent*2,Spell Pierce*1,Spell Snare*2,Violent Urge*1|out:Lava Dart*2,Lightning Bolt*4",
+     "in": {
+      "Spell Snare": 2,
+      "Spell Pierce": 1,
+      "Violent Urge": 1,
+      "Murktide Regent": 2
+     },
+     "out": {
+      "Lightning Bolt": 4,
+      "Lava Dart": 2
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Spell Pierce for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Violent Urge for Lightning Bolt (better in this matchup)",
+      "+Murktide Regent for Lava Dart (better in this matchup)",
+      "+Murktide Regent for Lava Dart (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "arch:Control": {
+   "plans": [
+    {
+     "id": "in:Murktide Regent*2,Spell Pierce*1,Spell Snare*2,Violent Urge*1|out:Lava Dart*2,Lightning Bolt*4",
+     "in": {
+      "Spell Snare": 2,
+      "Spell Pierce": 1,
+      "Violent Urge": 1,
+      "Murktide Regent": 2
+     },
+     "out": {
+      "Lightning Bolt": 4,
+      "Lava Dart": 2
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Spell Pierce for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Violent Urge for Lightning Bolt (better in this matchup)",
+      "+Murktide Regent for Lava Dart (better in this matchup)",
+      "+Murktide Regent for Lava Dart (better in this matchup)"
+     ],
+     "source": "heuristic",
+     "games": 1,
+     "wins": 1
+    }
+   ]
+  },
+  "vs:Instant Reanimator — Jonny Guttman (Pro Tour Edge of Eternities, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Snare*1|out:Lightning Bolt*1",
+     "in": {
+      "Spell Snare": 1
+     },
+     "out": {
+      "Lightning Bolt": 1
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)"
+     ],
+     "source": "heuristic",
+     "games": 2,
+     "wins": 2
+    }
+   ]
+  },
+  "vs:Broodscale Bloodchief — Alex Rohan (Pro Tour Marvel Super Heroes, 5-8)": {
+   "plans": [
+    {
+     "id": "in:Spell Snare*1,Unholy Heat*1|out:Lightning Bolt*1,Slickshot Show-Off*1",
+     "in": {
+      "Spell Snare": 1,
+      "Unholy Heat": 1
+     },
+     "out": {
+      "Lightning Bolt": 1,
+      "Slickshot Show-Off": 1
+     },
+     "reasons": [
+      "+Spell Snare for Lightning Bolt (counterspell: they rely on key spells)",
+      "+Unholy Heat for Slickshot Show-Off (creature removal: they play many creatures)"
+     ],
+     "source": "variant",
+     "games": 1,
+     "wins": 0
+    }
+   ]
+  }
+ }
 }
